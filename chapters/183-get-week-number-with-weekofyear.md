@@ -1,6 +1,6 @@
 # Chapter 183 - Get a Calendar Week with WEEKOFYEAR
 
-| Previous: [Chapter 182 - Get a Monday-First Weekday Index with WEEKDAY](./182-get-monday-first-weekday-index.md) | Next: [Chapter 183 - Get a Calendar Week with WEEKOFYEAR](./183-get-week-number-with-weekofyear.md) |
+| Previous: [Chapter 182 - Get a Monday-First Weekday Index with WEEKDAY](./182-get-monday-first-weekday-index.md) | Next: [Chapter 184 - Extract a Year with YEAR](./184-extract-year-with-year.md) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT WEEKOFYEAR(NULL) AS week_number;
 
 **Result:** NULL
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT WEEKOFYEAR('2026-01-01') AS week_number;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ A week number alone does not identify a year. Dates near New Year may belong to 
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
    SELECT WEEKOFYEAR('2026-01-01') AS week_number;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** 1.
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, WEEKOFYEAR(temporal_value) AS result
-   FROM temporal_records;
+   SELECT WEEKOFYEAR('2026-06-08') AS week_number;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** 24.
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** A week number alone does not identify a year. Dates near New Year may belong to the adjacent week-year, so pair this value with YEARWEEK(date, 3) when grouping across years. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

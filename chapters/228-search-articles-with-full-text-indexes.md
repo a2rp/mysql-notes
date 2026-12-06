@@ -1,6 +1,6 @@
 # Chapter 228 - Search Articles with Full-Text Indexes
 
-| [Previous: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) | [All chapters](./) |
+| [Previous: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) | [Next: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** TEXT columns, indexes, and filtering with WHERE
@@ -244,4 +244,4 @@ LIMIT 10;
 - Natural-language mode ranks results; boolean mode supports required, excluded, and prefix terms.
 - Stopwords, token sizes, parser behavior, and relevance affect results, so test with realistic content.
 
-| [Previous: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) | [All chapters](./) |
+| [Previous: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) | [Next: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) |

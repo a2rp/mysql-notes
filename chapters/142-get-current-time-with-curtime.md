@@ -1,6 +1,6 @@
 # Chapter 142 - Get the Current Time with CURTIME
 
-| Previous: [Chapter 141 - Get the Current Timestamp with CURRENT_TIMESTAMP](./141-get-current-timestamp-with-current-timestamp.md) | Next: [Chapter 142 - Get the Current Time with CURTIME](./142-get-current-time-with-curtime.md) |
+| Previous: [Chapter 141 - Get the Current Timestamp with CURRENT_TIMESTAMP](./141-get-current-timestamp-with-current-timestamp.md) | Next: [Chapter 143 - Extract a Date with DATE](./143-extract-date-with-date.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT CURTIME() < '12:00:00' AS before_noon;
 
 **Result:** 1 when the current session time is before noon, otherwise 0
 
-## Applying it to table data
+## Using the function in a query
 
-Use an alias that makes the returned date or time value clear. When filtering large tables, prefer ranges on the original indexed date/time column where possible.
-
-~~~sql
-SELECT record_id, CURTIME(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ CURTIME() returns only a time; it does not include today's date. It is a synonym
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT CURTIME('2026-06-15') AS result;
+   SELECT CURTIME() AS time_now;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its output `result`.
+   **Solution:** Current session time in hh:mm:ss form.
 
-2. **Apply it to a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, CURTIME(date_value) AS result
-   FROM date_records;
+   SELECT CURTIME(3) AS time_now;
    ~~~
 
-   **Solution:** It returns a calculated value for each row in the result set.
+   **Solution:** Time with three fractional-second digits.
 
-3. **Choose a safe rule for missing dates or boundary cases.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Keep NULL values visible unless the application defines a fallback. Use CASE to handle special cases and verify whether the calculation uses calendar units or elapsed time.
+   **Solution:** CURTIME() returns only a time; it does not include today's date. It is a synonym of CURRENT_TIME. Its value follows the current session time zone and stays constant within one query. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

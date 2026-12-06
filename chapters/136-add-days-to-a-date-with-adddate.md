@@ -1,6 +1,6 @@
 # Chapter 136 - Add Days and Intervals with ADDDATE
 
-| Previous: [Chapter 135 - Truncate Values with TRUNCATE](./135-truncate-values-with-truncate.md) | Next: [Chapter 136 - Add Days and Intervals with ADDDATE](./136-add-days-to-a-date-with-adddate.md) |
+| Previous: [Chapter 135 - Truncate Values with TRUNCATE](./135-truncate-values-with-truncate.md) | Next: [Chapter 137 - Add Durations with ADDTIME](./137-add-time-with-addtime.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT ADDDATE(NULL, 4) AS result;
 
 **Result:** NULL
 
-## Applying it to table data
+## Using the function in a query
 
-Use an alias that makes the returned date or time value clear. When filtering large tables, prefer ranges on the original indexed date/time column where possible.
-
-~~~sql
-SELECT record_id, ADDDATE(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ The integer form adds days only. The INTERVAL form states its unit explicitly an
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT ADDDATE('2026-06-15') AS result;
+   SELECT ADDDATE('2026-03-10', 5) AS due_date;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its output `result`.
+   **Solution:** 2026-03-15.
 
-2. **Apply it to a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, ADDDATE(date_value) AS result
-   FROM date_records;
+   SELECT ADDDATE('2026-03-10', INTERVAL 2 WEEK) AS due_date;
    ~~~
 
-   **Solution:** It returns a calculated value for each row in the result set.
+   **Solution:** 2026-03-24.
 
-3. **Choose a safe rule for missing dates or boundary cases.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Keep NULL values visible unless the application defines a fallback. Use CASE to handle special cases and verify whether the calculation uses calendar units or elapsed time.
+   **Solution:** The integer form adds days only. The INTERVAL form states its unit explicitly and can add months, hours, or composite intervals. Month arithmetic adjusts to the last valid day when the destination month is shorter. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

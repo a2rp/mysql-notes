@@ -1,6 +1,6 @@
 # Chapter 218 - Automate Data Actions with Triggers
 
-| [Previous: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) | [All chapters](./) |
+| [Previous: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) | [Next: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) |
 
 **Course section:** Advanced SQL topics
 **Prerequisites:** CREATE TABLE, INSERT, UPDATE, DELETE, and transactions
@@ -285,4 +285,4 @@ ORDER BY changed_at DESC;
 - `NEW` means incoming values and `OLD` means existing values.
 - Test triggers carefully because they add automatic behavior to ordinary data changes.
 
-| [Previous: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) | [All chapters](./) |
+| [Previous: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) | [Next: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) |

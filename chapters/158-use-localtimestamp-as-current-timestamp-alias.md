@@ -1,6 +1,6 @@
 # Chapter 158 - Use LOCALTIMESTAMP as a Current Time Alias
 
-| Previous: [Chapter 157 - Use LOCALTIME as a Current Timestamp Alias](./157-use-localtime-as-current-timestamp-alias.md) | Next: [Chapter 158 - Use LOCALTIMESTAMP as a Current Time Alias](./158-use-localtimestamp-as-current-timestamp-alias.md) |
+| Previous: [Chapter 157 - Use LOCALTIME as a Current Timestamp Alias](./157-use-localtime-as-current-timestamp-alias.md) | Next: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT TIME(LOCALTIMESTAMP) AS current_clock;
 
 **Result:** Time component of the value
 
-## Using it with stored values
+## Using the function in a query
 
-Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
-
-~~~sql
-SELECT record_id, LOCALTIMESTAMP | LOCALTIMESTAMP(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ LOCALTIMESTAMP is a synonym of NOW(), not a time-only value. Use CURTIME() when 
 
 ## Exercises with solutions
 
-1. **Try a literal value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT LOCALTIMESTAMP | LOCALTIMESTAMP('2026-05-15') AS result;
+   SELECT LOCALTIMESTAMP AS current_stamp;
    ~~~
 
-   **Solution:** The output column `result` contains the function's calculated value.
+   **Solution:** Current session date and time.
 
-2. **Apply it to a table.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, LOCALTIMESTAMP | LOCALTIMESTAMP(date_value) AS result
-   FROM date_records;
+   SELECT LOCALTIMESTAMP() AS current_stamp;
    ~~~
 
-   **Solution:** Each row's value is calculated independently.
+   **Solution:** Same kind of result as LOCALTIMESTAMP.
 
-3. **Explain one boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+   **Solution:** LOCALTIMESTAMP is a synonym of NOW(), not a time-only value. Use CURTIME() when only a time is needed. This current-time value is consistent within a query and follows the session time zone. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

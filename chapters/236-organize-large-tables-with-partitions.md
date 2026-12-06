@@ -1,6 +1,6 @@
 # Chapter 236 - Organize Large Tables with Partitions
 
-| [Previous: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) | [All chapters](./) |
+| [Previous: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) | [All chapters](./) | [Next: Chapter 237 - Harden MySQL Accounts and Connections](./237-harden-mysql-accounts-and-connections.md) |
 
 **Course section:** Database design and operations  
 **Prerequisites:** CREATE TABLE, indexes, date ranges, EXPLAIN, and backups  
@@ -275,4 +275,4 @@ Review unique-key requirements, foreign-key limitations, and operational cost fo
 - Design unique keys and relationships around partitioning constraints before creating the table.
 - Test partition maintenance and destructive archival steps with realistic data and backups.
 
-| [Previous: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) | [All chapters](./) |
+| [Previous: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) | [All chapters](./) | [Next: Chapter 237 - Harden MySQL Accounts and Connections](./237-harden-mysql-accounts-and-connections.md) |

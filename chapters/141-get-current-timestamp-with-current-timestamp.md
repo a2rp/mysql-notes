@@ -1,6 +1,6 @@
 # Chapter 141 - Get the Current Timestamp with CURRENT_TIMESTAMP
 
-| Previous: [Chapter 140 - Get the Current Time with CURRENT_TIME](./140-get-current-time-with-current-time.md) | Next: [Chapter 141 - Get the Current Timestamp with CURRENT_TIMESTAMP](./141-get-current-timestamp-with-current-timestamp.md) |
+| Previous: [Chapter 140 - Get the Current Time with CURRENT_TIME](./140-get-current-time-with-current-time.md) | Next: [Chapter 142 - Get the Current Time with CURTIME](./142-get-current-time-with-curtime.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT CURRENT_TIMESTAMP = NOW() AS same_query_value;
 
 **Result:** 1 (true) within the same query
 
-## Applying it to table data
+## Using the function in a query
 
-Use an alias that makes the returned date or time value clear. When filtering large tables, prefer ranges on the original indexed date/time column where possible.
-
-~~~sql
-SELECT record_id, CURRENT_TIMESTAMP | CURRENT_TIMESTAMP(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ This value uses the session time zone and is fixed at the start of the query. It
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT CURRENT_TIMESTAMP | CURRENT_TIMESTAMP('2026-06-15') AS result;
+   SELECT CURRENT_TIMESTAMP AS captured_at;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its output `result`.
+   **Solution:** Current date and time.
 
-2. **Apply it to a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, CURRENT_TIMESTAMP | CURRENT_TIMESTAMP(date_value) AS result
-   FROM date_records;
+   SELECT CURRENT_TIMESTAMP() AS captured_at;
    ~~~
 
-   **Solution:** It returns a calculated value for each row in the result set.
+   **Solution:** Same kind of value as CURRENT_TIMESTAMP.
 
-3. **Choose a safe rule for missing dates or boundary cases.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Keep NULL values visible unless the application defines a fallback. Use CASE to handle special cases and verify whether the calculation uses calendar units or elapsed time.
+   **Solution:** This value uses the session time zone and is fixed at the start of the query. It differs from SYSDATE(), which reflects the time the function executes. Choose precision 0 through 6 as needed. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

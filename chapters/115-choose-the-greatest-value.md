@@ -1,6 +1,6 @@
 # Chapter 115 - Choose the Greatest Value with GREATEST
 
-| Previous: [Chapter 114 - Round Down with FLOOR](./114-round-down-with-floor.md) | Next: [Chapter 115 - Choose the Greatest Value with GREATEST](./115-choose-the-greatest-value.md) |
+| Previous: [Chapter 114 - Round Down with FLOOR](./114-round-down-with-floor.md) | Next: [Chapter 116 - Choose the Least Value with LEAST](./116-choose-the-least-value.md) |
 
 ## Core idea
 

@@ -1,6 +1,6 @@
 # Chapter 234 - Recover Data to a Chosen Point in Time
 
-| [Previous: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) | [All chapters](./) |
+| [Previous: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) | [All chapters](./) | [Next: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) |
 
 **Course section:** Database design and operations  
 **Prerequisites:** Backups, transactions, command-line basics, and database privileges  
@@ -227,4 +227,4 @@ The times, file names, timezone, and starting coordinate are examples. Confirm r
 - Rehearse recovery on an isolated server and validate business data, not just command success.
 - Treat recovery logs, credentials, and runbooks as sensitive operational assets.
 
-| [Previous: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) | [All chapters](./) |
+| [Previous: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) | [All chapters](./) | [Next: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) |

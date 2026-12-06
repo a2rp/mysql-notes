@@ -3,12 +3,14 @@
 | [Previous: Chapter 207 - Check Your SQL Understanding](./207-check-your-sql-understanding.md) | [Next: Chapter 209 - Solve Real-World SQL Challenges](./209-solve-real-world-sql-challenges.md) |
 
 **Course section:** Review, practice, and learning tools
-**Prerequisites:** Chapters 001–207
+**Prerequisites:** Chapters 001â€“207
 **Core idea:** Practice turns syntax into a skill. These exercises progress from selecting and filtering rows to aggregation, joins, NULL handling, and safe updates. Run the setup from Chapter 205 in the same SQL session before using the product and orders queries.
 
 ## Before you begin
 
 The exercises use the temporary products and orders tables from Chapter 205. Re-run that chapter's setup block in your current SQL session if the tables are unavailable.
+
+## Exercises with solutions
 
 ## Exercise 1: Show every product name
 
@@ -90,7 +92,7 @@ INNER JOIN products
 ORDER BY orders.order_id;
 ~~~
 
-**Solution:** Order 101 is Notebook × 2; 102 is Mug × 1; 103 is Pen × 5.
+**Solution:** Order 101 is Notebook Ã— 2; 102 is Mug Ã— 1; 103 is Pen Ã— 5.
 
 ## Exercise 9: Show every product and any matching order
 

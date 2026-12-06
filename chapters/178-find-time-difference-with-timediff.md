@@ -1,6 +1,6 @@
 # Chapter 178 - Find Time Differences with TIMEDIFF
 
-| Previous: [Chapter 177 - Convert Durations to Seconds with TIME_TO_SEC](./177-convert-time-to-seconds.md) | Next: [Chapter 178 - Find Time Differences with TIMEDIFF](./178-find-time-difference-with-timediff.md) |
+| Previous: [Chapter 177 - Convert Durations to Seconds with TIME_TO_SEC](./177-convert-time-to-seconds.md) | Next: [Chapter 179 - Combine Date and Time with TIMESTAMP](./179-combine-date-and-time-with-timestamp.md) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT TIMEDIFF(NULL, '01:00:00') AS elapsed;
 
 **Result:** NULL
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT TIMEDIFF('12:00:00', '10:30:00') AS elapsed;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ Argument order determines the sign. TIMEDIFF() returns a TIME and its result is 
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
    SELECT TIMEDIFF('12:00:00', '10:30:00') AS elapsed;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** 01:30:00.
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, TIMEDIFF(temporal_value) AS result
-   FROM temporal_records;
+   SELECT TIMEDIFF('10:00:00', '12:00:00') AS elapsed;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** -02:00:00.
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** Argument order determines the sign. TIMEDIFF() returns a TIME and its result is constrained by the TIME range; it is not appropriate for arbitrarily large date spans. Use TIMESTAMPDIFF(unit, start, end) when a specific whole unit is needed. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

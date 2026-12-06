@@ -1,6 +1,6 @@
 # Chapter 128 - Generate Random Values with RAND
 
-| Previous: [Chapter 127 - Convert Degrees to Radians](./127-convert-degrees-to-radians.md) | Next: [Chapter 128 - Generate Random Values with RAND](./128-generate-random-values-with-rand.md) |
+| Previous: [Chapter 127 - Convert Degrees to Radians](./127-convert-degrees-to-radians.md) | Next: [Chapter 129 - Round Values with ROUND](./129-round-values-with-round.md) |
 
 ## Core idea
 

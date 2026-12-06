@@ -1,6 +1,6 @@
 # Chapter 226 - Choose and Inspect MySQL Storage Engines
 
-| [Previous: Chapter 225 - Store and Compare Text with Character Sets and Collations](./225-store-and-compare-text-with-character-sets-and-collations.md) | [All chapters](./) |
+| [Previous: Chapter 225 - Store and Compare Text with Character Sets and Collations](./225-store-and-compare-text-with-character-sets-and-collations.md) | [Next: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** Tables, transactions, indexes, and foreign keys
@@ -200,4 +200,4 @@ Because both tables use InnoDB, these practice changes can be rolled back as a u
 - Inspect actual engine settings instead of assuming the server default.
 - Back up and test before converting an important table to another engine.
 
-| [Previous: Chapter 225 - Store and Compare Text with Character Sets and Collations](./225-store-and-compare-text-with-character-sets-and-collations.md) | [All chapters](./) |
+| [Previous: Chapter 225 - Store and Compare Text with Character Sets and Collations](./225-store-and-compare-text-with-character-sets-and-collations.md) | [Next: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) |

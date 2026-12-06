@@ -1,6 +1,6 @@
 # Chapter 105 - Calculate Averages with AVG
 
-| Previous: [Chapter 104 - Find an Angle from Coordinates with ATAN2](./104-find-an-angle-from-coordinates-with-atan2.md) | Next: [Chapter 105 - Calculate Averages with AVG](./105-calculate-averages-with-avg.md) |
+| Previous: [Chapter 104 - Find an Angle from Coordinates with ATAN2](./104-find-an-angle-from-coordinates-with-atan2.md) | Next: [Chapter 106 - Round Up with CEIL](./106-round-up-with-ceil.md) |
 
 ## Core idea
 

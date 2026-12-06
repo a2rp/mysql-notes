@@ -1,6 +1,6 @@
 # Chapter 078 - Take Text from the Left with LEFT
 
-| [Previous: Use CHARACTER_LENGTH as a Clear Alias](./077-use-character-length-alias.md) | [Next: Join Text with CONCAT_WS](./079-join-text-with-concat-ws.md) |
+| [Previous: Convert Text to Lowercase with LCASE](./077-convert-text-to-lowercase-with-lcase.md) | [Next: Count Bytes with LENGTH](./079-count-bytes-with-length.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -45,4 +45,4 @@ FROM products;
 ~~~
 The expression extracts two leading characters from each category.
 
-| [Previous: Use CHARACTER_LENGTH as a Clear Alias](./077-use-character-length-alias.md) | [Next: Join Text with CONCAT_WS](./079-join-text-with-concat-ws.md) |
+| [Previous: Convert Text to Lowercase with LCASE](./077-convert-text-to-lowercase-with-lcase.md) | [Next: Count Bytes with LENGTH](./079-count-bytes-with-length.md) |

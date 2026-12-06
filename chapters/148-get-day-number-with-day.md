@@ -1,6 +1,6 @@
 # Chapter 148 - Get a Day Number with DAY
 
-| Previous: [Chapter 147 - Subtract Date Intervals with DATE_SUB](./147-subtract-intervals-with-date-sub.md) | Next: [Chapter 148 - Get a Day Number with DAY](./148-get-day-number-with-day.md) |
+| Previous: [Chapter 147 - Subtract Date Intervals with DATE_SUB](./147-subtract-intervals-with-date-sub.md) | Next: [Chapter 149 - Get a Weekday Name with DAYNAME](./149-get-weekday-name-with-dayname.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT DAY(NULL) AS day_number;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-A date or time function can be applied to a literal or a column. Name computed outputs by their purpose so a report is readable.
-
-~~~sql
-SELECT record_id, DAY(date_value) AS computed_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ DAY() does not return the weekday name or weekday index. It is exactly the DAYOF
 
 ## Exercises with solutions
 
-1. **Try the function on one literal.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT DAY('2026-05-20') AS result;
+   SELECT DAY('2026-04-03') AS day_number;
    ~~~
 
-   **Solution:** The query returns the computed value in a column named `result`.
+   **Solution:** 3.
 
-2. **Apply it to a column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, DAY(date_value) AS result
-   FROM date_records;
+   SELECT DAY('2026-04-30') AS day_number;
    ~~~
 
-   **Solution:** Each row gets an output calculated from its own stored value.
+   **Solution:** 30.
 
-3. **Use the function safely around boundaries or missing data.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULLs unless a fallback is intentional, and use complete valid date/time values for calculations that require them.
+   **Solution:** DAY() does not return the weekday name or weekday index. It is exactly the DAYOFMONTH() synonym. Prefer valid complete dates; zero-day values are incomplete and can behave differently across functions and SQL modes. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

@@ -1,6 +1,6 @@
 # Chapter 121 - Find the Maximum with MAX
 
-| Previous: [Chapter 120 - Calculate Base-Two Logarithms](./120-calculate-base-two-logarithms.md) | Next: [Chapter 121 - Find the Maximum with MAX](./121-find-the-maximum-with-max.md) |
+| Previous: [Chapter 120 - Calculate Base-Two Logarithms](./120-calculate-base-two-logarithms.md) | Next: [Chapter 122 - Find the Minimum with MIN](./122-find-the-minimum-with-min.md) |
 
 ## Core idea
 

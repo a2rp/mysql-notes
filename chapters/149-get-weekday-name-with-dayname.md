@@ -1,6 +1,6 @@
 # Chapter 149 - Get a Weekday Name with DAYNAME
 
-| Previous: [Chapter 148 - Get a Day Number with DAY](./148-get-day-number-with-day.md) | Next: [Chapter 149 - Get a Weekday Name with DAYNAME](./149-get-weekday-name-with-dayname.md) |
+| Previous: [Chapter 148 - Get a Day Number with DAY](./148-get-day-number-with-day.md) | Next: [Chapter 150 - Get the Day of the Month](./150-get-day-of-month-with-dayofmonth.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT DAYNAME(NULL) AS weekday;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-A date or time function can be applied to a literal or a column. Name computed outputs by their purpose so a report is readable.
-
-~~~sql
-SELECT record_id, DAYNAME(date_value) AS computed_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ DAYNAME() returns text, so sorting by that result sorts alphabetically rather th
 
 ## Exercises with solutions
 
-1. **Try the function on one literal.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT DAYNAME('2026-05-20') AS result;
+   SELECT DAYNAME('2026-06-01') AS weekday;
    ~~~
 
-   **Solution:** The query returns the computed value in a column named `result`.
+   **Solution:** Monday.
 
-2. **Apply it to a column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, DAYNAME(date_value) AS result
-   FROM date_records;
+   SELECT DAYNAME('2026-06-07') AS weekday;
    ~~~
 
-   **Solution:** Each row gets an output calculated from its own stored value.
+   **Solution:** Sunday.
 
-3. **Use the function safely around boundaries or missing data.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULLs unless a fallback is intentional, and use complete valid date/time values for calculations that require them.
+   **Solution:** DAYNAME() returns text, so sorting by that result sorts alphabetically rather than in calendar order. Use WEEKDAY() for a numeric Monday-first index. Locale settings affect the language of names. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

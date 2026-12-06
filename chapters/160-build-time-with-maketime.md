@@ -1,6 +1,6 @@
 # Chapter 160 - Build a Time with MAKETIME
 
-| Previous: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) | Next: [Chapter 160 - Build a Time with MAKETIME](./160-build-time-with-maketime.md) |
+| Previous: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) | Next: [Chapter 161 - Extract Microseconds with MICROSECOND](./161-extract-microseconds-with-microsecond.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT MAKETIME(8, 60, 0) AS result;
 
 **Result:** NULL or out-of-range handling; minutes should be 0 through 59
 
-## Using it with stored values
+## Using the function in a query
 
-Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
-
-~~~sql
-SELECT record_id, MAKETIME(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ TIME can represent durations beyond a daily clock range. If the values describe 
 
 ## Exercises with solutions
 
-1. **Try a literal value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT MAKETIME('2026-05-15') AS result;
+   SELECT MAKETIME(8, 5, 0) AS result;
    ~~~
 
-   **Solution:** The output column `result` contains the function's calculated value.
+   **Solution:** 08:05:00.
 
-2. **Apply it to a table.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, MAKETIME(date_value) AS result
-   FROM date_records;
+   SELECT MAKETIME(17, 45, 30) AS result;
    ~~~
 
-   **Solution:** Each row's value is calculated independently.
+   **Solution:** 17:45:30.
 
-3. **Explain one boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+   **Solution:** TIME can represent durations beyond a daily clock range. If the values describe a time of day, validate hours, minutes, and seconds against your business rules before constructing it. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

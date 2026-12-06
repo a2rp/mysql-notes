@@ -1,6 +1,6 @@
 # Chapter 103 - Calculate Inverse Tangent with ATAN
 
-| Previous: [Chapter 102 - Calculate Inverse Sine with ASIN](./102-calculate-inverse-sine-with-asin.md) | Next: [Chapter 103 - Calculate Inverse Tangent with ATAN](./103-calculate-inverse-tangent-with-atan.md) |
+| Previous: [Chapter 102 - Calculate Inverse Sine with ASIN](./102-calculate-inverse-sine-with-asin.md) | Next: [Chapter 104 - Find an Angle from Coordinates with ATAN2](./104-find-an-angle-from-coordinates-with-atan2.md) |
 
 ## Core idea
 

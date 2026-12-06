@@ -1,6 +1,6 @@
 # Chapter 111 - Convert Radians to Degrees
 
-| Previous: [Chapter 110 - Count Rows and Values with COUNT](./110-count-rows-and-values-with-count.md) | Next: [Chapter 111 - Convert Radians to Degrees](./111-convert-radians-to-degrees.md) |
+| Previous: [Chapter 110 - Count Rows and Values with COUNT](./110-count-rows-and-values-with-count.md) | Next: [Chapter 112 - Divide into Integer Quotients with DIV](./112-divide-into-integer-quotients-with-div.md) |
 
 ## Core idea
 

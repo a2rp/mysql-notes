@@ -1,6 +1,6 @@
 # Chapter 163 - Extract a Month Number with MONTH
 
-| Previous: [Chapter 162 - Extract Minutes with MINUTE](./162-extract-minute-with-minute.md) | Next: [Chapter 163 - Extract a Month Number with MONTH](./163-extract-month-number-with-month.md) |
+| Previous: [Chapter 162 - Extract Minutes with MINUTE](./162-extract-minute-with-minute.md) | Next: [Chapter 164 - Get a Month Name with MONTHNAME](./164-get-month-name-with-monthname.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT MONTH(NULL) AS month_number;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
-
-~~~sql
-SELECT record_id, MONTH(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ Grouping only by MONTH() combines the same month across all years. For year-and-
 
 ## Exercises with solutions
 
-1. **Try a literal value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT MONTH('2026-05-15') AS result;
+   SELECT MONTH('2026-01-15') AS month_number;
    ~~~
 
-   **Solution:** The output column `result` contains the function's calculated value.
+   **Solution:** 1.
 
-2. **Apply it to a table.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, MONTH(date_value) AS result
-   FROM date_records;
+   SELECT MONTH('2026-12-31') AS month_number;
    ~~~
 
-   **Solution:** Each row's value is calculated independently.
+   **Solution:** 12.
 
-3. **Explain one boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+   **Solution:** Grouping only by MONTH() combines the same month across all years. For year-and-month reporting, include the year too or use EXTRACT(YEAR_MONTH FROM date). Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

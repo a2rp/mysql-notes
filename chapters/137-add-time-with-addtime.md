@@ -1,6 +1,6 @@
 # Chapter 137 - Add Durations with ADDTIME
 
-| Previous: [Chapter 136 - Add Days and Intervals with ADDDATE](./136-add-days-to-a-date-with-adddate.md) | Next: [Chapter 137 - Add Durations with ADDTIME](./137-add-time-with-addtime.md) |
+| Previous: [Chapter 136 - Add Days and Intervals with ADDDATE](./136-add-days-to-a-date-with-adddate.md) | Next: [Chapter 138 - Get Today's Date with CURDATE](./138-get-current-date-with-curdate.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT ADDTIME('08:00:00', NULL) AS result;
 
 **Result:** NULL
 
-## Applying it to table data
+## Using the function in a query
 
-Use an alias that makes the returned date or time value clear. When filtering large tables, prefer ranges on the original indexed date/time column where possible.
-
-~~~sql
-SELECT record_id, ADDTIME(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ ADDTIME() adds a time expression, not an INTERVAL keyword. The result type follo
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT ADDTIME('2026-06-15') AS result;
+   SELECT ADDTIME('01:00:00', '02:30:00') AS total_time;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its output `result`.
+   **Solution:** 03:30:00.
 
-2. **Apply it to a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, ADDTIME(date_value) AS result
-   FROM date_records;
+   SELECT ADDTIME('23:30:00', '01:00:00') AS total_time;
    ~~~
 
-   **Solution:** It returns a calculated value for each row in the result set.
+   **Solution:** 24:30:00 for a TIME calculation.
 
-3. **Choose a safe rule for missing dates or boundary cases.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Keep NULL values visible unless the application defines a fallback. Use CASE to handle special cases and verify whether the calculation uses calendar units or elapsed time.
+   **Solution:** ADDTIME() adds a time expression, not an INTERVAL keyword. The result type follows the first argument. Use a DATETIME when crossing midnight must update a calendar date; a TIME value can represent elapsed time beyond 24 hours. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

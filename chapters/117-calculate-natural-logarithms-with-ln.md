@@ -1,6 +1,6 @@
 # Chapter 117 - Calculate Natural Logarithms with LN
 
-| Previous: [Chapter 116 - Choose the Least Value with LEAST](./116-choose-the-least-value.md) | Next: [Chapter 117 - Calculate Natural Logarithms with LN](./117-calculate-natural-logarithms-with-ln.md) |
+| Previous: [Chapter 116 - Choose the Least Value with LEAST](./116-choose-the-least-value.md) | Next: [Chapter 118 - Calculate Logarithms with LOG](./118-calculate-logarithms-with-log.md) |
 
 ## Core idea
 

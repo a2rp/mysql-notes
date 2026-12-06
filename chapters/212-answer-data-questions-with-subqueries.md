@@ -1,6 +1,6 @@
 # Chapter 212 - Answer Data Questions with Subqueries
 
-| [Previous: Chapter 211 - Follow a Steady MySQL Study Plan](./211-follow-a-steady-mysql-study-plan.md) | [All chapters](./) |
+| [Previous: Chapter 211 - Follow a Steady MySQL Study Plan](./211-follow-a-steady-mysql-study-plan.md) | [Next: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) |
 
 **Course section:** Subqueries and advanced querying
 **Prerequisites:** SELECT, WHERE, aggregate functions, and joins
@@ -300,4 +300,4 @@ ORDER BY d.department_name, e.employee_name;
 - EXISTS and NOT EXISTS are useful for checking related rows.
 - Consider NULL behavior and performance as the data grows.
 
-| [Previous: Chapter 211 - Follow a Steady MySQL Study Plan](./211-follow-a-steady-mysql-study-plan.md) | [All chapters](./) |
+| [Previous: Chapter 211 - Follow a Steady MySQL Study Plan](./211-follow-a-steady-mysql-study-plan.md) | [Next: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) |

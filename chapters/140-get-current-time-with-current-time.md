@@ -1,6 +1,6 @@
 # Chapter 140 - Get the Current Time with CURRENT_TIME
 
-| Previous: [Chapter 139 - Use CURRENT_DATE as a Date Alias](./139-use-current-date-alias.md) | Next: [Chapter 140 - Get the Current Time with CURRENT_TIME](./140-get-current-time-with-current-time.md) |
+| Previous: [Chapter 139 - Use CURRENT_DATE as a Date Alias](./139-use-current-date-alias.md) | Next: [Chapter 141 - Get the Current Timestamp with CURRENT_TIMESTAMP](./141-get-current-timestamp-with-current-timestamp.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT CURRENT_TIME + 0 AS numeric_time;
 
 **Result:** Numeric time representation such as 153045
 
-## Applying it to table data
+## Using the function in a query
 
-Use an alias that makes the returned date or time value clear. When filtering large tables, prefer ranges on the original indexed date/time column where possible.
-
-~~~sql
-SELECT record_id, CURRENT_TIME | CURRENT_TIME(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ CURRENT_TIME is the same function family as CURTIME(). Use precision from 0 thro
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT CURRENT_TIME | CURRENT_TIME('2026-06-15') AS result;
+   SELECT CURRENT_TIME AS time_now;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its output `result`.
+   **Solution:** Current time in the session time zone.
 
-2. **Apply it to a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, CURRENT_TIME | CURRENT_TIME(date_value) AS result
-   FROM date_records;
+   SELECT CURRENT_TIME() AS time_now;
    ~~~
 
-   **Solution:** It returns a calculated value for each row in the result set.
+   **Solution:** Same value as CURRENT_TIME.
 
-3. **Choose a safe rule for missing dates or boundary cases.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Keep NULL values visible unless the application defines a fallback. Use CASE to handle special cases and verify whether the calculation uses calendar units or elapsed time.
+   **Solution:** CURRENT_TIME is the same function family as CURTIME(). Use precision from 0 through 6 when fractional seconds are needed. It returns a TIME, not a date; use CURRENT_TIMESTAMP for both. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

@@ -1,0 +1,102 @@
+# Chapter 160 - Build a Time with MAKETIME
+
+| Previous: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) | Next: [Chapter 160 - Build a Time with MAKETIME](./160-build-time-with-maketime.md) |
+
+## Core idea
+
+MAKETIME(hour, minute, second) constructs a TIME value. The seconds argument can include a fractional part for fractional-second precision.
+
+## Syntax
+
+~~~sql
+MAKETIME(hour, minute, second)
+~~~
+
+## Worked examples
+
+~~~sql
+SELECT MAKETIME(8, 5, 0) AS result;
+~~~
+
+**Result:** 08:05:00
+
+~~~sql
+SELECT MAKETIME(17, 45, 30) AS result;
+~~~
+
+**Result:** 17:45:30
+
+~~~sql
+SELECT MAKETIME(1, 2, 3.456) AS result;
+~~~
+
+**Result:** 01:02:03.456000
+
+~~~sql
+SELECT MAKETIME(25, 0, 0) AS result;
+~~~
+
+**Result:** 25:00:00 as an elapsed-time style value
+
+~~~sql
+SELECT MAKETIME(8, 60, 0) AS result;
+~~~
+
+**Result:** NULL or out-of-range handling; minutes should be 0 through 59
+
+## Using it with stored values
+
+Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
+
+~~~sql
+SELECT record_id, MAKETIME(date_value) AS calculated_value
+FROM date_records;
+~~~
+
+## Common mistakes
+
+TIME can represent durations beyond a daily clock range. If the values describe a time of day, validate hours, minutes, and seconds against your business rules before constructing it.
+
+## Questions with answers
+
+1. **What does this function return?** MAKETIME(hour, minute, second) constructs a TIME value.
+2. **What calendar, clock, or output detail matters?** TIME can represent durations beyond a daily clock range. If the values describe a time of day, validate hours, minutes, and seconds against your business rules before constructing it.
+3. **How does it handle a missing argument?** A NULL temporal input generally produces NULL; keep that distinct from zero or an incomplete date.
+
+## Exercises with solutions
+
+1. **Try a literal value.**
+
+   ~~~sql
+   SELECT MAKETIME('2026-05-15') AS result;
+   ~~~
+
+   **Solution:** The output column `result` contains the function's calculated value.
+
+2. **Apply it to a table.**
+
+   ~~~sql
+   SELECT record_id, MAKETIME(date_value) AS result
+   FROM date_records;
+   ~~~
+
+   **Solution:** Each row's value is calculated independently.
+
+3. **Explain one boundary case.**
+
+   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+
+## Coding challenge with solution
+
+**Challenge:** Build a schedule TIME from separate hour and minute columns and return rows with valid clock components.
+
+~~~sql
+SELECT shift_id, MAKETIME(start_hour, start_minute, 0) AS start_time
+FROM shifts
+WHERE start_hour BETWEEN 0 AND 23
+  AND start_minute BETWEEN 0 AND 59;
+~~~
+
+**Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
+
+| Previous: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) | Next: [Chapter 161 - Extract Microseconds with MICROSECOND](./161-extract-microseconds-with-microsecond.md) |

@@ -1,6 +1,6 @@
 # Chapter 150 - Get the Day of the Month
 
-| Previous: [Chapter 149 - Get a Weekday Name with DAYNAME](./149-get-weekday-name-with-dayname.md) | Next: [Chapter 150 - Get the Day of the Month](./150-get-day-of-month-with-dayofmonth.md) |
+| Previous: [Chapter 149 - Get a Weekday Name with DAYNAME](./149-get-weekday-name-with-dayname.md) | Next: [Chapter 151 - Get a Sunday-First Weekday Number](./151-get-sunday-first-weekday-number.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT DAYOFMONTH(NULL) AS day_number;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-A date or time function can be applied to a literal or a column. Name computed outputs by their purpose so a report is readable.
-
-~~~sql
-SELECT record_id, DAYOFMONTH(date_value) AS computed_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ This is the numeric day within a month, not a weekday index. DAY() is an alias. 
 
 ## Exercises with solutions
 
-1. **Try the function on one literal.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT DAYOFMONTH('2026-05-20') AS result;
+   SELECT DAYOFMONTH('2026-01-01') AS day_number;
    ~~~
 
-   **Solution:** The query returns the computed value in a column named `result`.
+   **Solution:** 1.
 
-2. **Apply it to a column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, DAYOFMONTH(date_value) AS result
-   FROM date_records;
+   SELECT DAYOFMONTH('2026-01-31') AS day_number;
    ~~~
 
-   **Solution:** Each row gets an output calculated from its own stored value.
+   **Solution:** 31.
 
-3. **Use the function safely around boundaries or missing data.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULLs unless a fallback is intentional, and use complete valid date/time values for calculations that require them.
+   **Solution:** This is the numeric day within a month, not a weekday index. DAY() is an alias. For weekday numbering, choose DAYOFWEEK() or WEEKDAY() and pay attention to their different starting conventions. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

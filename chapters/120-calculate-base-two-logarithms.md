@@ -1,6 +1,6 @@
 # Chapter 120 - Calculate Base-Two Logarithms
 
-| Previous: [Chapter 119 - Calculate Base-Ten Logarithms](./119-calculate-base-ten-logarithms.md) | Next: [Chapter 120 - Calculate Base-Two Logarithms](./120-calculate-base-two-logarithms.md) |
+| Previous: [Chapter 119 - Calculate Base-Ten Logarithms](./119-calculate-base-ten-logarithms.md) | Next: [Chapter 121 - Find the Maximum with MAX](./121-find-the-maximum-with-max.md) |
 
 ## Core idea
 

@@ -1,6 +1,6 @@
 # Chapter 106 - Round Up with CEIL
 
-| Previous: [Chapter 105 - Calculate Averages with AVG](./105-calculate-averages-with-avg.md) | Next: [Chapter 106 - Round Up with CEIL](./106-round-up-with-ceil.md) |
+| Previous: [Chapter 105 - Calculate Averages with AVG](./105-calculate-averages-with-avg.md) | Next: [Chapter 107 - Use CEILING as an Alias for CEIL](./107-use-ceiling-as-an-alias-for-ceil.md) |
 
 ## Core idea
 

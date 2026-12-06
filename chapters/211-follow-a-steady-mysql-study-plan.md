@@ -1,9 +1,9 @@
 # Chapter 211 - Follow a Steady MySQL Study Plan
 
-| [Previous: Chapter 210 - Map Your MySQL Learning Journey](./210-map-your-mysql-learning-journey.md) | [All chapters](./) |
+| [Previous: Chapter 210 - Map Your MySQL Learning Journey](./210-map-your-mysql-learning-journey.md) | [Next: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) |
 
 **Course section:** Review, practice, and learning tools
-**Prerequisites:** Chapters 001–210
+**Prerequisites:** Chapters 001-210
 **Core idea:** A steady plan works better than trying to memorize every command at once. This four-week schedule mixes short reading sessions, hands-on queries, review, and one final project.
 
 ## Set a simple routine
@@ -103,4 +103,4 @@ ORDER BY order_count DESC, order_status;
 - Predict outputs before running queries.
 - Keep a progress log and use missed questions to choose review topics.
 
-| [Previous: Chapter 210 - Map Your MySQL Learning Journey](./210-map-your-mysql-learning-journey.md) | [All chapters](./) |
+| [Previous: Chapter 210 - Map Your MySQL Learning Journey](./210-map-your-mysql-learning-journey.md) | [Next: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) |

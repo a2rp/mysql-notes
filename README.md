@@ -2,14 +2,14 @@
 
 A complete, beginner-friendly MySQL learning path built around clear explanations, runnable examples, and deliberate practice. Move from first queries and relational tables to joins, data changes, built-in functions, review, and practical challenges.
 
-**Course size:** 211 numbered chapters across 7 learning sections.
+**Course size:** 212 numbered chapters across 8 learning sections.
 
 ## What you will learn
 
 - Understand how relational databases organize data.
 - Write queries to retrieve, filter, sort, group, and combine rows.
 - Create and modify databases, tables, and constraints.
-- Use MySQL string, numeric, date/time, conversion, and session functions.
+- Use subqueries and MySQL string, numeric, date/time, conversion, and session functions.
 - Handle NULL values and make data changes carefully.
 - Practice with worked examples, solved exercises, quizzes, and small projects.
 
@@ -269,6 +269,12 @@ Use the roadmap and study schedule to guide your next learning steps.
 
 - [Chapter 210 - Map Your MySQL Learning Journey](./chapters/210-map-your-mysql-learning-journey.md)
 - [Chapter 211 - Follow a Steady MySQL Study Plan](./chapters/211-follow-a-steady-mysql-study-plan.md)
+
+### Chapter 212 - Subqueries
+
+Nest one query inside another to filter, compare, summarize, and check related rows.
+
+- [Chapter 212 - Answer Data Questions with Subqueries](./chapters/212-answer-data-questions-with-subqueries.md)
 
 ## A practical study routine
 

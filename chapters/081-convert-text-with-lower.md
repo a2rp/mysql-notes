@@ -1,6 +1,6 @@
 # Chapter 081 - Convert Text to Lowercase with LOWER
 
-| [Previous: Find a Value Position with FIELD](./080-find-a-value-position-with-field.md) | [Next: Format Numbers for Display with FORMAT](./082-format-numbers-for-display.md) |
+| [Previous: Find a Substring with LOCATE](./080-find-a-substring-with-locate.md) | [Next: Pad Text on the Left with LPAD](./082-pad-text-on-the-left-with-lpad.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -47,4 +47,4 @@ ORDER BY category_label;
 ~~~
 The underlying category field remains unchanged.
 
-| [Previous: Find a Value Position with FIELD](./080-find-a-value-position-with-field.md) | [Next: Format Numbers for Display with FORMAT](./082-format-numbers-for-display.md) |
+| [Previous: Find a Substring with LOCATE](./080-find-a-substring-with-locate.md) | [Next: Pad Text on the Left with LPAD](./082-pad-text-on-the-left-with-lpad.md) |

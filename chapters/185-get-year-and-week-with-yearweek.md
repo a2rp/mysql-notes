@@ -1,6 +1,6 @@
 # Chapter 185 - Get Week-Year with YEARWEEK
 
-| Previous: [Chapter 184 - Extract a Year with YEAR](./184-extract-year-with-year.md) | Next: [Chapter 185 - Get Week-Year with YEARWEEK](./185-get-year-and-week-with-yearweek.md) |
+| Previous: [Chapter 184 - Extract a Year with YEAR](./184-extract-year-with-year.md) | Next: [All chapters](./) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT YEARWEEK(NULL, 3) AS week_year;
 
 **Result:** NULL
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT YEARWEEK('2026-01-01', 3) AS week_year;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ Specify a mode to make the first weekday and week-1 rule explicit. YEARWEEK() is
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
    SELECT YEARWEEK('2026-01-01', 3) AS week_year;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** 202601.
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, YEARWEEK(temporal_value) AS result
-   FROM temporal_records;
+   SELECT YEARWEEK('2026-12-31', 3) AS week_year;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** 202653.
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** Specify a mode to make the first weekday and week-1 rule explicit. YEARWEEK() is preferable to concatenating YEAR(date) with WEEK(date) because the week-year can differ from the calendar year around New Year. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

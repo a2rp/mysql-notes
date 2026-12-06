@@ -1,6 +1,6 @@
 # Chapter 109 - Calculate Cotangent with COT
 
-| Previous: [Chapter 108 - Calculate Cosine with COS](./108-calculate-cosine-with-cos.md) | Next: [Chapter 109 - Calculate Cotangent with COT](./109-calculate-cotangent-with-cot.md) |
+| Previous: [Chapter 108 - Calculate Cosine with COS](./108-calculate-cosine-with-cos.md) | Next: [Chapter 110 - Count Rows and Values with COUNT](./110-count-rows-and-values-with-count.md) |
 
 ## Core idea
 

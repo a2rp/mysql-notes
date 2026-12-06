@@ -1,6 +1,6 @@
 # Chapter 116 - Choose the Least Value with LEAST
 
-| Previous: [Chapter 115 - Choose the Greatest Value with GREATEST](./115-choose-the-greatest-value.md) | Next: [Chapter 116 - Choose the Least Value with LEAST](./116-choose-the-least-value.md) |
+| Previous: [Chapter 115 - Choose the Greatest Value with GREATEST](./115-choose-the-greatest-value.md) | Next: [Chapter 117 - Calculate Natural Logarithms with LN](./117-calculate-natural-logarithms-with-ln.md) |
 
 ## Core idea
 

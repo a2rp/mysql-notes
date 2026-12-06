@@ -1,6 +1,6 @@
 # Chapter 100 - Find Distance from Zero with ABS
 
-| Previous: [Chapter 099 - Convert Text to Uppercase with UPPER](./099-convert-text-to-uppercase-with-upper.md) | Next: [Chapter 100 - Find Distance from Zero with ABS](./100-find-distance-from-zero-with-abs.md) |
+| Previous: [Chapter 099 - Convert Text to Uppercase with UPPER](./099-convert-text-to-uppercase-with-upper.md) | Next: [Chapter 101 - Calculate Inverse Cosine with ACOS](./101-calculate-inverse-cosine-with-acos.md) |
 
 ## Core idea
 

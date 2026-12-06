@@ -1,6 +1,6 @@
 # Chapter 082 - Pad Text on the Left with LPAD
 
-| [Previous: Search a Comma-Separated List with FIND_IN_SET](./081-search-a-comma-list-with-find-in-set.md) | [Next: Replace Part of a String with INSERT](./083-replace-text-with-insert.md) |
+| [Previous: Convert Text to Lowercase with LOWER](./081-convert-text-with-lower.md) | [Next: Trim Leading Spaces with LTRIM](./083-trim-left-spaces-with-ltrim.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -47,4 +47,4 @@ FROM products;
 ~~~
 CAST turns the numeric ID into text before padding.
 
-| [Previous: Search a Comma-Separated List with FIND_IN_SET](./081-search-a-comma-list-with-find-in-set.md) | [Next: Replace Part of a String with INSERT](./083-replace-text-with-insert.md) |
+| [Previous: Convert Text to Lowercase with LOWER](./081-convert-text-with-lower.md) | [Next: Trim Leading Spaces with LTRIM](./083-trim-left-spaces-with-ltrim.md) |

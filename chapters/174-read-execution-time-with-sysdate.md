@@ -1,6 +1,6 @@
 # Chapter 174 - Read Execution Time with SYSDATE
 
-| Previous: [Chapter 173 - Subtract Durations with SUBTIME](./173-subtract-time-with-subtime.md) | Next: [Chapter 174 - Read Execution Time with SYSDATE](./174-read-execution-time-with-sysdate.md) |
+| Previous: [Chapter 173 - Subtract Durations with SUBTIME](./173-subtract-time-with-subtime.md) | Next: [Chapter 175 - Extract Time with TIME](./175-extract-time-with-time.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT SYSDATE(6) AS microsecond_time;
 
 **Result:** Execution time with up to six fractional digits
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, SYSDATE(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ SYSDATE() is not constant within a statement and can behave differently from NOW
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT SYSDATE('2026-09-20') AS result;
+   SELECT SYSDATE() AS execution_time;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** Current execution time.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, SYSDATE(temporal_value) AS result
-   FROM temporal_records;
+   SELECT SYSDATE(3) AS precise_execution_time;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** Execution time with millisecond precision.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** SYSDATE() is not constant within a statement and can behave differently from NOW() in replication and deterministic contexts. Use NOW() for one consistent statement timestamp; use SYSDATE() only when actual execution-time behavior is intended. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

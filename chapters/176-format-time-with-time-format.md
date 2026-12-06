@@ -1,6 +1,6 @@
 # Chapter 176 - Format Time Values with TIME_FORMAT
 
-| Previous: [Chapter 175 - Extract Time with TIME](./175-extract-time-with-time.md) | Next: [Chapter 176 - Format Time Values with TIME_FORMAT](./176-format-time-with-time-format.md) |
+| Previous: [Chapter 175 - Extract Time with TIME](./175-extract-time-with-time.md) | Next: [Chapter 177 - Convert Durations to Seconds with TIME_TO_SEC](./177-convert-time-to-seconds.md) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT TIME_FORMAT(NULL, '%H:%i') AS result;
 
 **Result:** NULL
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT TIME_FORMAT('15:04:09', '%H:%i') AS display_time;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ TIME_FORMAT() returns text rather than a TIME value. Common markers include %H 2
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT TIME_FORMAT('15:04:09', '%H:%i') AS display_time;
+   SELECT TIME_FORMAT('15:04:09', '%H:%i:%s') AS display_time;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** 15:04:09.
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, TIME_FORMAT(temporal_value) AS result
-   FROM temporal_records;
+   SELECT TIME_FORMAT('15:04:09', '%h:%i %p') AS display_time;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** 03:04 PM.
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** TIME_FORMAT() returns text rather than a TIME value. Common markers include %H 24-hour, %h 12-hour, %i minutes, %s seconds, and %p AM/PM. For date parts, use DATE_FORMAT(). Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

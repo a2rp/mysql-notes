@@ -1,6 +1,6 @@
 # Chapter 132 - Find Square Roots with SQRT
 
-| Previous: [Chapter 131 - Calculate Sine with SIN](./131-calculate-sine-with-sin.md) | Next: [Chapter 132 - Find Square Roots with SQRT](./132-find-square-roots-with-sqrt.md) |
+| Previous: [Chapter 131 - Calculate Sine with SIN](./131-calculate-sine-with-sin.md) | Next: [Chapter 133 - Add Values with SUM](./133-add-values-with-sum.md) |
 
 ## Core idea
 

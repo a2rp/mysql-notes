@@ -1,6 +1,6 @@
 # Chapter 184 - Extract a Year with YEAR
 
-| Previous: [Chapter 183 - Get a Calendar Week with WEEKOFYEAR](./183-get-week-number-with-weekofyear.md) | Next: [Chapter 184 - Extract a Year with YEAR](./184-extract-year-with-year.md) |
+| Previous: [Chapter 183 - Get a Calendar Week with WEEKOFYEAR](./183-get-week-number-with-weekofyear.md) | Next: [Chapter 185 - Get Week-Year with YEARWEEK](./185-get-year-and-week-with-yearweek.md) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT YEAR(NULL) AS year_number;
 
 **Result:** NULL
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT YEAR('2026-07-15') AS year_number;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ YEAR() returns the calendar year, not a fiscal year or week-year. Use YEARWEEK()
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
    SELECT YEAR('2026-07-15') AS year_number;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** 2026.
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, YEAR(temporal_value) AS result
-   FROM temporal_records;
+   SELECT YEAR(CURRENT_DATE) AS this_year;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** Current session year.
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** YEAR() returns the calendar year, not a fiscal year or week-year. Use YEARWEEK() for week-based reporting and explicit calendar logic for fiscal years. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

@@ -3,7 +3,7 @@
 | [Previous: Chapter 208 - Build SQL Skill with Solved Exercises](./208-build-skill-with-solved-sql-exercises.md) | [Next: Chapter 210 - Map Your MySQL Learning Journey](./210-map-your-mysql-learning-journey.md) |
 
 **Course section:** Review, practice, and learning tools
-**Prerequisites:** Chapters 001–208
+**Prerequisites:** Chapters 001â€“208
 **Core idea:** A coding challenge combines multiple SQL skills into a realistic task. This chapter builds a small library report from a compact dataset and solves three challenges step by step.
 
 ## Challenge workspace
@@ -40,7 +40,9 @@ INSERT INTO loans VALUES
   (504, 4, 'Noor', 3);
 ~~~
 
-## Challenge 1: Availability catalogue
+## Coding challenge
+
+### Challenge 1: Availability catalogue
 
 Show all books, their genre, and a friendly availability label. Put available titles first, then sort alphabetically.
 

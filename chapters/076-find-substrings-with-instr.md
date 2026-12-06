@@ -1,94 +1,50 @@
 # Chapter 076 - Find Substrings with INSTR
 
-| [Previous: Replace Part of a String with INSERT](./075-replace-text-with-insert.md) | [Next: ## The idea
-INSTR(string, substring) returns the 1-based position of the first occurrence of substring inside string. It returns 0 when no match is found.
-
-## Examples
-~~~sql
-SELECT INSTR('database', 'base') AS position; -- 5
-SELECT INSTR('database', 'table') AS position; -- 0
-~~~
-
-Search a column:
-~~~sql
-SELECT product_name
-FROM products
-WHERE INSTR(product_name, 'Desk') > 0;
-~~~
-Matching behavior can depend on the collation. INSTR uses the argument order string first, substring second.
-
-## Questions with answers
-1. What is the first character position? 1.
-2. What does 0 indicate? The substring was not found.
-3. Which argument comes first? The larger string, then the substring to search for.
-
-## Exercises with solutions
-1. Find 'SQL' in 'Learn SQL today'.
-~~~sql
-SELECT INSTR('Learn SQL today', 'SQL') AS position; -- 7
-~~~
-2. Select product names containing 'Book'.
-~~~sql
-SELECT product_name
-FROM products
-WHERE INSTR(product_name, 'Book') > 0;
-~~~
-
-## Coding challenge: locate a separator
-Return codes containing a dash and the dash's character position.
-~~~sql
-SELECT code, INSTR(code, '-') AS dash_position
-FROM inventory_codes
-WHERE INSTR(code, '-') > 0;
-~~~
-The WHERE clause removes rows without a dash, so every result has a positive position.](./077-convert-text-to-lowercase-with-lcase.md) |
+| [Previous: Read a Character Code with ASCII](./075-read-a-character-code-with-ascii.md) | [Next: Use CHARACTER_LENGTH as a Clear Alias](./077-use-character-length-alias.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
 **Prerequisites:** Chapter 075
 **Core idea:** Find Substrings with INSTR with practical query examples and solved practice.
 
-undefined
-
-| [Previous: Replace Part of a String with INSERT](./075-replace-text-with-insert.md) | [Next: ## The idea
-INSTR(string, substring) returns the 1-based position of the first occurrence of substring inside string. It returns 0 when no match is found.
+## The idea
+INSTR(text, substring) returns the 1-based position of the first occurrence of substring. It returns 0 when no match exists.
 
 ## Examples
 ~~~sql
 SELECT INSTR('database', 'base') AS position; -- 5
 SELECT INSTR('database', 'table') AS position; -- 0
 ~~~
-
-Search a column:
+Filter rows containing a word:
 ~~~sql
 SELECT product_name
 FROM products
 WHERE INSTR(product_name, 'Desk') > 0;
 ~~~
-Matching behavior can depend on the collation. INSTR uses the argument order string first, substring second.
+The search follows applicable string comparison rules.
 
 ## Questions with answers
-1. What is the first character position? 1.
-2. What does 0 indicate? The substring was not found.
-3. Which argument comes first? The larger string, then the substring to search for.
+1. What does 0 mean? The substring was not found.
+2. Which argument comes first? The larger text, then the substring.
+3. Does position begin at 0? No, it begins at 1.
 
 ## Exercises with solutions
 1. Find 'SQL' in 'Learn SQL today'.
 ~~~sql
-SELECT INSTR('Learn SQL today', 'SQL') AS position; -- 7
+SELECT INSTR('Learn SQL today', 'SQL'); -- 7
 ~~~
 2. Select product names containing 'Book'.
 ~~~sql
-SELECT product_name
-FROM products
+SELECT product_name FROM products
 WHERE INSTR(product_name, 'Book') > 0;
 ~~~
 
-## Coding challenge: locate a separator
-Return codes containing a dash and the dash's character position.
+## Coding challenge: locate code separators
 ~~~sql
 SELECT code, INSTR(code, '-') AS dash_position
 FROM inventory_codes
 WHERE INSTR(code, '-') > 0;
 ~~~
-The WHERE clause removes rows without a dash, so every result has a positive position.](./077-convert-text-to-lowercase-with-lcase.md) |
+The filter keeps only records with a dash.
+
+| [Previous: Read a Character Code with ASCII](./075-read-a-character-code-with-ascii.md) | [Next: Use CHARACTER_LENGTH as a Clear Alias](./077-use-character-length-alias.md) |

@@ -1,6 +1,6 @@
 # Chapter 222 - Back Up and Restore a Database
 
-| [Previous: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) | [All chapters](./) |
+| [Previous: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) | [Next: Chapter 223 - Create Reusable Stored Functions](./223-create-reusable-stored-functions.md) |
 
 **Course section:** Advanced SQL topics
 **Prerequisites:** Databases, tables, command-line basics, and database users
@@ -239,4 +239,4 @@ If the imported file contains its own database selection statements, inspect it 
 - Restore into a separate database when testing.
 - Verify the recovered data and objects; a backup is not proven until a restore succeeds.
 
-| [Previous: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) | [All chapters](./) |
+| [Previous: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) | [Next: Chapter 223 - Create Reusable Stored Functions](./223-create-reusable-stored-functions.md) |

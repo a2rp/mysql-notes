@@ -1,6 +1,6 @@
 # Chapter 181 - Get a Week Number with WEEK
 
-| Previous: [Chapter 180 - Convert Dates to Day Numbers with TO_DAYS](./180-convert-dates-to-day-numbers-with-to-days.md) | Next: [Chapter 181 - Get a Week Number with WEEK](./181-get-week-number-with-week.md) |
+| Previous: [Chapter 180 - Convert Dates to Day Numbers with TO_DAYS](./180-convert-dates-to-day-numbers-with-to-days.md) | Next: [Chapter 182 - Get a Monday-First Weekday Index with WEEKDAY](./182-get-monday-first-weekday-index.md) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT WEEK(NULL, 3) AS week_number;
 
 **Result:** NULL
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT WEEK('2026-01-01', 3) AS week_number;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ Always choose a mode explicitly for predictable reports. Different modes define 
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
    SELECT WEEK('2026-01-01', 3) AS week_number;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** 1 under Monday-first mode 3.
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, WEEK(temporal_value) AS result
-   FROM temporal_records;
+   SELECT WEEK('2026-01-04', 3) AS week_number;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** 1.
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** Always choose a mode explicitly for predictable reports. Different modes define Sunday/Monday starts and week 1 differently. Pair the week number with YEARWEEK() or the correct week-year so dates near New Year are not assigned to the wrong year. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

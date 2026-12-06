@@ -1,6 +1,6 @@
 # Chapter 216 - Organize Queries with Common Table Expressions
 
-| [Previous: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) | [All chapters](./) |
+| [Previous: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) | [Next: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) |
 
 **Course section:** Advanced query patterns
 **Prerequisites:** SELECT, subqueries, UNION, and aggregate functions
@@ -235,4 +235,4 @@ FROM even_numbers;
 - Add a clear base case and stop condition.
 - Choose CTEs for readability, not because they guarantee faster execution.
 
-| [Previous: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) | [All chapters](./) |
+| [Previous: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) | [Next: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) |

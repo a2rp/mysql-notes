@@ -1,6 +1,6 @@
 # Chapter 156 - Find Month End with LAST_DAY
 
-| Previous: [Chapter 155 - Get the Hour with HOUR](./155-get-hour-from-time-with-hour.md) | Next: [Chapter 156 - Find Month End with LAST_DAY](./156-find-month-end-with-last-day.md) |
+| Previous: [Chapter 155 - Get the Hour with HOUR](./155-get-hour-from-time-with-hour.md) | Next: [Chapter 157 - Use LOCALTIME as a Current Timestamp Alias](./157-use-localtime-as-current-timestamp-alias.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT LAST_DAY(NULL) AS month_end;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
-
-~~~sql
-SELECT record_id, LAST_DAY(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ LAST_DAY() returns a DATE. It does not return the number of days in the month. U
 
 ## Exercises with solutions
 
-1. **Try a literal value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT LAST_DAY('2026-05-15') AS result;
+   SELECT LAST_DAY('2026-02-10') AS month_end;
    ~~~
 
-   **Solution:** The output column `result` contains the function's calculated value.
+   **Solution:** 2026-02-28.
 
-2. **Apply it to a table.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, LAST_DAY(date_value) AS result
-   FROM date_records;
+   SELECT LAST_DAY('2024-02-10') AS month_end;
    ~~~
 
-   **Solution:** Each row's value is calculated independently.
+   **Solution:** 2024-02-29 in a leap year.
 
-3. **Explain one boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+   **Solution:** LAST_DAY() returns a DATE. It does not return the number of days in the month. Use DAY(LAST_DAY(date)) when you need the number of days. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

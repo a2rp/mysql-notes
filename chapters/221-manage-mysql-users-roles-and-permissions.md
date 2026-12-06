@@ -1,6 +1,6 @@
 # Chapter 221 - Manage MySQL Users, Roles, and Permissions
 
-| [Previous: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) | [All chapters](./) |
+| [Previous: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) | [Next: Chapter 222 - Back Up and Restore a Database](./222-back-up-and-restore-a-database.md) |
 
 **Course section:** Advanced SQL topics
 **Prerequisites:** Databases, tables, and basic SQL statements
@@ -232,4 +232,4 @@ The dashboard gets read access. Enrollment staff can read, insert, and update en
 - Roles make reusable privilege bundles for different responsibilities.
 - Narrow access, protected secrets, and regular review make account permissions safer.
 
-| [Previous: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) | [All chapters](./) |
+| [Previous: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) | [Next: Chapter 222 - Back Up and Restore a Database](./222-back-up-and-restore-a-database.md) |

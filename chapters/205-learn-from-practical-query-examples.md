@@ -1,9 +1,9 @@
 # Chapter 205 - Learn SQL Through Practical Query Examples
 
-| [Previous: [Chapter 204 - Check Server Version with VERSION](./204-check-server-release-with-version.md)] | [Next: [Chapter 206 - Practice Running and Reading SQL](./206-practice-running-and-reading-sql.md)] |
+| [Previous: Chapter 204 - Check Server Version with VERSION](./204-check-server-release-with-version.md) | [Next: Chapter 206 - Practice Running and Reading SQL](./206-practice-running-and-reading-sql.md) |
 
 **Course section:** Review, practice, and learning tools
-**Prerequisites:** Chapters 001â€“204
+**Prerequisites:** Chapters 001Ã¢â‚¬â€œ204
 **Core idea:** A practical example connects SQL syntax to a useful result. This chapter builds a tiny shop dataset and uses it to practice reading, filtering, grouping, joining, and changing data.
 
 ## Create a small practice dataset
@@ -235,4 +235,4 @@ ORDER BY stock ASC, product_name;
 - Combine filters, joins, grouping, and sorting to shape useful results.
 - Preview affected rows before changing data.
 
-| [Previous: [Chapter 204 - Check Server Version with VERSION](./204-check-server-release-with-version.md)] | [Next: [Chapter 206 - Practice Running and Reading SQL](./206-practice-running-and-reading-sql.md)] |
+| [Previous: Chapter 204 - Check Server Version with VERSION](./204-check-server-release-with-version.md) | [Next: Chapter 206 - Practice Running and Reading SQL](./206-practice-running-and-reading-sql.md) |

@@ -1,6 +1,6 @@
 # Chapter 119 - Calculate Base-Ten Logarithms
 
-| Previous: [Chapter 118 - Calculate Logarithms with LOG](./118-calculate-logarithms-with-log.md) | Next: [Chapter 119 - Calculate Base-Ten Logarithms](./119-calculate-base-ten-logarithms.md) |
+| Previous: [Chapter 118 - Calculate Logarithms with LOG](./118-calculate-logarithms-with-log.md) | Next: [Chapter 120 - Calculate Base-Two Logarithms](./120-calculate-base-two-logarithms.md) |
 
 ## Core idea
 

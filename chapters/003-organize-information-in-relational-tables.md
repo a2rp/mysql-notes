@@ -1,4 +1,4 @@
-| [Previous: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) | [All chapters](../README.md) |
+| [Previous: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) | [All chapters](./) |
 | --- | ---: |
 
 # 003 - Organize Information in Relational Tables
@@ -252,5 +252,5 @@ JOIN books
 
 The `borrowings` table links a reader to a book and records the date. `returned_on` can be `NULL` while the book has not yet been returned. Keeping each kind of record in its own table avoids repeating reader and book details.
 
-| [Previous: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) | [All chapters](../README.md) |
+| [Previous: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) | [All chapters](./) |
 | --- | ---: |

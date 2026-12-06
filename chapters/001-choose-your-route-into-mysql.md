@@ -1,4 +1,4 @@
-| [All chapters](../README.md) | [Next: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) |
+| [All chapters](./) | [Next: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) |
 | --- | ---: |
 
 # 001 - Choose Your Route into MySQL
@@ -132,5 +132,5 @@ SELECT
 
 The query returns one row with three clearly labeled columns. `CURRENT_DATE()` asks MySQL for the current date, so the date changes when the query is run on another day.
 
-| [All chapters](../README.md) | [Next: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) |
+| [All chapters](./) | [Next: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) |
 | --- | ---: |

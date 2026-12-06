@@ -1,6 +1,6 @@
 # Chapter 230 - Schedule Recurring Tasks with Events
 
-| [Previous: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) | [All chapters](./) |
+| [Previous: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) | [Next: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** Stored procedures, triggers, date intervals, and permissions
@@ -228,4 +228,4 @@ DO
 - Use one-time `AT` schedules or recurring `EVERY` schedules with optional start and end times.
 - Make scheduled work safe to repeat, observable, and limited to appropriate privileges.
 
-| [Previous: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) | [All chapters](./) |
+| [Previous: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) | [Next: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) |

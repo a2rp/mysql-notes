@@ -1,6 +1,6 @@
 # Chapter 113 - Calculate Exponents with EXP
 
-| Previous: [Chapter 112 - Divide into Integer Quotients with DIV](./112-divide-into-integer-quotients-with-div.md) | Next: [Chapter 113 - Calculate Exponents with EXP](./113-calculate-exponents-with-exp.md) |
+| Previous: [Chapter 112 - Divide into Integer Quotients with DIV](./112-divide-into-integer-quotients-with-div.md) | Next: [Chapter 114 - Round Down with FLOOR](./114-round-down-with-floor.md) |
 
 ## Core idea
 

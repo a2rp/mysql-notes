@@ -1,6 +1,6 @@
 # Chapter 229 - Model Places with Spatial Data
 
-| [Previous: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) | [All chapters](./) |
+| [Previous: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) | [Next: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** Data types, indexes, and basic geometry
@@ -244,4 +244,4 @@ LIMIT 1;
 - Spatial indexes require appropriate column definitions and help with candidate filtering.
 - Choose exact predicates and distance functions that match the coordinate system and accuracy needs.
 
-| [Previous: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) | [All chapters](./) |
+| [Previous: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) | [Next: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) |

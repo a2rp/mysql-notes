@@ -2,7 +2,7 @@
 
 A complete, beginner-friendly MySQL learning path built around clear explanations, runnable examples, and deliberate practice. Move from first queries and relational tables to joins, data changes, built-in functions, review, and practical challenges.
 
-**Course size:** 229 numbered chapters across 10 learning sections.
+**Course size:** 230 numbered chapters across 10 learning sections.
 
 ## What you will learn
 
@@ -287,7 +287,7 @@ Nest one query inside another to filter, compare, summarize, and check related r
 - [Chapter 222 - Back Up and Restore a Database](./chapters/222-back-up-and-restore-a-database.md)
 - [Chapter 223 - Create Reusable Stored Functions](./chapters/223-create-reusable-stored-functions.md)
 
-### Chapters 224-229 - Database Design and Operations
+### Chapters 224-230 - Database Design and Operations
 
 Plan relational tables, normalize data, and build confidence with MySQL platform features and administration.
 
@@ -297,6 +297,7 @@ Plan relational tables, normalize data, and build confidence with MySQL platform
 - [Chapter 227 - Design Indexes for Real Queries](./chapters/227-design-indexes-for-real-queries.md)
 - [Chapter 228 - Search Articles with Full-Text Indexes](./chapters/228-search-articles-with-full-text-indexes.md)
 - [Chapter 229 - Model Places with Spatial Data](./chapters/229-model-places-with-spatial-data.md)
+- [Chapter 230 - Schedule Recurring Tasks with Events](./chapters/230-schedule-recurring-tasks-with-events.md)
 
 ## A practical study routine
 

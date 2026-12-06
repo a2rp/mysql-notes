@@ -1,6 +1,6 @@
 # Chapter 223 - Create Reusable Stored Functions
 
-| [Previous: Chapter 222 - Back Up and Restore a Database](./222-back-up-and-restore-a-database.md) | [All chapters](./) |
+| [Previous: Chapter 222 - Back Up and Restore a Database](./222-back-up-and-restore-a-database.md) | [Next: Chapter 224 - Design Relational Schemas and Normalize Data](./224-design-relational-schemas-and-normalize-data.md) |
 
 **Course section:** Advanced SQL topics
 **Prerequisites:** CREATE ROUTINE, parameters, data types, and basic SELECT expressions
@@ -237,4 +237,4 @@ Expected results: `0.00`, `8.00`, and NULL, respectively.
 - Declare determinism and data-access characteristics accurately.
 - Keep functions focused, predictable, and efficient when used over many rows.
 
-| [Previous: Chapter 222 - Back Up and Restore a Database](./222-back-up-and-restore-a-database.md) | [All chapters](./) |
+| [Previous: Chapter 222 - Back Up and Restore a Database](./222-back-up-and-restore-a-database.md) | [Next: Chapter 224 - Design Relational Schemas and Normalize Data](./224-design-relational-schemas-and-normalize-data.md) |

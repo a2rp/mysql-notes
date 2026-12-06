@@ -1,6 +1,6 @@
 # Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints
 
-| [Previous: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) | [All chapters](./) |
+| [Previous: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) | [Next: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) |
 
 **Course section:** Transactions and safe data changes
 **Prerequisites:** Chapter 213 and UPDATE statements
@@ -226,4 +226,4 @@ WHERE wallet_id = 3;
 - Savepoints support partial undo inside a transaction.
 - Make the commit decision only after checking validation results.
 
-| [Previous: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) | [All chapters](./) |
+| [Previous: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) | [Next: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) |

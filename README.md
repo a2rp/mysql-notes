@@ -2,7 +2,7 @@
 
 A complete, beginner-friendly MySQL learning path built around clear explanations, runnable examples, and deliberate practice. Move from first queries and relational tables to joins, data changes, built-in functions, review, and practical challenges.
 
-**Course size:** 214 numbered chapters across 9 learning sections.
+**Course size:** 215 numbered chapters across 9 learning sections.
 
 ## What you will learn
 
@@ -270,13 +270,14 @@ Use the roadmap and study schedule to guide your next learning steps.
 - [Chapter 210 - Map Your MySQL Learning Journey](./chapters/210-map-your-mysql-learning-journey.md)
 - [Chapter 211 - Follow a Steady MySQL Study Plan](./chapters/211-follow-a-steady-mysql-study-plan.md)
 
-### Chapters 212-214 - Advanced SQL Topics
+### Chapters 212-215 - Advanced SQL Topics
 
 Nest one query inside another to filter, compare, summarize, and check related rows.
 
 - [Chapter 212 - Answer Data Questions with Subqueries](./chapters/212-answer-data-questions-with-subqueries.md)
 - [Chapter 213 - Protect Related Changes with Transactions](./chapters/213-protect-related-changes-with-transactions.md)
 - [Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./chapters/214-control-transactions-with-savepoints.md)
+- [Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./chapters/215-understand-concurrency-locks-and-isolation.md)
 
 ## A practical study routine
 

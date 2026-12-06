@@ -1,6 +1,6 @@
 # Chapter 077 - Convert Text to Lowercase with LCASE
 
-| [Previous: Count Characters with CHAR_LENGTH](./076-count-characters-with-char-length.md) | [Next: Join Text with CONCAT](./078-join-text-with-concat.md) |
+| [Previous: Find Substrings with INSTR](./076-find-substrings-with-instr.md) | [Next: Take Text from the Left with LEFT](./078-take-text-from-the-left-with-left.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -47,4 +47,4 @@ ORDER BY category_label;
 ~~~
 This changes display values only.
 
-| [Previous: Count Characters with CHAR_LENGTH](./076-count-characters-with-char-length.md) | [Next: Join Text with CONCAT](./078-join-text-with-concat.md) |
+| [Previous: Find Substrings with INSTR](./076-find-substrings-with-instr.md) | [Next: Take Text from the Left with LEFT](./078-take-text-from-the-left-with-left.md) |

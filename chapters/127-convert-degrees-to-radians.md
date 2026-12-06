@@ -1,6 +1,6 @@
 # Chapter 127 - Convert Degrees to Radians
 
-| Previous: [Chapter 126 - Use POWER as an Alias for POW](./126-use-power-as-an-alias-for-pow.md) | Next: [Chapter 127 - Convert Degrees to Radians](./127-convert-degrees-to-radians.md) |
+| Previous: [Chapter 126 - Use POWER as an Alias for POW](./126-use-power-as-an-alias-for-pow.md) | Next: [Chapter 128 - Generate Random Values with RAND](./128-generate-random-values-with-rand.md) |
 
 ## Core idea
 

@@ -39,10 +39,10 @@ SELECT MAKETIME(25, 0, 0) AS result;
 **Result:** 25:00:00 as an elapsed-time style value
 
 ~~~sql
-SELECT MAKETIME(8, 60, 0) AS result;
+SELECT MAKETIME(8, 5, 0.25) AS result;
 ~~~
 
-**Result:** NULL or out-of-range handling; minutes should be 0 through 59
+**Result:** 08:05:00.250000; fractional seconds are preserved
 
 ## Using the function in a query
 

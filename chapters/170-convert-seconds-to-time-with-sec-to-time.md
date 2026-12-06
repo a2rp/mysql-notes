@@ -1,6 +1,6 @@
 # Chapter 170 - Convert Seconds with SEC_TO_TIME
 
-| Previous: [Chapter 169 - Extract Seconds with SECOND](./169-extract-seconds-with-second.md) | Next: [Chapter 170 - Convert Seconds with SEC_TO_TIME](./170-convert-seconds-to-time-with-sec-to-time.md) |
+| Previous: [Chapter 169 - Extract Seconds with SECOND](./169-extract-seconds-with-second.md) | Next: [Chapter 171 - Parse Date Text with STR_TO_DATE](./171-parse-date-text-with-str-to-date.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT SEC_TO_TIME(NULL) AS duration;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, SEC_TO_TIME(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ The output is a TIME duration, not a date or timestamp. MySQL TIME values have a
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT SEC_TO_TIME('2026-09-20') AS result;
+   SELECT SEC_TO_TIME(90) AS duration;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** 00:01:30.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, SEC_TO_TIME(temporal_value) AS result
-   FROM temporal_records;
+   SELECT SEC_TO_TIME(3661) AS duration;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** 01:01:01.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** The output is a TIME duration, not a date or timestamp. MySQL TIME values have a supported range; values beyond that range can be clipped or otherwise constrained. Keep large durations as numeric seconds if the full range matters. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

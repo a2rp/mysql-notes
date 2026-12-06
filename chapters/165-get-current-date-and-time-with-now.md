@@ -1,6 +1,6 @@
 # Chapter 165 - Get the Current Date and Time with NOW
 
-| Previous: [Chapter 164 - Get a Month Name with MONTHNAME](./164-get-month-name-with-monthname.md) | Next: [Chapter 165 - Get the Current Date and Time with NOW](./165-get-current-date-and-time-with-now.md) |
+| Previous: [Chapter 164 - Get a Month Name with MONTHNAME](./164-get-month-name-with-monthname.md) | Next: [Chapter 166 - Add Months to a Period with PERIOD_ADD](./166-add-months-to-period-with-period-add.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT NOW() = CURRENT_TIMESTAMP AS same_value;
 
 **Result:** 1 (true) within the query
 
-## Using it with stored values
+## Using the function in a query
 
-Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
-
-~~~sql
-SELECT record_id, NOW(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ NOW() uses the session time zone and is evaluated once at the beginning of a que
 
 ## Exercises with solutions
 
-1. **Try a literal value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT NOW('2026-05-15') AS result;
+   SELECT NOW() AS captured_at;
    ~~~
 
-   **Solution:** The output column `result` contains the function's calculated value.
+   **Solution:** Current session datetime.
 
-2. **Apply it to a table.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, NOW(date_value) AS result
-   FROM date_records;
+   SELECT NOW(3) AS captured_at;
    ~~~
 
-   **Solution:** Each row's value is calculated independently.
+   **Solution:** Datetime with three fractional digits.
 
-3. **Explain one boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+   **Solution:** NOW() uses the session time zone and is evaluated once at the beginning of a query. For a time that advances during statement execution, SYSDATE() behaves differently. Use UTC_TIMESTAMP() when UTC is required. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

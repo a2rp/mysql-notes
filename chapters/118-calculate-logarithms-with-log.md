@@ -1,6 +1,6 @@
 # Chapter 118 - Calculate Logarithms with LOG
 
-| Previous: [Chapter 117 - Calculate Natural Logarithms with LN](./117-calculate-natural-logarithms-with-ln.md) | Next: [Chapter 118 - Calculate Logarithms with LOG](./118-calculate-logarithms-with-log.md) |
+| Previous: [Chapter 117 - Calculate Natural Logarithms with LN](./117-calculate-natural-logarithms-with-ln.md) | Next: [Chapter 119 - Calculate Base-Ten Logarithms](./119-calculate-base-ten-logarithms.md) |
 
 ## Core idea
 

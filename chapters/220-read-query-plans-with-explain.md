@@ -1,6 +1,6 @@
 # Chapter 220 - Read Query Plans with EXPLAIN
 
-| [Previous: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) | [All chapters](./) |
+| [Previous: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) | [Next: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) |
 
 **Course section:** Advanced SQL topics
 **Prerequisites:** SELECT, WHERE, JOIN, and indexes
@@ -257,4 +257,4 @@ The index begins with the equality-filter column and continues with the ordering
 - EXPLAIN ANALYZE executes its query, so use care and prefer read-only SELECT statements while practicing.
 - Tune from evidence and representative data; do not add indexes without considering their costs.
 
-| [Previous: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) | [All chapters](./) |
+| [Previous: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) | [Next: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) |

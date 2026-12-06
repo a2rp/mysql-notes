@@ -1,6 +1,6 @@
 # Chapter 169 - Extract Seconds with SECOND
 
-| Previous: [Chapter 168 - Get a Quarter Number with QUARTER](./168-get-quarter-number-with-quarter.md) | Next: [Chapter 169 - Extract Seconds with SECOND](./169-extract-seconds-with-second.md) |
+| Previous: [Chapter 168 - Get a Quarter Number with QUARTER](./168-get-quarter-number-with-quarter.md) | Next: [Chapter 170 - Convert Seconds with SEC_TO_TIME](./170-convert-seconds-to-time-with-sec-to-time.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT SECOND(NULL) AS second_value;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, SECOND(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ SECOND() returns the component, not total elapsed seconds. Use MICROSECOND() for
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT SECOND('2026-09-20') AS result;
+   SELECT SECOND('12:34:56') AS second_value;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** 56.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, SECOND(temporal_value) AS result
-   FROM temporal_records;
+   SELECT SECOND('12:34:59.987654') AS second_value;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** 59.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** SECOND() returns the component, not total elapsed seconds. Use MICROSECOND() for the fractional part or TIME_TO_SEC() for the full duration in seconds. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

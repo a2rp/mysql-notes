@@ -1,6 +1,6 @@
 # Chapter 138 - Get Today's Date with CURDATE
 
-| Previous: [Chapter 137 - Add Durations with ADDTIME](./137-add-time-with-addtime.md) | Next: [Chapter 138 - Get Today's Date with CURDATE](./138-get-current-date-with-curdate.md) |
+| Previous: [Chapter 137 - Add Durations with ADDTIME](./137-add-time-with-addtime.md) | Next: [Chapter 139 - Use CURRENT_DATE as a Date Alias](./139-use-current-date-alias.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT * FROM events WHERE event_date >= CURDATE();
 
 **Result:** Events today or later
 
-## Applying it to table data
+## Using the function in a query
 
-Use an alias that makes the returned date or time value clear. When filtering large tables, prefer ranges on the original indexed date/time column where possible.
-
-~~~sql
-SELECT record_id, CURDATE(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ The displayed date depends on the server session time zone. CURDATE() is fixed a
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT CURDATE('2026-06-15') AS result;
+   SELECT CURDATE() AS today;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its output `result`.
+   **Solution:** Current session date in YYYY-MM-DD form.
 
-2. **Apply it to a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, CURDATE(date_value) AS result
-   FROM date_records;
+   SELECT CURDATE() + 0 AS numeric_date;
    ~~~
 
-   **Solution:** It returns a calculated value for each row in the result set.
+   **Solution:** Numeric date representation such as 20261207.
 
-3. **Choose a safe rule for missing dates or boundary cases.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Keep NULL values visible unless the application defines a fallback. Use CASE to handle special cases and verify whether the calculation uses calendar units or elapsed time.
+   **Solution:** The displayed date depends on the server session time zone. CURDATE() is fixed at the start of the query, so repeated calls in one query have the same value. Use DATE_ADD() to compute future dates. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

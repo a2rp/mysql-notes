@@ -1,6 +1,6 @@
 # Chapter 084 - Extract a Middle Substring with MID
 
-| [Previous: Replace Part of a String with INSERT](./083-replace-text-with-insert.md) | [Next: Convert Text to Lowercase with LCASE](./085-convert-text-to-lowercase-with-lcase.md) |
+| [Previous: Trim Leading Spaces with LTRIM](./083-trim-left-spaces-with-ltrim.md) | [Next: Search with POSITION](./085-search-with-position.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -42,4 +42,4 @@ SELECT MID('SKU-2048', 5, 4) AS numeric_part;
 ~~~
 This position is correct for codes with a consistent format.
 
-| [Previous: Replace Part of a String with INSERT](./083-replace-text-with-insert.md) | [Next: Convert Text to Lowercase with LCASE](./085-convert-text-to-lowercase-with-lcase.md) |
+| [Previous: Trim Leading Spaces with LTRIM](./083-trim-left-spaces-with-ltrim.md) | [Next: Search with POSITION](./085-search-with-position.md) |

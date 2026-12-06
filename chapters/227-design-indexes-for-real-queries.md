@@ -1,6 +1,6 @@
 # Chapter 227 - Design Indexes for Real Queries
 
-| [Previous: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) | [All chapters](./) |
+| [Previous: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) | [Next: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** Indexes, WHERE, ORDER BY, and EXPLAIN
@@ -260,4 +260,4 @@ The index begins with the equality filter, then the date range and ordering colu
 - Covering, prefix, generated-column, and invisible indexes solve different problems.
 - Every index has storage and write costs, so measure before retaining it.
 
-| [Previous: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) | [All chapters](./) |
+| [Previous: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) | [Next: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) |

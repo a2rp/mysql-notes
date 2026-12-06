@@ -1,6 +1,6 @@
 # Chapter 232 - Build Stored Programs with Parameters and Handlers
 
-| [Previous: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) | [All chapters](./) |
+| [Previous: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) | [All chapters](./) | [Next: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** Stored procedures, stored functions, variables, and transactions
@@ -299,4 +299,4 @@ SELECT @fee AS shipping_fee;
 - Cursors process results row by row; prefer set-based SQL for ordinary aggregation and updates.
 - Keep transaction ownership clear and do not silently hide errors.
 
-| [Previous: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) | [All chapters](./) |
+| [Previous: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) | [All chapters](./) | [Next: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) |

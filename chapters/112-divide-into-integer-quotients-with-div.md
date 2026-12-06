@@ -1,6 +1,6 @@
 # Chapter 112 - Divide into Integer Quotients with DIV
 
-| Previous: [Chapter 111 - Convert Radians to Degrees](./111-convert-radians-to-degrees.md) | Next: [Chapter 112 - Divide into Integer Quotients with DIV](./112-divide-into-integer-quotients-with-div.md) |
+| Previous: [Chapter 111 - Convert Radians to Degrees](./111-convert-radians-to-degrees.md) | Next: [Chapter 113 - Calculate Exponents with EXP](./113-calculate-exponents-with-exp.md) |
 
 ## Core idea
 

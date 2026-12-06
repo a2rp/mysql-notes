@@ -3,7 +3,7 @@
 | [Previous: Chapter 205 - Learn SQL Through Practical Query Examples](./205-learn-from-practical-query-examples.md) | [Next: Chapter 207 - Check Your SQL Understanding](./207-check-your-sql-understanding.md) |
 
 **Course section:** Review, practice, and learning tools
-**Prerequisites:** Chapters 001–205
+**Prerequisites:** Chapters 001â€“205
 **Core idea:** A reliable SQL workflow is to confirm the session, begin with a small read-only query, inspect results or errors, and save the statement that works. Use disposable data for practice.
 
 ## A beginner-safe query workflow
@@ -51,14 +51,14 @@ SELECT product_name price
 FROM products;
 ~~~
 
-**Problem:** A comma is missing between selected columns.
+**What happens:** This is valid SQL, but price is read as an alias for product_name, so it does not select two columns.
 
 ~~~sql
 SELECT product_name, price
 FROM products;
 ~~~
 
-**Fix:** Separate column names with commas.
+**If you intended two columns:** Separate their names with a comma.
 
 ## Example 5: Preview a data change
 
@@ -137,13 +137,13 @@ SELECT 8 * 7 AS answer;
 
 **Solution:** answer = 56.
 
-### Exercise 2: Find and fix the issue
+### Exercise 2: Explain and fix the ambiguous query
 
 ~~~sql
 SELECT product_name price FROM products;
 ~~~
 
-**Solution:** The comma is missing. Write SELECT product_name, price FROM products.
+**Solution:** Without a comma, price is an alias for product_name. To select both columns, write SELECT product_name, price FROM products.
 
 ### Exercise 3: Inspect rows that are out of stock
 

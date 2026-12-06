@@ -1,6 +1,6 @@
 # Chapter 102 - Calculate Inverse Sine with ASIN
 
-| Previous: [Chapter 101 - Calculate Inverse Cosine with ACOS](./101-calculate-inverse-cosine-with-acos.md) | Next: [Chapter 102 - Calculate Inverse Sine with ASIN](./102-calculate-inverse-sine-with-asin.md) |
+| Previous: [Chapter 101 - Calculate Inverse Cosine with ACOS](./101-calculate-inverse-cosine-with-acos.md) | Next: [Chapter 103 - Calculate Inverse Tangent with ATAN](./103-calculate-inverse-tangent-with-atan.md) |
 
 ## Core idea
 

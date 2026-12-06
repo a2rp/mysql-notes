@@ -1,6 +1,6 @@
 # Chapter 108 - Calculate Cosine with COS
 
-| Previous: [Chapter 107 - Use CEILING as an Alias for CEIL](./107-use-ceiling-as-an-alias-for-ceil.md) | Next: [Chapter 108 - Calculate Cosine with COS](./108-calculate-cosine-with-cos.md) |
+| Previous: [Chapter 107 - Use CEILING as an Alias for CEIL](./107-use-ceiling-as-an-alias-for-ceil.md) | Next: [Chapter 109 - Calculate Cotangent with COT](./109-calculate-cotangent-with-cot.md) |
 
 ## Core idea
 

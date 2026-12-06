@@ -1,6 +1,6 @@
 # Chapter 168 - Get a Quarter Number with QUARTER
 
-| Previous: [Chapter 167 - Compare Month Periods with PERIOD_DIFF](./167-compare-month-periods-with-period-diff.md) | Next: [Chapter 168 - Get a Quarter Number with QUARTER](./168-get-quarter-number-with-quarter.md) |
+| Previous: [Chapter 167 - Compare Month Periods with PERIOD_DIFF](./167-compare-month-periods-with-period-diff.md) | Next: [Chapter 169 - Extract Seconds with SECOND](./169-extract-seconds-with-second.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT QUARTER(NULL) AS quarter_number;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, QUARTER(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ QUARTER() uses calendar quarters, not a custom fiscal calendar. For fiscal perio
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT QUARTER('2026-09-20') AS result;
+   SELECT QUARTER('2026-01-01') AS quarter_number;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** 1.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, QUARTER(temporal_value) AS result
-   FROM temporal_records;
+   SELECT QUARTER('2026-03-31') AS quarter_number;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** 1.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** QUARTER() uses calendar quarters, not a custom fiscal calendar. For fiscal periods with a different start month, define the mapping explicitly. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

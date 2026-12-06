@@ -1,6 +1,6 @@
 # Chapter 144 - Calculate Day Differences with DATEDIFF
 
-| Previous: [Chapter 143 - Extract a Date with DATE](./143-extract-date-with-date.md) | Next: [Chapter 144 - Calculate Day Differences with DATEDIFF](./144-calculate-day-differences-with-datediff.md) |
+| Previous: [Chapter 143 - Extract a Date with DATE](./143-extract-date-with-date.md) | Next: [Chapter 145 - Add Date Intervals with DATE_ADD](./145-add-intervals-with-date-add.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT DATEDIFF('2026-01-01', NULL) AS days;
 
 **Result:** NULL
 
-## Applying it to table data
+## Using the function in a query
 
-Use an alias that makes the returned date or time value clear. When filtering large tables, prefer ranges on the original indexed date/time column where possible.
-
-~~~sql
-SELECT record_id, DATEDIFF(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ Argument order matters: DATEDIFF(a, b) is a minus b. It counts date boundaries, 
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT DATEDIFF('2026-06-15') AS result;
+   SELECT DATEDIFF('2026-06-10', '2026-06-01') AS days;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its output `result`.
+   **Solution:** 9.
 
-2. **Apply it to a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, DATEDIFF(date_value) AS result
-   FROM date_records;
+   SELECT DATEDIFF('2026-06-01', '2026-06-10') AS days;
    ~~~
 
-   **Solution:** It returns a calculated value for each row in the result set.
+   **Solution:** -9.
 
-3. **Choose a safe rule for missing dates or boundary cases.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Keep NULL values visible unless the application defines a fallback. Use CASE to handle special cases and verify whether the calculation uses calendar units or elapsed time.
+   **Solution:** Argument order matters: DATEDIFF(a, b) is a minus b. It counts date boundaries, not elapsed 24-hour periods. Use TIMEDIFF() or TIMESTAMPDIFF() when you need time units finer than days. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

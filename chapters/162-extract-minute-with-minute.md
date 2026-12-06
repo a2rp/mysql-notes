@@ -1,6 +1,6 @@
 # Chapter 162 - Extract Minutes with MINUTE
 
-| Previous: [Chapter 161 - Extract Microseconds with MICROSECOND](./161-extract-microseconds-with-microsecond.md) | Next: [Chapter 162 - Extract Minutes with MINUTE](./162-extract-minute-with-minute.md) |
+| Previous: [Chapter 161 - Extract Microseconds with MICROSECOND](./161-extract-microseconds-with-microsecond.md) | Next: [Chapter 163 - Extract a Month Number with MONTH](./163-extract-month-number-with-month.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT MINUTE(NULL) AS minute_value;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
-
-~~~sql
-SELECT record_id, MINUTE(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ MINUTE() returns only the minute component, not total elapsed minutes. For total
 
 ## Exercises with solutions
 
-1. **Try a literal value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT MINUTE('2026-05-15') AS result;
+   SELECT MINUTE('08:42:09') AS minute_value;
    ~~~
 
-   **Solution:** The output column `result` contains the function's calculated value.
+   **Solution:** 42.
 
-2. **Apply it to a table.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, MINUTE(date_value) AS result
-   FROM date_records;
+   SELECT MINUTE('2026-05-01 08:05:00') AS minute_value;
    ~~~
 
-   **Solution:** Each row's value is calculated independently.
+   **Solution:** 5.
 
-3. **Explain one boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+   **Solution:** MINUTE() returns only the minute component, not total elapsed minutes. For total duration, convert with TIME_TO_SEC() and divide. For formatting, use TIME_FORMAT(). Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

@@ -1,6 +1,6 @@
 # Chapter 172 - Subtract Date Intervals with SUBDATE
 
-| Previous: [Chapter 171 - Parse Date Text with STR_TO_DATE](./171-parse-date-text-with-str-to-date.md) | Next: [Chapter 172 - Subtract Date Intervals with SUBDATE](./172-subtract-date-intervals-with-subdate.md) |
+| Previous: [Chapter 171 - Parse Date Text with STR_TO_DATE](./171-parse-date-text-with-str-to-date.md) | Next: [Chapter 173 - Subtract Durations with SUBTIME](./173-subtract-time-with-subtime.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT SUBDATE('2026-09-20', NULL) AS result;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, SUBDATE(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ The numeric form means days, not seconds or months. The INTERVAL form supports e
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT SUBDATE('2026-09-20') AS result;
+   SELECT SUBDATE('2026-09-20', 5) AS result;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** 2026-09-15.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, SUBDATE(temporal_value) AS result
-   FROM temporal_records;
+   SELECT SUBDATE('2026-09-20', INTERVAL 2 WEEK) AS result;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** 2026-09-06.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** The numeric form means days, not seconds or months. The INTERVAL form supports explicit units and matches DATE_SUB(). Month subtraction near the end of a month adjusts to a valid date. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

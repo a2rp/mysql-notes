@@ -1,6 +1,6 @@
 # Chapter 130 - Read a Number's Direction with SIGN
 
-| Previous: [Chapter 129 - Round Values with ROUND](./129-round-values-with-round.md) | Next: [Chapter 130 - Read a Number's Direction with SIGN](./130-read-a-numbers-direction-with-sign.md) |
+| Previous: [Chapter 129 - Round Values with ROUND](./129-round-values-with-round.md) | Next: [Chapter 131 - Calculate Sine with SIN](./131-calculate-sine-with-sin.md) |
 
 ## Core idea
 

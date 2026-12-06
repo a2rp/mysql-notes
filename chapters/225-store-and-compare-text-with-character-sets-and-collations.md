@@ -1,6 +1,6 @@
 # Chapter 225 - Store and Compare Text with Character Sets and Collations
 
-| [Previous: Chapter 224 - Design Relational Schemas and Normalize Data](./224-design-relational-schemas-and-normalize-data.md) | [All chapters](./) |
+| [Previous: Chapter 224 - Design Relational Schemas and Normalize Data](./224-design-relational-schemas-and-normalize-data.md) | [Next: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** VARCHAR, text comparison, sorting, and basic table design
@@ -218,4 +218,4 @@ On a server without that exact collation, choose an available utf8mb4 collation 
 - Defaults can be set at several levels, so inspect the column and connection settings when debugging.
 - Test collation or charset changes on a copy before converting important data.
 
-| [Previous: Chapter 224 - Design Relational Schemas and Normalize Data](./224-design-relational-schemas-and-normalize-data.md) | [All chapters](./) |
+| [Previous: Chapter 224 - Design Relational Schemas and Normalize Data](./224-design-relational-schemas-and-normalize-data.md) | [Next: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) |

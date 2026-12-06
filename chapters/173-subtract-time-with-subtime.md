@@ -1,6 +1,6 @@
 # Chapter 173 - Subtract Durations with SUBTIME
 
-| Previous: [Chapter 172 - Subtract Date Intervals with SUBDATE](./172-subtract-date-intervals-with-subdate.md) | Next: [Chapter 173 - Subtract Durations with SUBTIME](./173-subtract-time-with-subtime.md) |
+| Previous: [Chapter 172 - Subtract Date Intervals with SUBDATE](./172-subtract-date-intervals-with-subdate.md) | Next: [Chapter 174 - Read Execution Time with SYSDATE](./174-read-execution-time-with-sysdate.md) |
 
 ## Core idea
 
@@ -36,7 +36,7 @@ SELECT SUBTIME('2026-09-20 00:15:00', '00:30:00') AS result;
 SELECT SUBTIME('12:00:00.900000', '00:00:00.400000') AS result;
 ~~~
 
-**Result:** 11:59:60.500000? (Do not assume fractional arithmetic display without testing server behavior)
+**Result:** 12:00:00.500000
 
 ~~~sql
 SELECT SUBTIME('08:00:00', NULL) AS result;
@@ -44,14 +44,9 @@ SELECT SUBTIME('08:00:00', NULL) AS result;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, SUBTIME(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ Use a DATETIME input when crossing midnight must change the date. For fractional
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT SUBTIME('2026-09-20') AS result;
+   SELECT SUBTIME('10:00:00', '01:30:00') AS result;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** 08:30:00.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, SUBTIME(temporal_value) AS result
-   FROM temporal_records;
+   SELECT SUBTIME('00:15:00', '00:30:00') AS result;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** -00:15:00.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** Use a DATETIME input when crossing midnight must change the date. For fractional seconds, provide a fractional-seconds-capable type and verify the expected result; do not infer duration from only the clock components. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

@@ -1,6 +1,6 @@
 # Chapter 134 - Calculate Tangent with TAN
 
-| Previous: [Chapter 133 - Add Values with SUM](./133-add-values-with-sum.md) | Next: [Chapter 134 - Calculate Tangent with TAN](./134-calculate-tangent-with-tan.md) |
+| Previous: [Chapter 133 - Add Values with SUM](./133-add-values-with-sum.md) | Next: [Chapter 135 - Truncate Values with TRUNCATE](./135-truncate-values-with-truncate.md) |
 
 ## Core idea
 

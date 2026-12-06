@@ -1,6 +1,6 @@
 # Chapter 147 - Subtract Date Intervals with DATE_SUB
 
-| Previous: [Chapter 146 - Format Dates for Display with DATE_FORMAT](./146-format-dates-with-date-format.md) | Next: [Chapter 147 - Subtract Date Intervals with DATE_SUB](./147-subtract-intervals-with-date-sub.md) |
+| Previous: [Chapter 146 - Format Dates for Display with DATE_FORMAT](./146-format-dates-with-date-format.md) | Next: [Chapter 148 - Get a Day Number with DAY](./148-get-day-number-with-day.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT DATE_SUB('2026-08-20', INTERVAL -4 DAY) AS result;
 
 **Result:** 2026-08-24
 
-## Using it with stored values
+## Using the function in a query
 
-A date or time function can be applied to a literal or a column. Name computed outputs by their purpose so a report is readable.
-
-~~~sql
-SELECT record_id, DATE_SUB(date_value) AS computed_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ Specify an INTERVAL and unit explicitly. Subtracting a month near month-end adju
 
 ## Exercises with solutions
 
-1. **Try the function on one literal.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT DATE_SUB('2026-05-20') AS result;
+   SELECT DATE_SUB('2026-08-20', INTERVAL 7 DAY) AS result;
    ~~~
 
-   **Solution:** The query returns the computed value in a column named `result`.
+   **Solution:** 2026-08-13.
 
-2. **Apply it to a column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, DATE_SUB(date_value) AS result
-   FROM date_records;
+   SELECT DATE_SUB('2026-08-20', INTERVAL 2 MONTH) AS result;
    ~~~
 
-   **Solution:** Each row gets an output calculated from its own stored value.
+   **Solution:** 2026-06-20.
 
-3. **Use the function safely around boundaries or missing data.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULLs unless a fallback is intentional, and use complete valid date/time values for calculations that require them.
+   **Solution:** Specify an INTERVAL and unit explicitly. Subtracting a month near month-end adjusts to a valid last day. A negative interval effectively moves the date forward, but DATE_ADD() is usually clearer for additions. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

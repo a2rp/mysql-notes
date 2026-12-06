@@ -1,6 +1,6 @@
 # Chapter 231 - Import and Export CSV Data
 
-| [Previous: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) | [All chapters](./) |
+| [Previous: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) | [Next: Chapter 232 - Build Stored Programs with Parameters and Handlers](./232-build-stored-programs-with-parameters-and-handlers.md) |
 
 **Course section:** Database design and operations
 **Prerequisites:** Tables, data types, file paths, and basic command-line use
@@ -270,4 +270,4 @@ For a real import, also handle duplicate emails and malformed rows explicitly be
 - `secure_file_priv`, FILE privilege, and client/server configuration control file access.
 - Validate encoding, delimiters, escaping, line endings, and data quality using a staging table.
 
-| [Previous: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) | [All chapters](./) |
+| [Previous: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) | [Next: Chapter 232 - Build Stored Programs with Parameters and Handlers](./232-build-stored-programs-with-parameters-and-handlers.md) |

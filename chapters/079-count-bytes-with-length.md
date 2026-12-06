@@ -1,6 +1,6 @@
 # Chapter 079 - Count Bytes with LENGTH
 
-| [Previous: Join Text with CONCAT](./078-join-text-with-concat.md) | [Next: Find a Value Position with FIELD](./080-find-a-value-position-with-field.md) |
+| [Previous: Take Text from the Left with LEFT](./078-take-text-from-the-left-with-left.md) | [Next: Find a Substring with LOCATE](./080-find-a-substring-with-locate.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -52,4 +52,4 @@ WHERE LENGTH(product_name) > 20;
 ~~~
 The filter is explicitly based on bytes.
 
-| [Previous: Join Text with CONCAT](./078-join-text-with-concat.md) | [Next: Find a Value Position with FIELD](./080-find-a-value-position-with-field.md) |
+| [Previous: Take Text from the Left with LEFT](./078-take-text-from-the-left-with-left.md) | [Next: Find a Substring with LOCATE](./080-find-a-substring-with-locate.md) |

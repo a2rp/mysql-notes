@@ -1,6 +1,6 @@
 # Chapter 180 - Convert Dates to Day Numbers with TO_DAYS
 
-| Previous: [Chapter 179 - Combine Date and Time with TIMESTAMP](./179-combine-date-and-time-with-timestamp.md) | Next: [Chapter 180 - Convert Dates to Day Numbers with TO_DAYS](./180-convert-dates-to-day-numbers-with-to-days.md) |
+| Previous: [Chapter 179 - Combine Date and Time with TIMESTAMP](./179-combine-date-and-time-with-timestamp.md) | Next: [Chapter 181 - Get a Week Number with WEEK](./181-get-week-number-with-week.md) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT TO_DAYS('0000-00-00') AS day_number;
 
 **Result:** Do not rely on zero dates; behavior depends on SQL mode and valid-date rules
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT TO_DAYS('2026-01-01') AS day_number;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ TO_DAYS() uses MySQL's day-number mapping, not a Unix timestamp. It is convenien
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
    SELECT TO_DAYS('2026-01-01') AS day_number;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** A day count corresponding to the date.
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, TO_DAYS(temporal_value) AS result
-   FROM temporal_records;
+   SELECT FROM_DAYS(TO_DAYS('2026-08-14')) AS restored_date;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** 2026-08-14.
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** TO_DAYS() uses MySQL's day-number mapping, not a Unix timestamp. It is convenient for calculations with valid modern dates, but should not be used for historical dates before the Gregorian calendar or incomplete zero dates. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

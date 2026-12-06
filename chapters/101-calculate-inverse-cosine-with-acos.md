@@ -1,6 +1,6 @@
 # Chapter 101 - Calculate Inverse Cosine with ACOS
 
-| Previous: [Chapter 100 - Find Distance from Zero with ABS](./100-find-distance-from-zero-with-abs.md) | Next: [Chapter 101 - Calculate Inverse Cosine with ACOS](./101-calculate-inverse-cosine-with-acos.md) |
+| Previous: [Chapter 100 - Find Distance from Zero with ABS](./100-find-distance-from-zero-with-abs.md) | Next: [Chapter 102 - Calculate Inverse Sine with ASIN](./102-calculate-inverse-sine-with-asin.md) |
 
 ## Core idea
 

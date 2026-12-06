@@ -1,6 +1,6 @@
 # Chapter 219 - Work with JSON Data
 
-| [Previous: Chapter 218 - Automate Data Actions with Triggers](./218-automate-data-actions-with-triggers.md) | [All chapters](./) |
+| [Previous: Chapter 218 - Automate Data Actions with Triggers](./218-automate-data-actions-with-triggers.md) | [Next: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) |
 
 **Course section:** Advanced SQL topics
 **Prerequisites:** SELECT, INSERT, UPDATE, and MySQL data types
@@ -311,4 +311,4 @@ WHERE book_id = 1;
 - Use JSON_SET, JSON_INSERT, JSON_REPLACE, and JSON_REMOVE to transform documents.
 - Keep core relational data in normal columns when it needs constraints, joins, or frequent indexing.
 
-| [Previous: Chapter 218 - Automate Data Actions with Triggers](./218-automate-data-actions-with-triggers.md) | [All chapters](./) |
+| [Previous: Chapter 218 - Automate Data Actions with Triggers](./218-automate-data-actions-with-triggers.md) | [Next: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) |

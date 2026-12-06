@@ -1,6 +1,6 @@
 # Chapter 215 - Understand Concurrent Queries, Locks, and Isolation
 
-| [Previous: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) | [All chapters](./) |
+| [Previous: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) | [Next: Chapter 216 - Organize Queries with Common Table Expressions](./216-organize-queries-with-ctes.md) |
 
 **Course section:** Transactions and safe data changes
 **Prerequisites:** Chapters 213-214 and InnoDB tables
@@ -198,4 +198,4 @@ COMMIT;
 - Keep transactions short and make updates conditional.
 - Handle deadlocks by retrying the whole safe unit of work.
 
-| [Previous: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) | [All chapters](./) |
+| [Previous: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) | [Next: Chapter 216 - Organize Queries with Common Table Expressions](./216-organize-queries-with-ctes.md) |

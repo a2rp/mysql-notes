@@ -1,6 +1,6 @@
 # Chapter 075 - Replace Part of a String with INSERT
 
-| [Previous: Use MySQL Functions](./066-use-mysql-functions.md) | [Next: Count Characters with CHAR_LENGTH](./076-count-characters-with-char-length.md) |
+| [Previous: Format Numbers for Display with FORMAT](./074-format-numbers-for-display.md) | [Next: Find Substrings with INSTR](./076-find-substrings-with-instr.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -44,4 +44,4 @@ SELECT INSERT('reader@example.test', 1, 5, '*****') AS masked_text;
 ~~~
 This changes query output only; sensitive information should still be protected at the application and access-control layers.
 
-| [Previous: Use MySQL Functions](./066-use-mysql-functions.md) | [Next: Count Characters with CHAR_LENGTH](./076-count-characters-with-char-length.md) |
+| [Previous: Format Numbers for Display with FORMAT](./074-format-numbers-for-display.md) | [Next: Find Substrings with INSTR](./076-find-substrings-with-instr.md) |

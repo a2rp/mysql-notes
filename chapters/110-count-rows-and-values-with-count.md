@@ -1,6 +1,6 @@
 # Chapter 110 - Count Rows and Values with COUNT
 
-| Previous: [Chapter 109 - Calculate Cotangent with COT](./109-calculate-cotangent-with-cot.md) | Next: [Chapter 110 - Count Rows and Values with COUNT](./110-count-rows-and-values-with-count.md) |
+| Previous: [Chapter 109 - Calculate Cotangent with COT](./109-calculate-cotangent-with-cot.md) | Next: [Chapter 111 - Convert Radians to Degrees](./111-convert-radians-to-degrees.md) |
 
 ## Core idea
 

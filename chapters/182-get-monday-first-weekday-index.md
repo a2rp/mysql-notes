@@ -1,6 +1,6 @@
 # Chapter 182 - Get a Monday-First Weekday Index with WEEKDAY
 
-| Previous: [Chapter 181 - Get a Week Number with WEEK](./181-get-week-number-with-week.md) | Next: [Chapter 182 - Get a Monday-First Weekday Index with WEEKDAY](./182-get-monday-first-weekday-index.md) |
+| Previous: [Chapter 181 - Get a Week Number with WEEK](./181-get-week-number-with-week.md) | Next: [Chapter 183 - Get a Calendar Week with WEEKOFYEAR](./183-get-week-number-with-weekofyear.md) |
 
 ## Core idea
 
@@ -44,13 +44,9 @@ SELECT WEEKDAY(NULL) AS weekday_index;
 
 **Result:** NULL
 
-## Using it in a query
+## Using the function in a query
 
-Use the function with a literal while learning, then apply it to a column. When results are grouped by time, keep year and week/month parts together so different calendar years are not accidentally merged.
-
-~~~sql
-SELECT WEEKDAY('2026-06-08') AS weekday_index;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -64,26 +60,25 @@ The index starts at Monday=0. Do not swap it with DAYOFWEEK(), whose numbering i
 
 ## Exercises with solutions
 
-1. **Run a basic example.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
    SELECT WEEKDAY('2026-06-08') AS weekday_index;
    ~~~
 
-   **Solution:** The SELECT expression returns the value described in the worked example.
+   **Solution:** 0 (Monday).
 
-2. **Apply it to a stored temporal column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, WEEKDAY(temporal_value) AS result
-   FROM temporal_records;
+   SELECT WEEKDAY('2026-06-09') AS weekday_index;
    ~~~
 
-   **Solution:** The query calculates a value for each returned row.
+   **Solution:** 1 (Tuesday).
 
-3. **Choose a clear handling rule for a boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Specify week modes and time zones explicitly, use complete valid values, and retain date context when a component alone could be ambiguous.
+   **Solution:** The index starts at Monday=0. Do not swap it with DAYOFWEEK(), whose numbering is Sunday=1 through Saturday=7. The numeric index is useful for calendar ordering. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

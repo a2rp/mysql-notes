@@ -1,6 +1,6 @@
 # Chapter 123 - Find Remainders with MOD
 
-| Previous: [Chapter 122 - Find the Minimum with MIN](./122-find-the-minimum-with-min.md) | Next: [Chapter 123 - Find Remainders with MOD](./123-find-remainders-with-mod.md) |
+| Previous: [Chapter 122 - Find the Minimum with MIN](./122-find-the-minimum-with-min.md) | Next: [Chapter 124 - Use the Constant PI](./124-use-the-constant-pi.md) |
 
 ## Core idea
 

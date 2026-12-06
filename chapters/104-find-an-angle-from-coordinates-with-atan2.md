@@ -1,6 +1,6 @@
 # Chapter 104 - Find an Angle from Coordinates with ATAN2
 
-| Previous: [Chapter 103 - Calculate Inverse Tangent with ATAN](./103-calculate-inverse-tangent-with-atan.md) | Next: [Chapter 104 - Find an Angle from Coordinates with ATAN2](./104-find-an-angle-from-coordinates-with-atan2.md) |
+| Previous: [Chapter 103 - Calculate Inverse Tangent with ATAN](./103-calculate-inverse-tangent-with-atan.md) | Next: [Chapter 105 - Calculate Averages with AVG](./105-calculate-averages-with-avg.md) |
 
 ## Core idea
 

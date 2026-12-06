@@ -3,12 +3,14 @@
 | [Previous: Chapter 206 - Practice Running and Reading SQL](./206-practice-running-and-reading-sql.md) | [Next: Chapter 208 - Build SQL Skill with Solved Exercises](./208-build-skill-with-solved-sql-exercises.md) |
 
 **Course section:** Review, practice, and learning tools
-**Prerequisites:** Chapters 001–206
+**Prerequisites:** Chapters 001â€“206
 **Core idea:** A short self-check reveals which SQL ideas are ready to use and which need another practice round. Answer first, then compare your choice with the explanation.
 
 ## How to use this quiz
 
 Cover each answer, choose an option, then read its explanation. The questions review filtering, NULL, grouping, joins, safe changes, and common functions.
+
+## Questions and answers
 
 ## Quiz questions with solved answers
 
@@ -110,9 +112,9 @@ C. UNKNOWN (NULL)
 
 ## Score guide
 
-- 10–12 correct: move on to mixed query practice.
-- 7–9 correct: revisit missed concepts and retry.
-- 0–6 correct: review SELECT, WHERE, NULL, joins, and aggregates first.
+- 10â€“12 correct: move on to mixed query practice.
+- 7â€“9 correct: revisit missed concepts and retry.
+- 0â€“6 correct: review SELECT, WHERE, NULL, joins, and aggregates first.
 
 This score is a study guide, not a grade.
 

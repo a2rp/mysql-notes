@@ -1,6 +1,6 @@
 # Chapter 159 - Build a Date with MAKEDATE
 
-| Previous: [Chapter 158 - Use LOCALTIMESTAMP as a Current Time Alias](./158-use-localtimestamp-as-current-timestamp-alias.md) | Next: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) |
+| Previous: [Chapter 158 - Use LOCALTIMESTAMP as a Current Time Alias](./158-use-localtimestamp-as-current-timestamp-alias.md) | Next: [Chapter 160 - Build a Time with MAKETIME](./160-build-time-with-maketime.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT MAKEDATE(2026, 0) AS result;
 
 **Result:** NULL or an invalid result; day-of-year should start at 1
 
-## Using it with stored values
+## Using the function in a query
 
-Apply the function to a temporal column to calculate a result for each row. Use aliases that distinguish numeric parts, display strings, dates, and times.
-
-~~~sql
-SELECT record_id, MAKEDATE(date_value) AS calculated_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ The day number starts at 1, not 0. Day 366 is valid only in a leap year. Validat
 
 ## Exercises with solutions
 
-1. **Try a literal value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT MAKEDATE('2026-05-15') AS result;
+   SELECT MAKEDATE(2026, 1) AS result;
    ~~~
 
-   **Solution:** The output column `result` contains the function's calculated value.
+   **Solution:** 2026-01-01.
 
-2. **Apply it to a table.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, MAKEDATE(date_value) AS result
-   FROM date_records;
+   SELECT MAKEDATE(2026, 60) AS result;
    ~~~
 
-   **Solution:** Each row's value is calculated independently.
+   **Solution:** 2026-03-01 because 2026 is not a leap year.
 
-3. **Explain one boundary case.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Apply the valid range, locale, precision, time-zone, or alias rule stated above; do not assume date and time functions all interpret values identically.
+   **Solution:** The day number starts at 1, not 0. Day 366 is valid only in a leap year. Validate imported year/day values before constructing dates. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

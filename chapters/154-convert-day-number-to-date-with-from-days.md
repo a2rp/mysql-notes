@@ -1,6 +1,6 @@
 # Chapter 154 - Convert Day Numbers with FROM_DAYS
 
-| Previous: [Chapter 153 - Extract Date Parts with EXTRACT](./153-extract-date-parts-with-extract.md) | Next: [Chapter 154 - Convert Day Numbers with FROM_DAYS](./154-convert-day-number-to-date-with-from-days.md) |
+| Previous: [Chapter 153 - Extract Date Parts with EXTRACT](./153-extract-date-parts-with-extract.md) | Next: [Chapter 155 - Get the Hour with HOUR](./155-get-hour-from-time-with-hour.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT FROM_DAYS(NULL) AS result;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-A date or time function can be applied to a literal or a column. Name computed outputs by their purpose so a report is readable.
-
-~~~sql
-SELECT record_id, FROM_DAYS(date_value) AS computed_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ MySQL day numbers are not Unix timestamps or days since 1970. FROM_DAYS() is mai
 
 ## Exercises with solutions
 
-1. **Try the function on one literal.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT FROM_DAYS('2026-05-20') AS result;
+   SELECT FROM_DAYS(TO_DAYS('2026-01-01')) AS restored_date;
    ~~~
 
-   **Solution:** The query returns the computed value in a column named `result`.
+   **Solution:** 2026-01-01.
 
-2. **Apply it to a column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, FROM_DAYS(date_value) AS result
-   FROM date_records;
+   SELECT FROM_DAYS(TO_DAYS('2026-07-20')) AS restored_date;
    ~~~
 
-   **Solution:** Each row gets an output calculated from its own stored value.
+   **Solution:** 2026-07-20.
 
-3. **Use the function safely around boundaries or missing data.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULLs unless a fallback is intentional, and use complete valid date/time values for calculations that require them.
+   **Solution:** MySQL day numbers are not Unix timestamps or days since 1970. FROM_DAYS() is mainly useful with values produced by TO_DAYS(); it is not a general historical-calendar conversion tool, especially for dates before the Gregorian calendar. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

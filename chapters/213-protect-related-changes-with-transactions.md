@@ -1,6 +1,6 @@
 # Chapter 213 - Protect Related Changes with Transactions
 
-| [Previous: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) | [All chapters](./) |
+| [Previous: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) | [Next: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) |
 
 **Course section:** Transactions and safe data changes
 **Prerequisites:** INSERT, UPDATE, DELETE, and database tables
@@ -186,4 +186,4 @@ COMMIT;
 - Understand autocommit, storage-engine support, and implicit commit behavior.
 - Validate inputs and rows before committing.
 
-| [Previous: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) | [All chapters](./) |
+| [Previous: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) | [Next: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) |

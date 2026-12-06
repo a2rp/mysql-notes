@@ -1,6 +1,6 @@
 # Chapter 107 - Use CEILING as an Alias for CEIL
 
-| Previous: [Chapter 106 - Round Up with CEIL](./106-round-up-with-ceil.md) | Next: [Chapter 107 - Use CEILING as an Alias for CEIL](./107-use-ceiling-as-an-alias-for-ceil.md) |
+| Previous: [Chapter 106 - Round Up with CEIL](./106-round-up-with-ceil.md) | Next: [Chapter 108 - Calculate Cosine with COS](./108-calculate-cosine-with-cos.md) |
 
 ## Core idea
 

@@ -1,6 +1,6 @@
 # Chapter 166 - Add Months to a Period with PERIOD_ADD
 
-| Previous: [Chapter 165 - Get the Current Date and Time with NOW](./165-get-current-date-and-time-with-now.md) | Next: [Chapter 166 - Add Months to a Period with PERIOD_ADD](./166-add-months-to-period-with-period-add.md) |
+| Previous: [Chapter 165 - Get the Current Date and Time with NOW](./165-get-current-date-and-time-with-now.md) | Next: [Chapter 167 - Compare Month Periods with PERIOD_DIFF](./167-compare-month-periods-with-period-diff.md) |
 
 ## Core idea
 
@@ -36,7 +36,7 @@ SELECT PERIOD_ADD(202601, -2) AS earlier_period;
 SELECT PERIOD_ADD(2601, 2) AS next_period;
 ~~~
 
-**Result:** 2603 using a two-digit year period
+**Result:** 202603; PERIOD_ADD() returns a YYYYMM-formatted period even when given YYMM
 
 ~~~sql
 SELECT PERIOD_ADD(202601, 0) AS same_period;
@@ -44,14 +44,9 @@ SELECT PERIOD_ADD(202601, 0) AS same_period;
 
 **Result:** 202601
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, PERIOD_ADD(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ PERIOD_ADD() works on encoded year-month periods, not full dates. Prefer DATE_AD
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT PERIOD_ADD('2026-09-20') AS result;
+   SELECT PERIOD_ADD(202601, 1) AS next_period;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** 202602.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, PERIOD_ADD(temporal_value) AS result
-   FROM temporal_records;
+   SELECT PERIOD_ADD(202612, 1) AS next_period;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** 202701.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** PERIOD_ADD() works on encoded year-month periods, not full dates. Prefer DATE_ADD(date, INTERVAL n MONTH) when your data is stored as real dates. Keep the year width consistent and avoid ambiguous two-digit years. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

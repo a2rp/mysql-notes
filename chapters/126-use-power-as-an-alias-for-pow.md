@@ -1,6 +1,6 @@
 # Chapter 126 - Use POWER as an Alias for POW
 
-| Previous: [Chapter 125 - Raise Values to a Power with POW](./125-raise-values-to-a-power-with-pow.md) | Next: [Chapter 126 - Use POWER as an Alias for POW](./126-use-power-as-an-alias-for-pow.md) |
+| Previous: [Chapter 125 - Raise Values to a Power with POW](./125-raise-values-to-a-power-with-pow.md) | Next: [Chapter 127 - Convert Degrees to Radians](./127-convert-degrees-to-radians.md) |
 
 ## Core idea
 

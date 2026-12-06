@@ -1,106 +1,100 @@
-| [Previous: Search Text with LIKE](023-search-text-with-like.md) | [Next: Choose Values with IN](025-choose-values-with-in.md) |
+# Chapter 024 - Use Wildcards to Match Text
+
+| [Previous: Search Text with LIKE](./023-search-text-with-like.md) | [Next: Choose Values with IN](./025-choose-values-with-in.md) |
 | --- | ---: |
 
-# 024 - Use Wildcards to Match Text
+**Course section:** MySQL queries and filtering
+**Prerequisites:** Chapter 023
+**Core idea:** Learn to use wildcards to match text with clear, reusable queries.
 
-**Course section:** Summaries and text search  
-**Prerequisites:** Chapters 001 to 023, or familiarity with the products practice table.  
-**Core idea:** LIKE wildcards describe character patterns, letting a query match text without knowing every character in advance.
+## The idea
 
-## Use % for a variable-length sequence
+A wildcard is a special character in a text pattern. With LIKE, MySQL uses % for any sequence of characters and _ for one character. Wildcards are useful for searching when you know only part of a value.
+
+## The percent wildcard
+
+~~~sql
+-- Begins with Canvas
+SELECT product_name FROM products
+WHERE product_name LIKE 'Canvas%';
+
+-- Ends with Bottle
+SELECT product_name FROM products
+WHERE product_name LIKE '%Bottle';
+
+-- Contains the word Desk
+SELECT product_name FROM products
+WHERE product_name LIKE '%Desk%';
+~~~
+
+## The underscore wildcard
+
+~~~sql
+-- Exactly four characters, first is T
+SELECT product_name FROM products
+WHERE product_name LIKE 'T___';
+
+-- A value with any one character between A and C
+SELECT code FROM inventory
+WHERE code LIKE 'A_C';
+~~~
+
+Underscore matches one character, not one word.
+
+## Use both wildcards
+
+~~~sql
+-- Starts with G, has at least one following character
+SELECT product_name FROM products
+WHERE product_name LIKE 'G_%';
+~~~
+
+## Case and literal wildcard characters
+
+Whether letters match regardless of case depends on collation. To match a literal wildcard character, escape it:
+
+~~~sql
+SELECT note_text
+FROM notes
+WHERE note_text LIKE '%!%%' ESCAPE '!';
+~~~
+
+The pattern searches for a literal percent sign anywhere in the value.
+
+## Questions with answers
+
+1. What does 'A%' match? Any string beginning with A, including just A.
+2. What does 'A_' match? A two-character string beginning with A.
+3. Can wildcards be used without LIKE? These pattern wildcards are used with pattern matching such as LIKE.
+
+## Exercises with solutions
+
+1. Find products whose names end in 'Tote'.
+
+~~~sql
+SELECT product_name FROM products
+WHERE product_name LIKE '%Tote';
+~~~
+
+2. Find product names beginning with 'D' and at least one more character.
+
+~~~sql
+SELECT product_name FROM products
+WHERE product_name LIKE 'D_%';
+~~~
+
+## Coding challenge: name pattern report
+
+Return products whose names contain at least one space and sort alphabetically.
 
 ~~~sql
 SELECT product_name
 FROM products
-WHERE product_name LIKE 'Graph%';
+WHERE product_name LIKE '% %'
+ORDER BY product_name;
 ~~~
 
-The pattern can match Graph followed by no characters or by many characters.
+The pattern requires a space somewhere in the name; the surrounding percent signs allow any text before and after it.
 
-~~~sql
-SELECT product_name
-FROM products
-WHERE product_name LIKE '%Bottle%';
-~~~
-
-The percent signs allow text before and after the word.
-
-## Use _ for a single character
-
-~~~sql
-SELECT product_name
-FROM products
-WHERE product_name LIKE 'Desk L_mp';
-~~~
-
-The underscore accepts exactly one character in that position, so this pattern can match Desk Lamp.
-
-Several underscores each represent one character:
-
-~~~sql
-SELECT product_name
-FROM products
-WHERE product_name LIKE '____';
-~~~
-
-This pattern matches names of exactly four characters.
-
-## Escape a wildcard when it is literal text
-
-If a pattern needs to find an actual percent sign, choose an escape character:
-
-~~~sql
-SELECT label
-FROM price_labels
-WHERE label LIKE '10!%%' ESCAPE '!';
-~~~
-
-The first percent is escaped by ! and is treated as a literal percent character. The final percent remains a wildcard. This example matches text beginning with 10%.
-
-## Solved review questions
-
-### Question 1: How many characters can % match?
-
-**Answer:** Zero or more characters.
-
-### Question 2: How many characters can one underscore match?
-
-**Answer:** Exactly one character.
-
-### Question 3: In the ESCAPE example, which percent sign is literal?
-
-**Answer:** The percent sign immediately after ! is literal. The final percent sign is still a wildcard.
-
-## Solved exercises
-
-### Exercise 1: Find names starting with Trail
-
-~~~sql
-SELECT product_name
-FROM products
-WHERE product_name LIKE 'Trail%';
-~~~
-
-### Exercise 2: Find names with exactly four characters
-
-~~~sql
-SELECT product_name
-FROM products
-WHERE product_name LIKE '____';
-~~~
-
-## Solved coding challenge
-
-Find products whose names contain a four-letter word between two spaces.
-
-~~~sql
-SELECT product_name
-FROM products
-WHERE product_name LIKE '% ____ %';
-~~~
-
-The four underscores match exactly four characters, and the surrounding spaces require that word to be separated from other text.
-
-| [Previous: Search Text with LIKE](023-search-text-with-like.md) | [Next: Choose Values with IN](025-choose-values-with-in.md) |
+| [Previous: Search Text with LIKE](./023-search-text-with-like.md) | [Next: Choose Values with IN](./025-choose-values-with-in.md) |
 | --- | ---: |
-

@@ -1,6 +1,6 @@
 # Chapter 175 - Extract Time with TIME
 
-| Previous: [Chapter 174 - Read Execution Time with SYSDATE](./174-read-execution-time-with-sysdate.md) | Next: [Chapter 175 - Extract Time with TIME](./175-extract-time-with-time.md) |
+| Previous: [Chapter 174 - Read Execution Time with SYSDATE](./174-read-execution-time-with-sysdate.md) | Next: [Chapter 176 - Format Time Values with TIME_FORMAT](./176-format-time-with-time-format.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT TIME(created_at) AS local_clock FROM records;
 
 **Result:** Time component for each row
 
-## Using it with stored values
+## Using the function in a query
 
-Use a clear alias for the calculated temporal value. When the function only extracts one component, keep the original date or time column available if the full context matters.
-
-~~~sql
-SELECT record_id, TIME(temporal_value) AS calculated_value
-FROM temporal_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ TIME() drops the date, so two events on different days can yield the same time. 
 
 ## Exercises with solutions
 
-1. **Try the function on a sample value.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT TIME('2026-09-20') AS result;
+   SELECT TIME('2026-10-03 14:25:36') AS clock_time;
    ~~~
 
-   **Solution:** The query evaluates the function and labels its result `result`.
+   **Solution:** 14:25:36.
 
-2. **Use it with a table column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, TIME(temporal_value) AS result
-   FROM temporal_records;
+   SELECT TIME('14:25:36') AS clock_time;
    ~~~
 
-   **Solution:** A calculated output is returned for each record.
+   **Solution:** 14:25:36.
 
-3. **Handle a boundary case or missing value.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULL and validate date/time ranges. Use a DATETIME when a calculation must preserve calendar-day changes.
+   **Solution:** TIME() drops the date, so two events on different days can yield the same time. Use DATETIME or TIMESTAMP when the date matters. It is also different from HOUR(), MINUTE(), and SECOND(), which extract one component. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

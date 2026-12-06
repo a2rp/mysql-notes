@@ -1,6 +1,6 @@
 # Chapter 114 - Round Down with FLOOR
 
-| Previous: [Chapter 113 - Calculate Exponents with EXP](./113-calculate-exponents-with-exp.md) | Next: [Chapter 114 - Round Down with FLOOR](./114-round-down-with-floor.md) |
+| Previous: [Chapter 113 - Calculate Exponents with EXP](./113-calculate-exponents-with-exp.md) | Next: [Chapter 115 - Choose the Greatest Value with GREATEST](./115-choose-the-greatest-value.md) |
 
 ## Core idea
 

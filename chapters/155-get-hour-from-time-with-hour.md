@@ -1,6 +1,6 @@
 # Chapter 155 - Get the Hour with HOUR
 
-| Previous: [Chapter 154 - Convert Day Numbers with FROM_DAYS](./154-convert-day-number-to-date-with-from-days.md) | Next: [Chapter 155 - Get the Hour with HOUR](./155-get-hour-from-time-with-hour.md) |
+| Previous: [Chapter 154 - Convert Day Numbers with FROM_DAYS](./154-convert-day-number-to-date-with-from-days.md) | Next: [Chapter 156 - Find Month End with LAST_DAY](./156-find-month-end-with-last-day.md) |
 
 ## Core idea
 
@@ -44,14 +44,9 @@ SELECT HOUR(NULL) AS hour_value;
 
 **Result:** NULL
 
-## Using it with stored values
+## Using the function in a query
 
-A date or time function can be applied to a literal or a column. Name computed outputs by their purpose so a report is readable.
-
-~~~sql
-SELECT record_id, HOUR(date_value) AS computed_value
-FROM date_records;
-~~~
+The worked examples include the correct argument count and order for this function. Use those signatures when adapting a query to table data, and give calculated columns aliases that explain their meaning. For date and time reporting, keep the complete date or time value available when extracting only one component could hide useful context.
 
 ## Common mistakes
 
@@ -65,26 +60,25 @@ HOUR() extracts a component; it does not convert the entire duration to hours. T
 
 ## Exercises with solutions
 
-1. **Try the function on one literal.**
+1. **Run and explain the first worked example.**
 
    ~~~sql
-   SELECT HOUR('2026-05-20') AS result;
+   SELECT HOUR('15:42:09') AS hour_value;
    ~~~
 
-   **Solution:** The query returns the computed value in a column named `result`.
+   **Solution:** 15.
 
-2. **Apply it to a column.**
+2. **Run and compare the second worked example.**
 
    ~~~sql
-   SELECT record_id, HOUR(date_value) AS result
-   FROM date_records;
+   SELECT HOUR('2026-11-24 08:15:00') AS hour_value;
    ~~~
 
-   **Solution:** Each row gets an output calculated from its own stored value.
+   **Solution:** 8.
 
-3. **Use the function safely around boundaries or missing data.**
+3. **State one input, NULL, range, or calendar edge case for this function.**
 
-   **Solution:** Preserve NULLs unless a fallback is intentional, and use complete valid date/time values for calculations that require them.
+   **Solution:** HOUR() extracts a component; it does not convert the entire duration to hours. TIME values can represent elapsed durations with hours beyond 23. Use DATE_FORMAT() for display and TIME_TO_SEC() for total elapsed seconds. Keep NULL and invalid values distinct from valid zero values.
 
 ## Coding challenge with solution
 

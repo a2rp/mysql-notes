@@ -1,6 +1,6 @@
 # Chapter 083 - Trim Leading Spaces with LTRIM
 
-| [Previous: Format Numbers for Display with FORMAT](./082-format-numbers-for-display.md) | [Next: Find Substrings with INSTR](./084-find-substrings-with-instr.md) |
+| [Previous: Pad Text on the Left with LPAD](./082-pad-text-on-the-left-with-lpad.md) | [Next: Extract a Middle Substring with MID](./084-extract-a-middle-substring-with-mid.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -47,4 +47,4 @@ WHERE customer_name <> LTRIM(customer_name);
 ~~~
 This identifies rows for review without updating them.
 
-| [Previous: Format Numbers for Display with FORMAT](./082-format-numbers-for-display.md) | [Next: Find Substrings with INSTR](./084-find-substrings-with-instr.md) |
+| [Previous: Pad Text on the Left with LPAD](./082-pad-text-on-the-left-with-lpad.md) | [Next: Extract a Middle Substring with MID](./084-extract-a-middle-substring-with-mid.md) |

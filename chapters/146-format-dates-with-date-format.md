@@ -1,0 +1,101 @@
+# Chapter 146 - Format Dates for Display with DATE_FORMAT
+
+| Previous: [Chapter 145 - Add Date Intervals with DATE_ADD](./145-add-intervals-with-date-add.md) | Next: [Chapter 146 - Format Dates for Display with DATE_FORMAT](./146-format-dates-with-date-format.md) |
+
+## Core idea
+
+DATE_FORMAT(date, format) turns a date or datetime into a formatted string. Percent markers select pieces such as year, month, day, weekday name, and time.
+
+## Syntax
+
+~~~sql
+DATE_FORMAT(date, format_string)
+~~~
+
+## Worked examples
+
+~~~sql
+SELECT DATE_FORMAT('2026-07-09', '%Y-%m-%d') AS formatted;
+~~~
+
+**Result:** 2026-07-09
+
+~~~sql
+SELECT DATE_FORMAT('2026-07-09', '%M %e, %Y') AS formatted;
+~~~
+
+**Result:** July 9, 2026
+
+~~~sql
+SELECT DATE_FORMAT('2026-07-09 16:05:08', '%H:%i:%s') AS clock_time;
+~~~
+
+**Result:** 16:05:08
+
+~~~sql
+SELECT DATE_FORMAT('2026-07-09', '%a, %b %e') AS short_date;
+~~~
+
+**Result:** Thu, Jul 9
+
+~~~sql
+SELECT DATE_FORMAT(NULL, '%Y') AS result;
+~~~
+
+**Result:** NULL
+
+## Using it with stored values
+
+A date or time function can be applied to a literal or a column. Name computed outputs by their purpose so a report is readable.
+
+~~~sql
+SELECT record_id, DATE_FORMAT(date_value) AS computed_value
+FROM date_records;
+~~~
+
+## Common mistakes
+
+DATE_FORMAT() returns text, not a DATE value. Common markers include %Y four-digit year, %m month number, %d day, %M month name, %H 24-hour, %i minute, and %s second. Names depend on the session locale settings.
+
+## Questions with answers
+
+1. **What does this function do?** DATE_FORMAT(date, format) turns a date or datetime into a formatted string.
+2. **Which input detail should I check?** DATE_FORMAT() returns text, not a DATE value. Common markers include %Y four-digit year, %m month number, %d day, %M month name, %H 24-hour, %i minute, and %s second. Names depend on the session locale settings.
+3. **What happens for NULL input?** A required NULL argument normally gives a NULL result; keep that distinct from a genuine zero date or time.
+
+## Exercises with solutions
+
+1. **Try the function on one literal.**
+
+   ~~~sql
+   SELECT DATE_FORMAT('2026-05-20') AS result;
+   ~~~
+
+   **Solution:** The query returns the computed value in a column named `result`.
+
+2. **Apply it to a column.**
+
+   ~~~sql
+   SELECT record_id, DATE_FORMAT(date_value) AS result
+   FROM date_records;
+   ~~~
+
+   **Solution:** Each row gets an output calculated from its own stored value.
+
+3. **Use the function safely around boundaries or missing data.**
+
+   **Solution:** Preserve NULLs unless a fallback is intentional, and use complete valid date/time values for calculations that require them.
+
+## Coding challenge with solution
+
+**Challenge:** Show each order date as `weekday, month day, year` for display, while retaining the original date.
+
+~~~sql
+SELECT order_id, order_date,
+       DATE_FORMAT(order_date, '%W, %M %e, %Y') AS display_date
+FROM orders;
+~~~
+
+**Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
+
+| Previous: [Chapter 145 - Add Date Intervals with DATE_ADD](./145-add-intervals-with-date-add.md) | Next: [Chapter 147 - Subtract Date Intervals with DATE_SUB](./147-subtract-intervals-with-date-sub.md) |

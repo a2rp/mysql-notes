@@ -1,6 +1,6 @@
 # Chapter 080 - Find a Substring with LOCATE
 
-| [Previous: Join Text with CONCAT_WS](./079-join-text-with-concat-ws.md) | [Next: Search a Comma-Separated List with FIND_IN_SET](./081-search-a-comma-list-with-find-in-set.md) |
+| [Previous: Count Bytes with LENGTH](./079-count-bytes-with-length.md) | [Next: Convert Text to Lowercase with LOWER](./081-convert-text-with-lower.md) |
 | --- | ---: |
 
 **Course section:** MySQL string functions
@@ -45,4 +45,4 @@ WHERE LOCATE(':', code, 2) > 0;
 ~~~
 Search begins at character 2, and rows without a colon are excluded.
 
-| [Previous: Join Text with CONCAT_WS](./079-join-text-with-concat-ws.md) | [Next: Search a Comma-Separated List with FIND_IN_SET](./081-search-a-comma-list-with-find-in-set.md) |
+| [Previous: Count Bytes with LENGTH](./079-count-bytes-with-length.md) | [Next: Convert Text to Lowercase with LOWER](./081-convert-text-with-lower.md) |

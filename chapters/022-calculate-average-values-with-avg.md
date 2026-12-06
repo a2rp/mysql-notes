@@ -1,102 +1,101 @@
-| [Previous: Add Values with SUM](021-add-values-with-sum.md) | [Next: Search Text with LIKE](023-search-text-with-like.md) |
+# Chapter 022 - Calculate Average Values with AVG
+
+| [Previous: Add Values with SUM](./021-add-values-with-sum.md) | [Next: Search Text with LIKE](./023-search-text-with-like.md) |
 | --- | ---: |
 
-# 022 - Calculate Average Values with AVG
+**Course section:** MySQL queries and filtering
+**Prerequisites:** Chapter 021
+**Core idea:** Learn to calculate average values with avg with clear, reusable queries.
 
-**Course section:** Summaries and text search  
-**Prerequisites:** Chapters 001 to 021, or familiarity with the products practice table.  
-**Core idea:** AVG calculates the arithmetic mean of non-NULL expression values in the selected rows.
+## The idea
 
-## Calculate a simple average
+AVG() calculates the arithmetic mean of numeric values in the rows that match a query. MySQL ignores NULL values in the selected column.
+
+## Basic example
 
 ~~~sql
 SELECT AVG(price) AS average_price
 FROM products;
 ~~~
 
-AVG adds the non-NULL prices and divides by the count of those prices. It returns a decimal result when appropriate.
+The result is the sum of non-NULL prices divided by their count. The alias makes the result column easier to read.
 
-## Average after filtering
-
-~~~sql
-SELECT AVG(price) AS average_stocked_price
-FROM products
-WHERE stock > 0;
-~~~
-
-Products without stock do not contribute because they are removed by WHERE.
-
-## Average values by category
+## Average with a filter
 
 ~~~sql
-SELECT category, AVG(price) AS category_average
-FROM products
-GROUP BY category
-ORDER BY category;
-~~~
-
-This calculates one average for each category. GROUP BY will be covered in a dedicated lesson.
-
-## Average is not always a weighted average
-
-Suppose two orders have quantities 1 and 9 with unit prices 10 and 20. AVG(unit_price) is 15, because it averages the two rows. The quantity-weighted unit price is 19:
-
-~~~sql
-SELECT SUM(unit_price * quantity) / SUM(quantity) AS weighted_unit_price
-FROM order_lines;
-~~~
-
-Use an ordinary average or a weighted average based on the question being asked.
-
-## Solved review questions
-
-### Question 1: How does AVG handle NULL values?
-
-**Answer:** It ignores them and divides by the count of non-NULL expression values.
-
-### Question 2: Does AVG(price) include products removed by WHERE?
-
-**Answer:** No. WHERE filters rows before the aggregate runs.
-
-### Question 3: When should a weighted average be used?
-
-**Answer:** When each row represents a different amount of weight, such as different item quantities.
-
-## Solved exercises
-
-### Exercise 1: Find the average price of stationery
-
-~~~sql
-SELECT AVG(price) AS average_stationery_price
+SELECT AVG(price) AS stationery_average
 FROM products
 WHERE category = 'Stationery';
 ~~~
 
-### Exercise 2: Find the average stock among products that have stock
+AVG works with other numeric columns too:
 
 ~~~sql
-SELECT AVG(stock) AS average_positive_stock
+SELECT AVG(stock) AS average_stock
+FROM products;
+~~~
+
+## Round the result
+
+Averages can contain many decimal places. ROUND() lets you choose the number to display:
+
+~~~sql
+SELECT ROUND(AVG(price), 2) AS average_price
+FROM products;
+~~~
+
+## Group averages by category
+
+~~~sql
+SELECT category, ROUND(AVG(price), 2) AS average_price
+FROM products
+GROUP BY category
+ORDER BY average_price DESC;
+~~~
+
+Each category gets its own average. Use WHERE to filter source rows before grouping.
+
+## Common mistakes
+
+- AVG(price) averages values, not rows or text.
+- NULL prices are skipped; they are not treated as zero.
+- WHERE filters individual rows before AVG is calculated.
+- Integer-looking output does not mean the average was rounded in storage.
+
+## Questions with answers
+
+1. What does AVG(price) return? The arithmetic mean of the non-NULL price values in the selected rows.
+2. How do you show two decimal places? Use ROUND(AVG(price), 2).
+3. Does AVG include NULL as zero? No, NULL values are ignored.
+
+## Exercises with solutions
+
+1. Find the average price of all products.
+
+~~~sql
+SELECT AVG(price) AS average_price FROM products;
+~~~
+
+2. Find the average stock for products that are not out of stock.
+
+~~~sql
+SELECT AVG(stock) AS average_available_stock
 FROM products
 WHERE stock > 0;
 ~~~
 
-## Solved coding challenge
+## Coding challenge: category price report
 
-Calculate average price and average stock for each category, counting only products that have stock.
+Return each category with its average price, rounded to one decimal place, highest average first.
 
 ~~~sql
-SELECT
-    category,
-    AVG(price) AS average_price,
-    AVG(stock) AS average_stock
+SELECT category, ROUND(AVG(price), 1) AS average_price
 FROM products
-WHERE stock > 0
 GROUP BY category
-ORDER BY category;
+ORDER BY average_price DESC;
 ~~~
 
-Filtering happens before rows are grouped and averaged.
+The query groups products by category, computes a rounded mean for each group, and sorts the report.
 
-| [Previous: Add Values with SUM](021-add-values-with-sum.md) | [Next: Search Text with LIKE](023-search-text-with-like.md) |
+| [Previous: Add Values with SUM](./021-add-values-with-sum.md) | [Next: Search Text with LIKE](./023-search-text-with-like.md) |
 | --- | ---: |
-

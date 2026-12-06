@@ -1,6 +1,6 @@
 # Chapter 122 - Find the Minimum with MIN
 
-| Previous: [Chapter 121 - Find the Maximum with MAX](./121-find-the-maximum-with-max.md) | Next: [Chapter 122 - Find the Minimum with MIN](./122-find-the-minimum-with-min.md) |
+| Previous: [Chapter 121 - Find the Maximum with MAX](./121-find-the-maximum-with-max.md) | Next: [Chapter 123 - Find Remainders with MOD](./123-find-remainders-with-mod.md) |
 
 ## Core idea
 

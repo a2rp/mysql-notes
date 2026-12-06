@@ -1,6 +1,6 @@
 # Chapter 131 - Calculate Sine with SIN
 
-| Previous: [Chapter 130 - Read a Number's Direction with SIGN](./130-read-a-numbers-direction-with-sign.md) | Next: [Chapter 131 - Calculate Sine with SIN](./131-calculate-sine-with-sin.md) |
+| Previous: [Chapter 130 - Read a Number's Direction with SIGN](./130-read-a-numbers-direction-with-sign.md) | Next: [Chapter 132 - Find Square Roots with SQRT](./132-find-square-roots-with-sqrt.md) |
 
 ## Core idea
 

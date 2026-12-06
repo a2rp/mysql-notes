@@ -1,6 +1,6 @@
 # Chapter 235 - Build a Replication and Failover Plan
 
-| [Previous: Chapter 234 - Recover Data to a Chosen Point in Time](./234-recover-data-to-a-chosen-point-in-time.md) | [All chapters](./) |
+| [Previous: Chapter 234 - Recover Data to a Chosen Point in Time](./234-recover-data-to-a-chosen-point-in-time.md) | [All chapters](./) | [Next: Chapter 236 - Organize Large Tables with Partitions](./236-organize-large-tables-with-partitions.md) |
 
 **Course section:** Database design and operations  
 **Prerequisites:** Binary logs, backups, transactions, users, and server configuration  
@@ -252,4 +252,4 @@ These results are point-in-time diagnostics. They do not prove data equality; co
 - Failover needs a tested plan that fences the old source and prevents split-brain.
 - Maintain independent backups and point-in-time recovery alongside replication.
 
-| [Previous: Chapter 234 - Recover Data to a Chosen Point in Time](./234-recover-data-to-a-chosen-point-in-time.md) | [All chapters](./) |
+| [Previous: Chapter 234 - Recover Data to a Chosen Point in Time](./234-recover-data-to-a-chosen-point-in-time.md) | [All chapters](./) | [Next: Chapter 236 - Organize Large Tables with Partitions](./236-organize-large-tables-with-partitions.md) |

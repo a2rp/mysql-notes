@@ -32,7 +32,7 @@ SELECT USER() AS connected_as;
 SELECT USER() = SESSION_USER() AS session_alias;
 ~~~
 
-**Result:** 1 — SESSION_USER() is a synonym.
+**Result:** 1 - SESSION_USER() is a synonym.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT USER() = SESSION_USER() AS session_alias;
 SELECT USER() = SYSTEM_USER() AS system_alias;
 ~~~
 
-**Result:** 1 — SYSTEM_USER() is also a synonym in MySQL.
+**Result:** 1 - SYSTEM_USER() is also a synonym in MySQL.
 
 ### Example 4
 
@@ -85,7 +85,7 @@ Predict the result, then run this query.
 SELECT USER() = SESSION_USER() AS session_alias;
 ~~~
 
-**Solution:** 1 — SESSION_USER() is a synonym.
+**Solution:** 1 - SESSION_USER() is a synonym.
 
 ### Exercise 2
 Use this second check to confirm the behavior.
@@ -94,7 +94,7 @@ Use this second check to confirm the behavior.
 SELECT USER() = SYSTEM_USER() AS system_alias;
 ~~~
 
-**Solution:** 1 — SYSTEM_USER() is also a synonym in MySQL.
+**Solution:** 1 - SYSTEM_USER() is also a synonym in MySQL.
 
 ### Exercise 3
 Explain one safe-use rule in your own words.

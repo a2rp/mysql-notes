@@ -24,7 +24,7 @@ SELECT COALESCE(value1, value2, ...);
 SELECT COALESCE(NULL, NULL, 'Guest') AS display_name;
 ~~~
 
-**Result:** Guest — the first two choices are NULL.
+**Result:** Guest - the first two choices are NULL.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT COALESCE(NULL, NULL, 'Guest') AS display_name;
 SELECT COALESCE('Mira', 'Guest') AS display_name;
 ~~~
 
-**Result:** Mira — the first value is already present.
+**Result:** Mira - the first value is already present.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT COALESCE('Mira', 'Guest') AS display_name;
 SELECT COALESCE(NULL, 0, 99) AS stock_count;
 ~~~
 
-**Result:** 0 — zero is a real value, not NULL.
+**Result:** 0 - zero is a real value, not NULL.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT COALESCE(NULL, 0, 99) AS stock_count;
 SELECT COALESCE(NULL, NULL, NULL) AS result;
 ~~~
 
-**Result:** NULL — no non-NULL fallback exists.
+**Result:** NULL - no non-NULL fallback exists.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT COALESCE(NULL, NULL, NULL) AS result;
 SELECT COALESCE(NULL, NULL, 'Guest') AS display_name;
 ~~~
 
-**Answer:** Guest — the first two choices are NULL.
+**Answer:** Guest - the first two choices are NULL.
 
 **Q: What should I remember when using it?**
 
@@ -85,7 +85,7 @@ Run this query and explain the result.
 SELECT COALESCE('Mira', 'Guest') AS display_name;
 ~~~
 
-**Solution:** Mira — the first value is already present.
+**Solution:** Mira - the first value is already present.
 
 ### Exercise 2
 Try this edge case.
@@ -94,7 +94,7 @@ Try this edge case.
 SELECT COALESCE(NULL, NULL, NULL) AS result;
 ~~~
 
-**Solution:** NULL — no non-NULL fallback exists.
+**Solution:** NULL - no non-NULL fallback exists.
 
 ### Exercise 3
 State one limitation or safe-use rule for this function.
@@ -109,7 +109,7 @@ Write a query that uses COALESCE() for a small, realistic task. Then inspect the
 SELECT COALESCE(NULL, NULL, 'Not provided', 'Unknown') AS contact_label;
 ~~~
 
-**Solved result:** Not provided — it is the first non-NULL option.
+**Solved result:** Not provided - it is the first non-NULL option.
 
 ## Key takeaways
 

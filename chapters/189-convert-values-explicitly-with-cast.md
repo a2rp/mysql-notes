@@ -32,7 +32,7 @@ SELECT CAST('42' AS UNSIGNED) AS quantity;
 SELECT CAST(19.876 AS DECIMAL(5,2)) AS price;
 ~~~
 
-**Result:** 19.88 — decimal conversion rounds to the requested scale.
+**Result:** 19.88 - decimal conversion rounds to the requested scale.
 
 ### Example 3
 
@@ -85,7 +85,7 @@ Run this query and explain the result.
 SELECT CAST(19.876 AS DECIMAL(5,2)) AS price;
 ~~~
 
-**Solution:** 19.88 — decimal conversion rounds to the requested scale.
+**Solution:** 19.88 - decimal conversion rounds to the requested scale.
 
 ### Exercise 2
 Try this edge case.
@@ -109,7 +109,7 @@ Write a query that uses CAST() for a small, realistic task. Then inspect the res
 SELECT CAST('7.5' AS DECIMAL(4,1)) * 2 AS doubled;
 ~~~
 
-**Solved result:** 15.0 — the text is converted to a one-decimal-place number first.
+**Solved result:** 15.0 - the text is converted to a one-decimal-place number first.
 
 ## Key takeaways
 

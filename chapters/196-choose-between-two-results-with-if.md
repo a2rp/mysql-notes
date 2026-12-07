@@ -24,7 +24,7 @@ SELECT IF(condition, value_if_true, value_if_false);
 SELECT IF(8 > 5, 'large', 'small') AS size_label;
 ~~~
 
-**Result:** large — the condition is true.
+**Result:** large - the condition is true.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT IF(8 > 5, 'large', 'small') AS size_label;
 SELECT IF(3 = 4, 'equal', 'different') AS comparison;
 ~~~
 
-**Result:** different — the condition is false.
+**Result:** different - the condition is false.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT IF(3 = 4, 'equal', 'different') AS comparison;
 SELECT IF(NULL, 'yes', 'no') AS null_condition;
 ~~~
 
-**Result:** no — a NULL condition is not true.
+**Result:** no - a NULL condition is not true.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT IF(NULL, 'yes', 'no') AS null_condition;
 SELECT IF(72 >= 60, 'pass', 'retry') AS outcome;
 ~~~
 
-**Result:** pass — 72 meets the threshold.
+**Result:** pass - 72 meets the threshold.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT IF(72 >= 60, 'pass', 'retry') AS outcome;
 SELECT IF(8 > 5, 'large', 'small') AS size_label;
 ~~~
 
-**Answer:** large — the condition is true.
+**Answer:** large - the condition is true.
 
 **Q: What is one safe-use rule?**
 
@@ -85,7 +85,7 @@ Predict this query's result, then run it.
 SELECT IF(3 = 4, 'equal', 'different') AS comparison;
 ~~~
 
-**Solution:** different — the condition is false.
+**Solution:** different - the condition is false.
 
 ### Exercise 2
 Check the edge case shown here.
@@ -94,7 +94,7 @@ Check the edge case shown here.
 SELECT IF(72 >= 60, 'pass', 'retry') AS outcome;
 ~~~
 
-**Solution:** pass — 72 meets the threshold.
+**Solution:** pass - 72 meets the threshold.
 
 ### Exercise 3
 Name one case where another SQL feature may be a better fit.
@@ -109,7 +109,7 @@ Use IF() to solve a small real-world query task.
 SELECT IF(17 % 2 = 0, 'even', 'odd') AS parity;
 ~~~
 
-**Solved result:** odd — the remainder after division by 2 is 1.
+**Solved result:** odd - the remainder after division by 2 is 1.
 
 ## Key takeaways
 

@@ -24,7 +24,7 @@ SELECT BINARY expression;
 SELECT BINARY 'A' = BINARY 'a' AS same;
 ~~~
 
-**Result:** 0 — uppercase and lowercase have different bytes.
+**Result:** 0 - uppercase and lowercase have different bytes.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT BINARY 'A' = BINARY 'a' AS same;
 SELECT BINARY 'cat' = BINARY 'cat' AS same;
 ~~~
 
-**Result:** 1 — identical byte sequences compare equal.
+**Result:** 1 - identical byte sequences compare equal.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT BINARY 'cat' = BINARY 'cat' AS same;
 SELECT BINARY 'Hi ' = BINARY 'Hi' AS same;
 ~~~
 
-**Result:** 0 — the trailing space is part of the binary value.
+**Result:** 0 - the trailing space is part of the binary value.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT BINARY 'Hi ' = BINARY 'Hi' AS same;
 SELECT BINARY 'SQL' = BINARY 'sql' AS same;
 ~~~
 
-**Result:** 0 — case is significant in this comparison.
+**Result:** 0 - case is significant in this comparison.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT BINARY 'SQL' = BINARY 'sql' AS same;
 SELECT BINARY 'A' = BINARY 'a' AS same;
 ~~~
 
-**Answer:** 0 — uppercase and lowercase have different bytes.
+**Answer:** 0 - uppercase and lowercase have different bytes.
 
 **Q: What should I remember when using it?**
 
@@ -85,7 +85,7 @@ Run this query and explain the result.
 SELECT BINARY 'cat' = BINARY 'cat' AS same;
 ~~~
 
-**Solution:** 1 — identical byte sequences compare equal.
+**Solution:** 1 - identical byte sequences compare equal.
 
 ### Exercise 2
 Try this edge case.
@@ -94,7 +94,7 @@ Try this edge case.
 SELECT BINARY 'SQL' = BINARY 'sql' AS same;
 ~~~
 
-**Solution:** 0 — case is significant in this comparison.
+**Solution:** 0 - case is significant in this comparison.
 
 ### Exercise 3
 State one limitation or safe-use rule for this function.
@@ -109,7 +109,7 @@ Write a query that uses BINARY expression for a small, realistic task. Then insp
 SELECT BINARY 'Code' = BINARY 'code' AS exact_match;
 ~~~
 
-**Solved result:** 0 — the letter case differs.
+**Solved result:** 0 - the letter case differs.
 
 ## Key takeaways
 

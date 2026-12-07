@@ -24,7 +24,7 @@ SELECT ISNULL(expression);
 SELECT ISNULL(NULL) AS is_missing;
 ~~~
 
-**Result:** 1 — the value is NULL.
+**Result:** 1 - the value is NULL.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT ISNULL(NULL) AS is_missing;
 SELECT ISNULL('hello') AS is_missing;
 ~~~
 
-**Result:** 0 — a non-NULL string was supplied.
+**Result:** 0 - a non-NULL string was supplied.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT ISNULL('hello') AS is_missing;
 SELECT ISNULL(0) AS is_missing;
 ~~~
 
-**Result:** 0 — zero is a value, not NULL.
+**Result:** 0 - zero is a value, not NULL.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT ISNULL(0) AS is_missing;
 SELECT ISNULL('') AS is_missing;
 ~~~
 
-**Result:** 0 — an empty string is present, although it contains no characters.
+**Result:** 0 - an empty string is present, although it contains no characters.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT ISNULL('') AS is_missing;
 SELECT ISNULL(NULL) AS is_missing;
 ~~~
 
-**Answer:** 1 — the value is NULL.
+**Answer:** 1 - the value is NULL.
 
 **Q: What is one important limitation?**
 
@@ -85,7 +85,7 @@ Predict the result, then run this query.
 SELECT ISNULL('hello') AS is_missing;
 ~~~
 
-**Solution:** 0 — a non-NULL string was supplied.
+**Solution:** 0 - a non-NULL string was supplied.
 
 ### Exercise 2
 Use this second check to confirm the behavior.
@@ -94,7 +94,7 @@ Use this second check to confirm the behavior.
 SELECT ISNULL(0) AS is_missing;
 ~~~
 
-**Solution:** 0 — zero is a value, not NULL.
+**Solution:** 0 - zero is a value, not NULL.
 
 ### Exercise 3
 Explain one safe-use rule in your own words.
@@ -109,7 +109,7 @@ Write a short SQL task using ISNULL(). The completed query is shown below.
 SELECT ISNULL(NULLIF(5, 5)) AS result;
 ~~~
 
-**Solved result:** 1 — NULLIF returns NULL when its two values match.
+**Solved result:** 1 - NULLIF returns NULL when its two values match.
 
 ## Key takeaways
 

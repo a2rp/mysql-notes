@@ -32,7 +32,7 @@ SELECT CONNECTION_ID() AS connection_id;
 SELECT CONNECTION_ID() = CONNECTION_ID() AS same_session;
 ~~~
 
-**Result:** 1 — both calls run in the same connection.
+**Result:** 1 - both calls run in the same connection.
 
 ### Example 3
 
@@ -48,7 +48,7 @@ SELECT CONCAT('session-', CONNECTION_ID()) AS session_label;
 SELECT CONNECTION_ID() IS NOT NULL AS id_available;
 ~~~
 
-**Result:** 1 — an active MySQL connection has an identifier.
+**Result:** 1 - an active MySQL connection has an identifier.
 
 ## Practical guidance
 
@@ -85,7 +85,7 @@ Run this query and explain the result.
 SELECT CONNECTION_ID() = CONNECTION_ID() AS same_session;
 ~~~
 
-**Solution:** 1 — both calls run in the same connection.
+**Solution:** 1 - both calls run in the same connection.
 
 ### Exercise 2
 Try this edge case.
@@ -94,7 +94,7 @@ Try this edge case.
 SELECT CONNECTION_ID() IS NOT NULL AS id_available;
 ~~~
 
-**Solution:** 1 — an active MySQL connection has an identifier.
+**Solution:** 1 - an active MySQL connection has an identifier.
 
 ### Exercise 3
 State one limitation or safe-use rule for this function.

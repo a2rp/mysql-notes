@@ -109,7 +109,7 @@ Use CONVERT() to solve a small real-world query task.
 SELECT CONVERT('8.25', DECIMAL(4,2)) + 1 AS total;
 ~~~
 
-**Solved result:** 9.25 — text becomes a decimal before addition.
+**Solved result:** 9.25 - text becomes a decimal before addition.
 
 ## Key takeaways
 

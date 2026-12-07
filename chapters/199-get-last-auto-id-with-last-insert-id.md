@@ -51,7 +51,7 @@ SELECT LAST_INSERT_ID() AS first_generated_id;
 SELECT LAST_INSERT_ID(500) AS set_and_read;
 ~~~
 
-**Result:** 500 — the one-argument form sets the connection's value and returns it; use it deliberately.
+**Result:** 500 - the one-argument form sets the connection's value and returns it; use it deliberately.
 
 ## Practical guidance
 

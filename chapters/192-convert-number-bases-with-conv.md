@@ -24,7 +24,7 @@ SELECT CONV(number, from_base, to_base);
 SELECT CONV('1010', 2, 10) AS decimal_value;
 ~~~
 
-**Result:** 10 — binary 1010 equals decimal 10.
+**Result:** 10 - binary 1010 equals decimal 10.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT CONV('1010', 2, 10) AS decimal_value;
 SELECT CONV('255', 10, 16) AS hex_value;
 ~~~
 
-**Result:** FF — decimal 255 in hexadecimal.
+**Result:** FF - decimal 255 in hexadecimal.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT CONV('255', 10, 16) AS hex_value;
 SELECT CONV('FF', 16, 10) AS decimal_value;
 ~~~
 
-**Result:** 255 — hexadecimal FF equals decimal 255.
+**Result:** 255 - hexadecimal FF equals decimal 255.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT CONV('FF', 16, 10) AS decimal_value;
 SELECT CONV('25', 10, 2) AS binary_value;
 ~~~
 
-**Result:** 11001 — decimal 25 in binary.
+**Result:** 11001 - decimal 25 in binary.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT CONV('25', 10, 2) AS binary_value;
 SELECT CONV('1010', 2, 10) AS decimal_value;
 ~~~
 
-**Answer:** 10 — binary 1010 equals decimal 10.
+**Answer:** 10 - binary 1010 equals decimal 10.
 
 **Q: What is one safe-use rule?**
 
@@ -85,7 +85,7 @@ Predict this query's result, then run it.
 SELECT CONV('255', 10, 16) AS hex_value;
 ~~~
 
-**Solution:** FF — decimal 255 in hexadecimal.
+**Solution:** FF - decimal 255 in hexadecimal.
 
 ### Exercise 2
 Check the edge case shown here.
@@ -94,7 +94,7 @@ Check the edge case shown here.
 SELECT CONV('25', 10, 2) AS binary_value;
 ~~~
 
-**Solution:** 11001 — decimal 25 in binary.
+**Solution:** 11001 - decimal 25 in binary.
 
 ### Exercise 3
 Name one case where another SQL feature may be a better fit.
@@ -109,7 +109,7 @@ Use CONV() to solve a small real-world query task.
 SELECT CONV('110110', 2, 10) AS result;
 ~~~
 
-**Solved result:** 54 — 32 + 16 + 4 + 2 = 54.
+**Solved result:** 54 - 32 + 16 + 4 + 2 = 54.
 
 ## Key takeaways
 

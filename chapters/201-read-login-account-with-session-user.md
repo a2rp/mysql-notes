@@ -32,7 +32,7 @@ SELECT SESSION_USER() AS session_account;
 SELECT SESSION_USER() = USER() AS same_identity;
 ~~~
 
-**Result:** 1 — these functions are synonyms in MySQL.
+**Result:** 1 - these functions are synonyms in MySQL.
 
 ### Example 3
 
@@ -85,7 +85,7 @@ Predict the result, then run this query.
 SELECT SESSION_USER() = USER() AS same_identity;
 ~~~
 
-**Solution:** 1 — these functions are synonyms in MySQL.
+**Solution:** 1 - these functions are synonyms in MySQL.
 
 ### Exercise 2
 Use this second check to confirm the behavior.

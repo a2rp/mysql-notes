@@ -24,7 +24,7 @@ SELECT NULLIF(expression1, expression2);
 SELECT NULLIF(7, 7) AS result;
 ~~~
 
-**Result:** NULL — the two expressions compare equal.
+**Result:** NULL - the two expressions compare equal.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT NULLIF(7, 7) AS result;
 SELECT NULLIF(7, 3) AS result;
 ~~~
 
-**Result:** 7 — when they differ, the first expression is returned.
+**Result:** 7 - when they differ, the first expression is returned.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT NULLIF(7, 3) AS result;
 SELECT 100 / NULLIF(0, 0) AS safe_ratio;
 ~~~
 
-**Result:** NULL — denominator zero becomes NULL, avoiding a divide-by-zero calculation.
+**Result:** NULL - denominator zero becomes NULL, avoiding a divide-by-zero calculation.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT 100 / NULLIF(0, 0) AS safe_ratio;
 SELECT NULLIF('', '') AS cleaned_text;
 ~~~
 
-**Result:** NULL — the matching empty strings are converted to NULL.
+**Result:** NULL - the matching empty strings are converted to NULL.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT NULLIF('', '') AS cleaned_text;
 SELECT NULLIF(7, 7) AS result;
 ~~~
 
-**Answer:** NULL — the two expressions compare equal.
+**Answer:** NULL - the two expressions compare equal.
 
 **Q: What is one important limitation?**
 
@@ -85,7 +85,7 @@ Predict the result, then run this query.
 SELECT NULLIF(7, 3) AS result;
 ~~~
 
-**Solution:** 7 — when they differ, the first expression is returned.
+**Solution:** 7 - when they differ, the first expression is returned.
 
 ### Exercise 2
 Use this second check to confirm the behavior.
@@ -94,7 +94,7 @@ Use this second check to confirm the behavior.
 SELECT 100 / NULLIF(0, 0) AS safe_ratio;
 ~~~
 
-**Solution:** NULL — denominator zero becomes NULL, avoiding a divide-by-zero calculation.
+**Solution:** NULL - denominator zero becomes NULL, avoiding a divide-by-zero calculation.
 
 ### Exercise 3
 Explain one safe-use rule in your own words.

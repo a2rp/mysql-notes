@@ -24,7 +24,7 @@ SELECT BIN(number);
 SELECT BIN(12) AS binary_value;
 ~~~
 
-**Result:** 1100 — 8 + 4 = 12.
+**Result:** 1100 - 8 + 4 = 12.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT BIN(12) AS binary_value;
 SELECT BIN(0) AS binary_value;
 ~~~
 
-**Result:** 0 — zero remains zero.
+**Result:** 0 - zero remains zero.
 
 ### Example 3
 
@@ -48,7 +48,7 @@ SELECT BIN(1), BIN(7), BIN(16);
 SELECT BIN(255) AS eight_bit_pattern;
 ~~~
 
-**Result:** 11111111 — the value is shown without padding.
+**Result:** 11111111 - the value is shown without padding.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT BIN(255) AS eight_bit_pattern;
 SELECT BIN(12) AS binary_value;
 ~~~
 
-**Answer:** 1100 — 8 + 4 = 12.
+**Answer:** 1100 - 8 + 4 = 12.
 
 **Q: What should I remember when using it?**
 
@@ -85,7 +85,7 @@ Run this query and explain the result.
 SELECT BIN(0) AS binary_value;
 ~~~
 
-**Solution:** 0 — zero remains zero.
+**Solution:** 0 - zero remains zero.
 
 ### Exercise 2
 Try this edge case.
@@ -94,7 +94,7 @@ Try this edge case.
 SELECT BIN(255) AS eight_bit_pattern;
 ~~~
 
-**Solution:** 11111111 — the value is shown without padding.
+**Solution:** 11111111 - the value is shown without padding.
 
 ### Exercise 3
 State one limitation or safe-use rule for this function.
@@ -109,7 +109,7 @@ Write a query that uses BIN() for a small, realistic task. Then inspect the resu
 SELECT BIN(42) AS answer;
 ~~~
 
-**Solved result:** 101010 — 32 + 8 + 2 = 42.
+**Solved result:** 101010 - 32 + 8 + 2 = 42.
 
 ## Key takeaways
 

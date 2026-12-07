@@ -32,7 +32,7 @@ SELECT CURRENT_USER() AS privilege_account;
 SELECT CURRENT_USER() = CURRENT_USER() AS stable_during_query;
 ~~~
 
-**Result:** 1 — both calls refer to the same execution context.
+**Result:** 1 - both calls refer to the same execution context.
 
 ### Example 3
 
@@ -85,7 +85,7 @@ Predict this query's result, then run it.
 SELECT CURRENT_USER() = CURRENT_USER() AS stable_during_query;
 ~~~
 
-**Solution:** 1 — both calls refer to the same execution context.
+**Solution:** 1 - both calls refer to the same execution context.
 
 ### Exercise 2
 Check the edge case shown here.

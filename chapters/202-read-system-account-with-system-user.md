@@ -32,7 +32,7 @@ SELECT SYSTEM_USER() AS system_user;
 SELECT SYSTEM_USER() = USER() AS same_value;
 ~~~
 
-**Result:** 1 — MySQL defines these as synonyms.
+**Result:** 1 - MySQL defines these as synonyms.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT SYSTEM_USER() = USER() AS same_value;
 SELECT SYSTEM_USER() = SESSION_USER() AS same_session_value;
 ~~~
 
-**Result:** 1 — all three names return the same connection identity in MySQL.
+**Result:** 1 - all three names return the same connection identity in MySQL.
 
 ### Example 4
 
@@ -85,7 +85,7 @@ Predict the result, then run this query.
 SELECT SYSTEM_USER() = USER() AS same_value;
 ~~~
 
-**Solution:** 1 — MySQL defines these as synonyms.
+**Solution:** 1 - MySQL defines these as synonyms.
 
 ### Exercise 2
 Use this second check to confirm the behavior.
@@ -94,7 +94,7 @@ Use this second check to confirm the behavior.
 SELECT SYSTEM_USER() = SESSION_USER() AS same_session_value;
 ~~~
 
-**Solution:** 1 — all three names return the same connection identity in MySQL.
+**Solution:** 1 - all three names return the same connection identity in MySQL.
 
 ### Exercise 3
 Explain one safe-use rule in your own words.

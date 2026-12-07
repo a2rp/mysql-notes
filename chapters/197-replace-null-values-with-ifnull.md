@@ -24,7 +24,7 @@ SELECT IFNULL(value, fallback);
 SELECT IFNULL(NULL, 'Not supplied') AS phone;
 ~~~
 
-**Result:** Not supplied — the first expression is NULL.
+**Result:** Not supplied - the first expression is NULL.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT IFNULL(NULL, 'Not supplied') AS phone;
 SELECT IFNULL('555-0142', 'Not supplied') AS phone;
 ~~~
 
-**Result:** 555-0142 — existing data is preserved.
+**Result:** 555-0142 - existing data is preserved.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT IFNULL('555-0142', 'Not supplied') AS phone;
 SELECT IFNULL(0, 100) AS stock;
 ~~~
 
-**Result:** 0 — zero is present and is not NULL.
+**Result:** 0 - zero is present and is not NULL.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT IFNULL(0, 100) AS stock;
 SELECT IFNULL(NULL, 0) + 5 AS adjusted_count;
 ~~~
 
-**Result:** 5 — fallback zero is used before addition.
+**Result:** 5 - fallback zero is used before addition.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT IFNULL(NULL, 0) + 5 AS adjusted_count;
 SELECT IFNULL(NULL, 'Not supplied') AS phone;
 ~~~
 
-**Answer:** Not supplied — the first expression is NULL.
+**Answer:** Not supplied - the first expression is NULL.
 
 **Q: What is one safe-use rule?**
 
@@ -85,7 +85,7 @@ Predict this query's result, then run it.
 SELECT IFNULL('555-0142', 'Not supplied') AS phone;
 ~~~
 
-**Solution:** 555-0142 — existing data is preserved.
+**Solution:** 555-0142 - existing data is preserved.
 
 ### Exercise 2
 Check the edge case shown here.
@@ -94,7 +94,7 @@ Check the edge case shown here.
 SELECT IFNULL(NULL, 0) + 5 AS adjusted_count;
 ~~~
 
-**Solution:** 5 — fallback zero is used before addition.
+**Solution:** 5 - fallback zero is used before addition.
 
 ### Exercise 3
 Name one case where another SQL feature may be a better fit.
@@ -109,7 +109,7 @@ Use IFNULL() to solve a small real-world query task.
 SELECT IFNULL(NULL, 12) * 3 AS total;
 ~~~
 
-**Solved result:** 36 — the fallback 12 is selected and multiplied by 3.
+**Solved result:** 36 - the fallback 12 is selected and multiplied by 3.
 
 ## Key takeaways
 

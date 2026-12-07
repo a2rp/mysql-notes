@@ -92,7 +92,7 @@ INNER JOIN products
 ORDER BY orders.order_id;
 ~~~
 
-**Solution:** Order 101 is Notebook Ã— 2; 102 is Mug Ã— 1; 103 is Pen Ã— 5.
+**Solution:** Order 101 is Notebook Ã- 2; 102 is Mug Ã- 1; 103 is Pen Ã- 5.
 
 ## Exercise 9: Show every product and any matching order
 

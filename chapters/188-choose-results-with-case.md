@@ -24,7 +24,7 @@ SELECT CASE WHEN condition THEN result ... ELSE fallback END;
 SELECT CASE WHEN 92 >= 90 THEN 'A' WHEN 80 <= 92 THEN 'B' ELSE 'C' END AS grade;
 ~~~
 
-**Result:** A — the first true WHEN branch wins.
+**Result:** A - the first true WHEN branch wins.
 
 ### Example 2
 
@@ -32,7 +32,7 @@ SELECT CASE WHEN 92 >= 90 THEN 'A' WHEN 80 <= 92 THEN 'B' ELSE 'C' END AS grade;
 SELECT CASE 'paid' WHEN 'paid' THEN 'Complete' WHEN 'pending' THEN 'Waiting' ELSE 'Unknown' END AS status_label;
 ~~~
 
-**Result:** Complete — this is the simple CASE form, matching one expression against values.
+**Result:** Complete - this is the simple CASE form, matching one expression against values.
 
 ### Example 3
 
@@ -40,7 +40,7 @@ SELECT CASE 'paid' WHEN 'paid' THEN 'Complete' WHEN 'pending' THEN 'Waiting' ELS
 SELECT CASE WHEN 3 > 5 THEN 'yes' ELSE 'no' END AS answer;
 ~~~
 
-**Result:** no — ELSE handles the unmatched case.
+**Result:** no - ELSE handles the unmatched case.
 
 ### Example 4
 
@@ -48,7 +48,7 @@ SELECT CASE WHEN 3 > 5 THEN 'yes' ELSE 'no' END AS answer;
 SELECT CASE WHEN NULL IS NULL THEN 'missing' ELSE 'present' END AS value_state;
 ~~~
 
-**Result:** missing — write an explicit NULL check rather than comparing with = NULL.
+**Result:** missing - write an explicit NULL check rather than comparing with = NULL.
 
 ## Practical guidance
 
@@ -70,7 +70,7 @@ SELECT CASE WHEN NULL IS NULL THEN 'missing' ELSE 'present' END AS value_state;
 SELECT CASE WHEN 92 >= 90 THEN 'A' WHEN 80 <= 92 THEN 'B' ELSE 'C' END AS grade;
 ~~~
 
-**Answer:** A — the first true WHEN branch wins.
+**Answer:** A - the first true WHEN branch wins.
 
 **Q: What should I remember when using it?**
 
@@ -85,7 +85,7 @@ Run this query and explain the result.
 SELECT CASE 'paid' WHEN 'paid' THEN 'Complete' WHEN 'pending' THEN 'Waiting' ELSE 'Unknown' END AS status_label;
 ~~~
 
-**Solution:** Complete — this is the simple CASE form, matching one expression against values.
+**Solution:** Complete - this is the simple CASE form, matching one expression against values.
 
 ### Exercise 2
 Try this edge case.
@@ -94,7 +94,7 @@ Try this edge case.
 SELECT CASE WHEN NULL IS NULL THEN 'missing' ELSE 'present' END AS value_state;
 ~~~
 
-**Solution:** missing — write an explicit NULL check rather than comparing with = NULL.
+**Solution:** missing - write an explicit NULL check rather than comparing with = NULL.
 
 ### Exercise 3
 State one limitation or safe-use rule for this function.
@@ -109,7 +109,7 @@ Write a query that uses CASE expression for a small, realistic task. Then inspec
 SELECT CASE WHEN 74 >= 90 THEN 'A' WHEN 74 >= 80 THEN 'B' WHEN 74 >= 70 THEN 'C' ELSE 'Needs practice' END AS grade;
 ~~~
 
-**Solved result:** C — the first matching threshold is 70.
+**Solved result:** C - the first matching threshold is 70.
 
 ## Key takeaways
 

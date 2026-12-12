@@ -93,3 +93,6 @@ WHERE MINUTE(starts_at) < 10;
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 161 - Extract Microseconds with MICROSECOND](./161-extract-microseconds-with-microsecond.md) | Next: [Chapter 163 - Extract a Month Number with MONTH](./163-extract-month-number-with-month.md) |
+## References
+
+- [MINUTE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_minute)

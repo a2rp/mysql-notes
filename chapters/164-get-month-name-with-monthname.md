@@ -97,3 +97,6 @@ ORDER BY month_number;
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 163 - Extract a Month Number with MONTH](./163-extract-month-number-with-month.md) | Next: [Chapter 165 - Get the Current Date and Time with NOW](./165-get-current-date-and-time-with-now.md) |
+## References
+
+- [MONTHNAME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_monthname)

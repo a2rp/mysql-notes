@@ -96,3 +96,6 @@ ORDER BY sales_year, sales_quarter;
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 167 - Compare Month Periods with PERIOD_DIFF](./167-compare-month-periods-with-period-diff.md) | Next: [Chapter 169 - Extract Seconds with SECOND](./169-extract-seconds-with-second.md) |
+## References
+
+- [QUARTER() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_quarter)

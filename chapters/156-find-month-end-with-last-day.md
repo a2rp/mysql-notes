@@ -94,3 +94,6 @@ FROM invoices;
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 155 - Get the Hour with HOUR](./155-get-hour-from-time-with-hour.md) | Next: [Chapter 157 - Use LOCALTIME as a Current Timestamp Alias](./157-use-localtime-as-current-timestamp-alias.md) |
+## References
+
+- [LAST_DAY() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_last-day)

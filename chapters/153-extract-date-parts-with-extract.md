@@ -95,3 +95,6 @@ ORDER BY year_month;
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 152 - Get the Day of the Year](./152-get-day-of-year-with-dayofyear.md) | Next: [Chapter 154 - Convert Day Numbers with FROM_DAYS](./154-convert-day-number-to-date-with-from-days.md) |
+## References
+
+- [EXTRACT() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_extract)

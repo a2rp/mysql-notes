@@ -92,3 +92,6 @@ VALUES ('Import started', LOCALTIMESTAMP(3));
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 157 - Use LOCALTIME as a Current Timestamp Alias](./157-use-localtime-as-current-timestamp-alias.md) | Next: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) |
+## References
+
+- [LOCALTIMESTAMP() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_localtimestamp)

@@ -92,3 +92,6 @@ VALUES ('batch_stage_finished', SYSDATE(3));
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 173 - Subtract Durations with SUBTIME](./173-subtract-time-with-subtime.md) | Next: [Chapter 175 - Extract Time with TIME](./175-extract-time-with-time.md) |
+## References
+
+- [SYSDATE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_sysdate)

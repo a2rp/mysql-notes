@@ -93,3 +93,6 @@ FROM account_billing;
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 165 - Get the Current Date and Time with NOW](./165-get-current-date-and-time-with-now.md) | Next: [Chapter 167 - Compare Month Periods with PERIOD_DIFF](./167-compare-month-periods-with-period-diff.md) |
+## References
+
+- [PERIOD_ADD() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_period-add)

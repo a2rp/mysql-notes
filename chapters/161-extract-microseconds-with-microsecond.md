@@ -94,3 +94,6 @@ WHERE MICROSECOND(captured_at) > 0;
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 160 - Build a Time with MAKETIME](./160-build-time-with-maketime.md) | Next: [Chapter 162 - Extract Minutes with MINUTE](./162-extract-minute-with-minute.md) |
+## References
+
+- [MICROSECOND() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_microsecond)

@@ -92,3 +92,6 @@ VALUES (42, 'pending', NOW(3));
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 164 - Get a Month Name with MONTHNAME](./164-get-month-name-with-monthname.md) | Next: [Chapter 166 - Add Months to a Period with PERIOD_ADD](./166-add-months-to-period-with-period-add.md) |
+## References
+
+- [NOW() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_now)

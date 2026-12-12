@@ -93,3 +93,6 @@ WHERE TIME(starts_at) >= '17:00:00';
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 174 - Read Execution Time with SYSDATE](./174-read-execution-time-with-sysdate.md) | Next: [Chapter 176 - Format a Time with TIME_FORMAT](./176-format-time-with-time-format.md) |
+## References
+
+- [TIME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_time)

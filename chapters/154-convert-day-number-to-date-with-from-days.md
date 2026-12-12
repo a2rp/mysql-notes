@@ -94,3 +94,6 @@ WHERE day_number IS NOT NULL
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 153 - Extract Date Parts with EXTRACT](./153-extract-date-parts-with-extract.md) | Next: [Chapter 155 - Get the Hour with HOUR](./155-get-hour-from-time-with-hour.md) |
+## References
+
+- [FROM_DAYS() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_from-days)

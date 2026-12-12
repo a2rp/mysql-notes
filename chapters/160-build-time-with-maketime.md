@@ -94,3 +94,6 @@ WHERE start_hour BETWEEN 0 AND 23
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 159 - Build a Date with MAKEDATE](./159-build-date-from-year-and-day-with-makedate.md) | Next: [Chapter 161 - Extract Microseconds with MICROSECOND](./161-extract-microseconds-with-microsecond.md) |
+## References
+
+- [MAKETIME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_maketime)

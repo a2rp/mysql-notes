@@ -94,3 +94,6 @@ WHERE STR_TO_DATE(raw_date, '%d/%m/%Y') IS NOT NULL;
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 170 - Convert Seconds with SEC_TO_TIME](./170-convert-seconds-to-time-with-sec-to-time.md) | Next: [Chapter 172 - Subtract Date Intervals with SUBDATE](./172-subtract-date-intervals-with-subdate.md) |
+## References
+
+- [STR_TO_DATE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_str-to-date)

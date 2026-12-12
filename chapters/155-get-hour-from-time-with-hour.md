@@ -96,3 +96,6 @@ ORDER BY hour_of_day;
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 154 - Convert Day Numbers with FROM_DAYS](./154-convert-day-number-to-date-with-from-days.md) | Next: [Chapter 156 - Find Month End with LAST_DAY](./156-find-month-end-with-last-day.md) |
+## References
+
+- [HOUR() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_hour)

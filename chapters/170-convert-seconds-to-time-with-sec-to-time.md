@@ -93,3 +93,6 @@ FROM jobs;
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 169 - Extract Seconds with SECOND](./169-extract-seconds-with-second.md) | Next: [Chapter 171 - Parse Date Text with STR_TO_DATE](./171-parse-date-text-with-str-to-date.md) |
+## References
+
+- [SEC_TO_TIME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_sec-to-time)

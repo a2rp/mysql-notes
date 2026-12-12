@@ -93,3 +93,6 @@ FROM payments;
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 171 - Parse Date Text with STR_TO_DATE](./171-parse-date-text-with-str-to-date.md) | Next: [Chapter 173 - Subtract Durations with SUBTIME](./173-subtract-time-with-subtime.md) |
+## References
+
+- [SUBDATE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_subdate)

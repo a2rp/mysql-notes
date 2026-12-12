@@ -93,3 +93,6 @@ FROM customer_periods;
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 166 - Add Months to a Period with PERIOD_ADD](./166-add-months-to-period-with-period-add.md) | Next: [Chapter 168 - Get a Quarter Number with QUARTER](./168-get-quarter-number-with-quarter.md) |
+## References
+
+- [PERIOD_DIFF() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_period-diff)

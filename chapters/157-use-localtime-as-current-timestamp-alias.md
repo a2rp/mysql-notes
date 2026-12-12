@@ -92,3 +92,6 @@ VALUES ('session_opened', LOCALTIME(3));
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 156 - Find Month End with LAST_DAY](./156-find-month-end-with-last-day.md) | Next: [Chapter 158 - Use LOCALTIMESTAMP as a Current Time Alias](./158-use-localtimestamp-as-current-timestamp-alias.md) |
+## References
+
+- [LOCALTIME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_localtime)

@@ -93,3 +93,6 @@ WHERE SECOND(occurred_at) BETWEEN 0 AND 4;
 **Why it works:** The query applies the temporal operation to the correct kind of value and keeps the output meaning clear.
 
 | Previous: [Chapter 168 - Get a Quarter Number with QUARTER](./168-get-quarter-number-with-quarter.md) | Next: [Chapter 170 - Convert Seconds with SEC_TO_TIME](./170-convert-seconds-to-time-with-sec-to-time.md) |
+## References
+
+- [SECOND() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_second)

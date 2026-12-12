@@ -96,3 +96,6 @@ ORDER BY order_year, order_month;
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 162 - Extract Minutes with MINUTE](./162-extract-minute-with-minute.md) | Next: [Chapter 164 - Get a Month Name with MONTHNAME](./164-get-month-name-with-monthname.md) |
+## References
+
+- [MONTH() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_month)

@@ -93,3 +93,6 @@ WHERE ordinal_day BETWEEN 1 AND 366;
 **Why it works:** The query applies the temporal function to the right input and makes the returned component or timestamp clear.
 
 | Previous: [Chapter 158 - Use LOCALTIMESTAMP as a Current Time Alias](./158-use-localtimestamp-as-current-timestamp-alias.md) | Next: [Chapter 160 - Build a Time with MAKETIME](./160-build-time-with-maketime.md) |
+## References
+
+- [MAKEDATE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_makedate)

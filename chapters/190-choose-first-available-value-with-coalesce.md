@@ -118,3 +118,6 @@ SELECT COALESCE(NULL, NULL, 'Not provided', 'Unknown') AS contact_label;
 - Do not replace meaningful values such as 0 or an empty string unless the business rule says they count as missing.
 
 | [Previous: Chapter 189 - Convert Values Explicitly with CAST](./189-convert-values-explicitly-with-cast.md) | [Next: Chapter 191 - Identify a Database Connection with CONNECTION_ID](./191-identify-a-database-connection.md) |
+## References
+
+- [COALESCE() function](https://dev.mysql.com/doc/refman/8.4/en/comparison-operators.html#function_coalesce)

@@ -118,3 +118,6 @@ SELECT BIN(42) AS answer;
 - A leading zero is not added automatically; use LPAD() only when a fixed-width display is specifically needed.
 
 | [All chapters](./) | [Next: Chapter 187 - Compare Text as Binary](./187-compare-text-as-binary.md) |
+## References
+
+- [BIN() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_bin)

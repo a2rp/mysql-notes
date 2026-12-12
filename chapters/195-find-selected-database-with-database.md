@@ -118,3 +118,6 @@ SELECT COALESCE(DATABASE(), 'Select a database first') AS setup_status;
 - The return value is session-specific and can be NULL.
 
 | [Previous: Chapter 194 - Check Effective Account with CURRENT_USER](./194-identify-effective-account-with-current-user.md) | [Next: Chapter 196 - Choose Between Results with IF](./196-choose-between-two-results-with-if.md) |
+## References
+
+- [DATABASE() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_database)

@@ -118,3 +118,6 @@ SELECT CONV('110110', 2, 10) AS result;
 - This is for integer-base conversion; it is not a general decimal-fraction converter.
 
 | [Previous: Chapter 191 - Identify a Database Connection with CONNECTION_ID](./191-identify-a-database-connection.md) | [Next: Chapter 193 - Convert Types and Character Sets with CONVERT](./193-convert-values-and-character-sets.md) |
+## References
+
+- [CONV() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_conv)

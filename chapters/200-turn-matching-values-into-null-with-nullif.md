@@ -118,3 +118,6 @@ SELECT 45 / NULLIF(3, 0) AS ratio, 45 / NULLIF(0, 0) AS undefined_ratio;
 - For avoiding division by zero, NULLIF(denominator, 0) makes the no-ratio case explicit.
 
 | [Previous: Chapter 199 - Get the Last Generated ID](./199-get-last-auto-id-with-last-insert-id.md) | [Next: Chapter 201 - Read the Session Account with SESSION_USER](./201-read-login-account-with-session-user.md) |
+## References
+
+- [NULLIF() function](https://dev.mysql.com/doc/refman/8.4/en/flow-control-functions.html#function_nullif)

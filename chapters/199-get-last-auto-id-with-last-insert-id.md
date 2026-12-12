@@ -125,3 +125,6 @@ SELECT LAST_INSERT_ID() AS new_item_id;
 - Do not use a later query on another connection to guess the ID; capture it immediately after insertion.
 
 | [Previous: Chapter 198 - Test for NULL with ISNULL](./198-test-for-null-with-isnull.md) | [Next: Chapter 200 - Turn Matching Values into NULL with NULLIF](./200-turn-matching-values-into-null-with-nullif.md) |
+## References
+
+- [LAST_INSERT_ID() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_last-insert-id)

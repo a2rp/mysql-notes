@@ -93,3 +93,6 @@ FROM trips;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 179 - Combine Date and Time with TIMESTAMP](./179-combine-date-and-time-with-timestamp.md) | Next: [Chapter 181 - Get a Week Number with WEEK](./181-get-week-number-with-week.md) |
+## References
+
+- [TO_DAYS() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_to-days)

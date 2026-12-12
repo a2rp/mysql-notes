@@ -96,3 +96,6 @@ ORDER BY week_year;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 182 - Get a Monday-First Weekday Index with WEEKDAY](./182-get-monday-first-weekday-index.md) | Next: [Chapter 184 - Extract a Year with YEAR](./184-extract-year-with-year.md) |
+## References
+
+- [WEEKOFYEAR() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_weekofyear)

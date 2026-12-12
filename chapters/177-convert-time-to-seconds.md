@@ -94,3 +94,6 @@ GROUP BY job_type;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 176 - Format Time Values with TIME_FORMAT](./176-format-time-with-time-format.md) | Next: [Chapter 178 - Find Time Differences with TIMEDIFF](./178-find-time-difference-with-timediff.md) |
+## References
+
+- [TIME_TO_SEC() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_time-to-sec)

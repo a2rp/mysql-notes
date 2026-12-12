@@ -94,3 +94,6 @@ WHERE purchased_at >= MAKEDATE(YEAR(CURRENT_DATE) - 1, 1)
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 183 - Get a Calendar Week with WEEKOFYEAR](./183-get-week-number-with-weekofyear.md) | Next: [Chapter 185 - Get Week-Year with YEARWEEK](./185-get-year-and-week-with-yearweek.md) |
+## References
+
+- [YEAR() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_year)

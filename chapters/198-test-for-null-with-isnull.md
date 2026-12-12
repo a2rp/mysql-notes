@@ -118,3 +118,6 @@ SELECT ISNULL(NULLIF(5, 5)) AS result;
 - ISNULL() takes one expression and returns a numeric 1 or 0.
 
 | [Previous: Chapter 197 - Replace Missing Values with IFNULL](./197-replace-null-values-with-ifnull.md) | [Next: Chapter 199 - Get the Last Generated ID](./199-get-last-auto-id-with-last-insert-id.md) |
+## References
+
+- [ISNULL() function](https://dev.mysql.com/doc/refman/8.4/en/comparison-operators.html#function_isnull)

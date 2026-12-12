@@ -118,3 +118,6 @@ SELECT IFNULL(NULL, 12) * 3 AS total;
 - Use a fallback that makes sense for the column's meaning and type.
 
 | [Previous: Chapter 196 - Choose Between Results with IF](./196-choose-between-two-results-with-if.md) | [Next: Chapter 198 - Test for NULL with ISNULL](./198-test-for-null-with-isnull.md) |
+## References
+
+- [IFNULL() function](https://dev.mysql.com/doc/refman/8.4/en/flow-control-functions.html#function_ifnull)

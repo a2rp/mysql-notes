@@ -118,3 +118,6 @@ SELECT CONNECTION_ID() AS current_session, CONNECTION_ID() = CONNECTION_ID() AS 
 - The value is most useful for short-lived troubleshooting and session inspection.
 
 | [Previous: Chapter 190 - Choose the First Available Value with COALESCE](./190-choose-first-available-value-with-coalesce.md) | [All chapters](./) |
+## References
+
+- [CONNECTION_ID() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_connection-id)

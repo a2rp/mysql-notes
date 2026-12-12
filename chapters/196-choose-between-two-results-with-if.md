@@ -118,3 +118,6 @@ SELECT IF(17 % 2 = 0, 'even', 'odd') AS parity;
 - Keep the true and false return values compatible so the result is predictable.
 
 | [Previous: Chapter 195 - Find the Current Database with DATABASE](./195-find-selected-database-with-database.md) | [Next: Chapter 197 - Replace Missing Values with IFNULL](./197-replace-null-values-with-ifnull.md) |
+## References
+
+- [IF() function](https://dev.mysql.com/doc/refman/8.4/en/flow-control-functions.html#function_if)

@@ -93,3 +93,6 @@ FROM work_sessions;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 175 - Extract Time with TIME](./175-extract-time-with-time.md) | Next: [Chapter 177 - Convert Durations to Seconds with TIME_TO_SEC](./177-convert-time-to-seconds.md) |
+## References
+
+- [TIME_FORMAT() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_time-format)

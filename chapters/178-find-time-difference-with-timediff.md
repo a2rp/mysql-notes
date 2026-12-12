@@ -93,3 +93,6 @@ FROM service_appointments;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 177 - Convert Durations to Seconds with TIME_TO_SEC](./177-convert-time-to-seconds.md) | Next: [Chapter 179 - Combine Date and Time with TIMESTAMP](./179-combine-date-and-time-with-timestamp.md) |
+## References
+
+- [TIMEDIFF() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_timediff)

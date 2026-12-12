@@ -118,3 +118,6 @@ SELECT CURRENT_USER() AS effective_account, CURRENT_USER() = CURRENT_USER() AS c
 - CURRENT_USER() is not always the same as the login identity reported by USER().
 
 | [Previous: Chapter 193 - Convert Types and Character Sets with CONVERT](./193-convert-values-and-character-sets.md) | [Next: Chapter 195 - Find the Current Database with DATABASE](./195-find-selected-database-with-database.md) |
+## References
+
+- [CURRENT_USER() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_current-user)

@@ -118,3 +118,6 @@ SELECT CAST('7.5' AS DECIMAL(4,1)) * 2 AS doubled;
 - Casting is not validation: check user input before relying on a conversion.
 
 | [Previous: Chapter 188 - Choose Results with CASE](./188-choose-results-with-case.md) | [Next: Chapter 190 - Choose the First Available Value with COALESCE](./190-choose-first-available-value-with-coalesce.md) |
+## References
+
+- [CAST() function](https://dev.mysql.com/doc/refman/8.4/en/cast-functions.html#function_cast)

@@ -96,3 +96,6 @@ ORDER BY week_year;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 184 - Extract a Year with YEAR](./184-extract-year-with-year.md) | Next: [All chapters](./) |
+## References
+
+- [YEARWEEK() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_yearweek)

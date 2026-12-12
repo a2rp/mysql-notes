@@ -93,3 +93,6 @@ FROM service_schedule;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 178 - Find Time Differences with TIMEDIFF](./178-find-time-difference-with-timediff.md) | Next: [Chapter 180 - Convert Dates to Day Numbers with TO_DAYS](./180-convert-dates-to-day-numbers-with-to-days.md) |
+## References
+
+- [TIMESTAMP() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_timestamp)

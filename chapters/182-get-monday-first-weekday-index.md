@@ -93,3 +93,6 @@ FROM shifts;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 181 - Get a Week Number with WEEK](./181-get-week-number-with-week.md) | Next: [Chapter 183 - Get a Calendar Week with WEEKOFYEAR](./183-get-week-number-with-weekofyear.md) |
+## References
+
+- [WEEKDAY() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_weekday)

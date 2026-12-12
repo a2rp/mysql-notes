@@ -95,3 +95,6 @@ ORDER BY week_year;
 **Why it works:** The query uses the function with the correct temporal type and makes date/time boundaries and returned values explicit.
 
 | Previous: [Chapter 180 - Convert Dates to Day Numbers with TO_DAYS](./180-convert-dates-to-day-numbers-with-to-days.md) | Next: [Chapter 182 - Get a Monday-First Weekday Index with WEEKDAY](./182-get-monday-first-weekday-index.md) |
+## References
+
+- [WEEK() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_week)

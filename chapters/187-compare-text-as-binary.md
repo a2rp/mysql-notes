@@ -118,3 +118,6 @@ SELECT BINARY 'Code' = BINARY 'code' AS exact_match;
 - BINARY here is a cast operator; it is not the same idea as storing a file in a BINARY column.
 
 | [Previous: Chapter 186 - Convert Numbers to Binary with BIN](./186-convert-numbers-to-binary-with-bin.md) | [Next: Chapter 188 - Choose Results with CASE](./188-choose-results-with-case.md) |
+## References
+
+- [BINARY operator](https://dev.mysql.com/doc/refman/8.4/en/cast-functions.html#operator_binary)

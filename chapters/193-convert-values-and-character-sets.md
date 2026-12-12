@@ -118,3 +118,6 @@ SELECT CONVERT('8.25', DECIMAL(4,2)) + 1 AS total;
 - Choose a target type that can hold the input and check conversion warnings in application code.
 
 | [Previous: Chapter 192 - Convert Number Bases with CONV](./192-convert-number-bases-with-conv.md) | [Next: Chapter 194 - Check Effective Account with CURRENT_USER](./194-identify-effective-account-with-current-user.md) |
+## References
+
+- [Character set conversion functions](https://dev.mysql.com/doc/refman/8.4/en/cast-functions.html#function_convert)

@@ -118,3 +118,6 @@ SELECT CASE WHEN 74 >= 90 THEN 'A' WHEN 74 >= 80 THEN 'B' WHEN 74 >= 70 THEN 'C'
 - If ELSE is omitted and no branch matches, the result is NULL.
 
 | [Previous: Chapter 187 - Compare Text as Binary](./187-compare-text-as-binary.md) | [Next: Chapter 189 - Convert Values Explicitly with CAST](./189-convert-values-explicitly-with-cast.md) |
+## References
+
+- [CASE operator](https://dev.mysql.com/doc/refman/8.4/en/flow-control-functions.html#operator_case)

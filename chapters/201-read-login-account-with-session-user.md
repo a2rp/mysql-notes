@@ -118,3 +118,6 @@ SELECT SESSION_USER() AS account, SESSION_USER() = USER() AS aliases_match;
 - Do not assume the exact host part will be identical across environments.
 
 | [Previous: Chapter 200 - Turn Matching Values into NULL with NULLIF](./200-turn-matching-values-into-null-with-nullif.md) | [Next: Chapter 202 - Read the System Account with SYSTEM_USER](./202-read-system-account-with-system-user.md) |
+## References
+
+- [SESSION_USER() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_session-user)

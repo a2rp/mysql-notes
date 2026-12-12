@@ -219,3 +219,6 @@ On a server without that exact collation, choose an available utf8mb4 collation 
 - Test collation or charset changes on a copy before converting important data.
 
 | [Previous: Chapter 224 - Design Relational Schemas and Normalize Data](./224-design-relational-schemas-and-normalize-data.md) | [Next: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) |
+## References
+
+- [Character sets and collations](https://dev.mysql.com/doc/refman/8.4/en/charset.html)

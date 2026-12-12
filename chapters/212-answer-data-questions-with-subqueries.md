@@ -301,3 +301,6 @@ ORDER BY d.department_name, e.employee_name;
 - Consider NULL behavior and performance as the data grows.
 
 | [Previous: Chapter 211 - Follow a Steady MySQL Study Plan](./211-follow-a-steady-mysql-study-plan.md) | [Next: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) |
+## References
+
+- [Subqueries](https://dev.mysql.com/doc/refman/8.4/en/subqueries.html)

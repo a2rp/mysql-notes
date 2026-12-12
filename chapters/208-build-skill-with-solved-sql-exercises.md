@@ -154,3 +154,6 @@ ORDER BY units_sold DESC, products.product_name;
 - Verify calculated totals by doing a small manual check.
 
 | [Previous: Chapter 207 - Check Your SQL Understanding](./207-check-your-sql-understanding.md) | [Next: Chapter 209 - Solve Real-World SQL Challenges](./209-solve-real-world-sql-challenges.md) |
+## References
+
+- [MySQL tutorial exercises](https://dev.mysql.com/doc/refman/8.4/en/tutorial.html)

@@ -181,3 +181,6 @@ ORDER BY published_year;
 - Verify results with expected counts and a few hand-checked values.
 
 | [Previous: Chapter 208 - Build SQL Skill with Solved Exercises](./208-build-skill-with-solved-sql-exercises.md) | [Next: Chapter 210 - Map Your MySQL Learning Journey](./210-map-your-mysql-learning-journey.md) |
+## References
+
+- [MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/)

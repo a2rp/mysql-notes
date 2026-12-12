@@ -227,3 +227,6 @@ WHERE wallet_id = 3;
 - Make the commit decision only after checking validation results.
 
 | [Previous: Chapter 213 - Protect Related Changes with Transactions](./213-protect-related-changes-with-transactions.md) | [Next: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) |
+## References
+
+- [SAVEPOINT statement](https://dev.mysql.com/doc/refman/8.4/en/savepoint.html)

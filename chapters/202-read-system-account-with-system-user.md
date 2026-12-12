@@ -118,3 +118,6 @@ SELECT SYSTEM_USER() AS identity, SYSTEM_USER() = SESSION_USER() AS aliases_matc
 - Use database privileges for access control; displaying this function is not authorization.
 
 | [Previous: Chapter 201 - Read the Session Account with SESSION_USER](./201-read-login-account-with-session-user.md) | [Next: Chapter 203 - Inspect a Connection User with USER](./203-inspect-session-user-with-user.md) |
+## References
+
+- [SYSTEM_USER() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_system-user)

@@ -104,3 +104,6 @@ ORDER BY order_count DESC, order_status;
 - Keep a progress log and use missed questions to choose review topics.
 
 | [Previous: Chapter 210 - Map Your MySQL Learning Journey](./210-map-your-mysql-learning-journey.md) | [Next: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) |
+## References
+
+- [MySQL getting started](https://dev.mysql.com/doc/mysql-getting-started/en/)

@@ -286,3 +286,6 @@ ORDER BY changed_at DESC;
 - Test triggers carefully because they add automatic behavior to ordinary data changes.
 
 | [Previous: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) | [Next: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) |
+## References
+
+- [Triggers](https://dev.mysql.com/doc/refman/8.4/en/triggers.html)

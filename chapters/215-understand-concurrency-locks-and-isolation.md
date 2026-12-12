@@ -199,3 +199,6 @@ COMMIT;
 - Handle deadlocks by retrying the whole safe unit of work.
 
 | [Previous: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) | [Next: Chapter 216 - Organize Queries with Common Table Expressions](./216-organize-queries-with-ctes.md) |
+## References
+
+- [InnoDB transaction model](https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-model.html)

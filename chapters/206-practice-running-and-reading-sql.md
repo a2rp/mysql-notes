@@ -179,3 +179,6 @@ WHERE stock < 10;
 - Preview changes, save useful scripts, and practice on disposable data.
 
 | [Previous: Chapter 205 - Learn SQL Through Practical Query Examples](./205-learn-from-practical-query-examples.md) | [Next: Chapter 207 - Check Your SQL Understanding](./207-check-your-sql-understanding.md) |
+## References
+
+- [MySQL tutorial: retrieving information](https://dev.mysql.com/doc/refman/8.4/en/selecting-from-single-tables.html)

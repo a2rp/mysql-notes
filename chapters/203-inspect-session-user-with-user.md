@@ -118,3 +118,6 @@ SELECT USER() AS client_identity, CURRENT_USER() AS privilege_identity;
 - The host portion can vary by network, name resolution, and connection setup.
 
 | [Previous: Chapter 202 - Read the System Account with SYSTEM_USER](./202-read-system-account-with-system-user.md) | [Next: Chapter 204 - Check Server Version with VERSION](./204-check-server-release-with-version.md) |
+## References
+
+- [USER() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_user)

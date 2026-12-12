@@ -168,3 +168,6 @@ ORDER BY average_price DESC;
 - Review wrong answers by concept, then try a fresh query.
 
 | [Previous: Chapter 206 - Practice Running and Reading SQL](./206-practice-running-and-reading-sql.md) | [Next: Chapter 208 - Build SQL Skill with Solved Exercises](./208-build-skill-with-solved-sql-exercises.md) |
+## References
+
+- [MySQL SELECT statement](https://dev.mysql.com/doc/refman/8.4/en/select.html)

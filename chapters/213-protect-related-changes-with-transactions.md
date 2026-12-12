@@ -187,3 +187,6 @@ COMMIT;
 - Validate inputs and rows before committing.
 
 | [Previous: Chapter 212 - Answer Data Questions with Subqueries](./212-answer-data-questions-with-subqueries.md) | [Next: Chapter 214 - Control Transactions with Commit, Rollback, and Savepoints](./214-control-transactions-with-savepoints.md) |
+## References
+
+- [START TRANSACTION, COMMIT, and ROLLBACK](https://dev.mysql.com/doc/refman/8.4/en/commit.html)

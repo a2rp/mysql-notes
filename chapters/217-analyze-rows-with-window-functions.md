@@ -216,3 +216,6 @@ ORDER BY department, row_number_in_department;
 - Add tie-breakers when output must be deterministic.
 
 | [Previous: Chapter 216 - Organize Queries with Common Table Expressions](./216-organize-queries-with-ctes.md) | [Next: Chapter 218 - Automate Data Actions with Triggers](./218-automate-data-actions-with-triggers.md) |
+## References
+
+- [Window functions](https://dev.mysql.com/doc/refman/8.4/en/window-functions.html)

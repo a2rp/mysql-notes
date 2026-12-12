@@ -118,3 +118,6 @@ SELECT VERSION() AS installed_server, CONCAT('Connected to ', VERSION()) AS mess
 - VERSION() describes the server, not the SQL client library.
 
 | [Previous: Chapter 203 - Inspect a Connection User with USER](./203-inspect-session-user-with-user.md) | [All chapters](./) |
+## References
+
+- [VERSION() function](https://dev.mysql.com/doc/refman/8.4/en/information-functions.html#function_version)

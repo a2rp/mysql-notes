@@ -233,3 +233,6 @@ The dashboard gets read access. Enrollment staff can read, insert, and update en
 - Narrow access, protected secrets, and regular review make account permissions safer.
 
 | [Previous: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) | [Next: Chapter 222 - Back Up and Restore a Database](./222-back-up-and-restore-a-database.md) |
+## References
+
+- [Access control and account management](https://dev.mysql.com/doc/refman/8.4/en/access-control.html)

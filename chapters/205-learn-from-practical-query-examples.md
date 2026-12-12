@@ -236,3 +236,6 @@ ORDER BY stock ASC, product_name;
 - Preview affected rows before changing data.
 
 | [Previous: Chapter 204 - Check Server Version with VERSION](./204-check-server-release-with-version.md) | [Next: Chapter 206 - Practice Running and Reading SQL](./206-practice-running-and-reading-sql.md) |
+## References
+
+- [MySQL tutorial](https://dev.mysql.com/doc/refman/8.4/en/tutorial.html)

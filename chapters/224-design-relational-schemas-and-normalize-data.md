@@ -272,3 +272,6 @@ Each loan gets its own ID so the same member can borrow the same book again late
 - Denormalize only for a measured reason and with a consistency plan.
 
 | [Previous: Chapter 223 - Create Reusable Stored Functions](./223-create-reusable-stored-functions.md) | [Next: Chapter 225 - Store and Compare Text with Character Sets and Collations](./225-store-and-compare-text-with-character-sets-and-collations.md) |
+## References
+
+- [MySQL database design](https://dev.mysql.com/doc/refman/8.4/en/database-use.html)

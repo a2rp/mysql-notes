@@ -240,3 +240,6 @@ If the imported file contains its own database selection statements, inspect it 
 - Verify the recovered data and objects; a backup is not proven until a restore succeeds.
 
 | [Previous: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) | [Next: Chapter 223 - Create Reusable Stored Functions](./223-create-reusable-stored-functions.md) |
+## References
+
+- [Backup and recovery](https://dev.mysql.com/doc/refman/8.4/en/backup-and-recovery.html)

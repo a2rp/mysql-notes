@@ -312,3 +312,6 @@ WHERE book_id = 1;
 - Keep core relational data in normal columns when it needs constraints, joins, or frequent indexing.
 
 | [Previous: Chapter 218 - Automate Data Actions with Triggers](./218-automate-data-actions-with-triggers.md) | [Next: Chapter 220 - Read Query Plans with EXPLAIN](./220-read-query-plans-with-explain.md) |
+## References
+
+- [JSON functions](https://dev.mysql.com/doc/refman/8.4/en/json.html)

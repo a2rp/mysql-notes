@@ -236,3 +236,6 @@ FROM even_numbers;
 - Choose CTEs for readability, not because they guarantee faster execution.
 
 | [Previous: Chapter 215 - Understand Concurrent Queries, Locks, and Isolation](./215-understand-concurrency-locks-and-isolation.md) | [Next: Chapter 217 - Analyze Rows with Window Functions](./217-analyze-rows-with-window-functions.md) |
+## References
+
+- [Common table expressions](https://dev.mysql.com/doc/refman/8.4/en/with.html)

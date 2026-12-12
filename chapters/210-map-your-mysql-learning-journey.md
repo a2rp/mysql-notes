@@ -103,3 +103,6 @@ Create a checklist query plan for a report that shows the five highest-selling p
 - Use the readiness checklist to decide what to practice next.
 
 | [Previous: Chapter 209 - Solve Real-World SQL Challenges](./209-solve-real-world-sql-challenges.md) | [Next: Chapter 211 - Follow a Steady MySQL Study Plan](./211-follow-a-steady-mysql-study-plan.md) |
+## References
+
+- [MySQL documentation](https://dev.mysql.com/doc/)

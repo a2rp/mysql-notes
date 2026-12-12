@@ -258,3 +258,6 @@ The index begins with the equality-filter column and continues with the ordering
 - Tune from evidence and representative data; do not add indexes without considering their costs.
 
 | [Previous: Chapter 219 - Work with JSON Data](./219-work-with-json-data.md) | [Next: Chapter 221 - Manage MySQL Users, Roles, and Permissions](./221-manage-mysql-users-roles-and-permissions.md) |
+## References
+
+- [EXPLAIN statement](https://dev.mysql.com/doc/refman/8.4/en/explain.html)

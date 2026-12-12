@@ -94,3 +94,6 @@ WHERE paid_at >= DATE_SUB(CURRENT_TIMESTAMP, INTERVAL 30 DAY)
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 146 - Format Dates for Display with DATE_FORMAT](./146-format-dates-with-date-format.md) | Next: [Chapter 148 - Get a Day Number with DAY](./148-get-day-number-with-day.md) |
+## References
+
+- [DATE_SUB() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_date-sub)

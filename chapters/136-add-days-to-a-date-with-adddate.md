@@ -93,3 +93,6 @@ FROM subscriptions;
 **Why it works:** The query names the result clearly and uses the correct date/time units, boundaries, and NULL behavior.
 
 | Previous: [Chapter 135 - Truncate Values with TRUNCATE](./135-truncate-values-with-truncate.md) | Next: [Chapter 137 - Add Durations with ADDTIME](./137-add-time-with-addtime.md) |
+## References
+
+- [ADDDATE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_adddate)

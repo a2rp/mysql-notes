@@ -100,3 +100,6 @@ FROM angles;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 126 - Use POWER as an Alias for POW](./126-use-power-as-an-alias-for-pow.md) | Next: [Chapter 128 - Generate Random Values with RAND](./128-generate-random-values-with-rand.md) |
+## References
+
+- [RADIANS() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_radians)

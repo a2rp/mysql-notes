@@ -100,3 +100,6 @@ WHERE x IS NOT NULL AND y IS NOT NULL;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 131 - Calculate Sine with SIN](./131-calculate-sine-with-sin.md) | Next: [Chapter 133 - Add Values with SUM](./133-add-values-with-sum.md) |
+## References
+
+- [SQRT() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_sqrt)

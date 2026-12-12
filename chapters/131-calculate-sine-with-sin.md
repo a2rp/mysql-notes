@@ -99,3 +99,6 @@ FROM ramps;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 130 - Read a Number's Direction with SIGN](./130-read-a-numbers-direction-with-sign.md) | Next: [Chapter 132 - Find Square Roots with SQRT](./132-find-square-roots-with-sqrt.md) |
+## References
+
+- [SIN() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_sin)

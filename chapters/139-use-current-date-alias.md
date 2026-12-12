@@ -92,3 +92,6 @@ SELECT CURRENT_DATE AS today,
 **Why it works:** The query names the result clearly and uses the correct date/time units, boundaries, and NULL behavior.
 
 | Previous: [Chapter 138 - Get Today's Date with CURDATE](./138-get-current-date-with-curdate.md) | Next: [Chapter 140 - Get the Current Time with CURRENT_TIME](./140-get-current-time-with-current-time.md) |
+## References
+
+- [CURRENT_DATE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_current-date)

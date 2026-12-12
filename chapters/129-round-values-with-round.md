@@ -100,3 +100,6 @@ FROM invoices;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 128 - Generate Random Values with RAND](./128-generate-random-values-with-rand.md) | Next: [Chapter 130 - Read a Number's Direction with SIGN](./130-read-a-numbers-direction-with-sign.md) |
+## References
+
+- [ROUND() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_round)

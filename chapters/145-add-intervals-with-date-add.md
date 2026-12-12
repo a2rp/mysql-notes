@@ -95,3 +95,6 @@ WHERE DATE_ADD(start_date, INTERVAL duration_days DAY)
 **Why it works:** The query names the result clearly and uses the correct date/time units, boundaries, and NULL behavior.
 
 | Previous: [Chapter 144 - Calculate Day Differences with DATEDIFF](./144-calculate-day-differences-with-datediff.md) | Next: [Chapter 146 - Format Dates for Display with DATE_FORMAT](./146-format-dates-with-date-format.md) |
+## References
+
+- [DATE_ADD() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_date-add)

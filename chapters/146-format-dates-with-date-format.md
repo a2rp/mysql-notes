@@ -93,3 +93,6 @@ FROM orders;
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 145 - Add Date Intervals with DATE_ADD](./145-add-intervals-with-date-add.md) | Next: [Chapter 147 - Subtract Date Intervals with DATE_SUB](./147-subtract-intervals-with-date-sub.md) |
+## References
+
+- [DATE_FORMAT() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_date-format)

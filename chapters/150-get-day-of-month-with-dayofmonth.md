@@ -93,3 +93,6 @@ WHERE DAYOFMONTH(issued_on) = 15;
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 149 - Get a Weekday Name with DAYNAME](./149-get-weekday-name-with-dayname.md) | Next: [Chapter 151 - Get a Sunday-First Weekday Number](./151-get-sunday-first-weekday-number.md) |
+## References
+
+- [DAYOFMONTH() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_dayofmonth)

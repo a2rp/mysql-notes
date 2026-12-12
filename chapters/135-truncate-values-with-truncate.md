@@ -99,3 +99,6 @@ FROM measurements;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 134 - Calculate Tangent with TAN](./134-calculate-tangent-with-tan.md) | Next: [All chapters](./) |
+## References
+
+- [TRUNCATE() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_truncate)

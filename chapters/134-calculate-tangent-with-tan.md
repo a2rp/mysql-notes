@@ -100,3 +100,6 @@ WHERE angle_degrees IS NOT NULL;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 133 - Add Values with SUM](./133-add-values-with-sum.md) | Next: [Chapter 135 - Truncate Values with TRUNCATE](./135-truncate-values-with-truncate.md) |
+## References
+
+- [TAN() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_tan)

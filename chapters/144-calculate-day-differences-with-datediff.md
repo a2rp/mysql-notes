@@ -96,3 +96,6 @@ FROM returns;
 **Why it works:** The query names the result clearly and uses the correct date/time units, boundaries, and NULL behavior.
 
 | Previous: [Chapter 143 - Extract a Date with DATE](./143-extract-date-with-date.md) | Next: [Chapter 145 - Add Date Intervals with DATE_ADD](./145-add-intervals-with-date-add.md) |
+## References
+
+- [DATEDIFF() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_datediff)

@@ -104,3 +104,6 @@ FROM account_changes;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 129 - Round Values with ROUND](./129-round-values-with-round.md) | Next: [Chapter 131 - Calculate Sine with SIN](./131-calculate-sine-with-sin.md) |
+## References
+
+- [SIGN() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_sign)

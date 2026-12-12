@@ -92,3 +92,6 @@ SELECT CURRENT_TIME AS time_now,
 **Why it works:** The query names the result clearly and uses the correct date/time units, boundaries, and NULL behavior.
 
 | Previous: [Chapter 139 - Use CURRENT_DATE as a Date Alias](./139-use-current-date-alias.md) | Next: [Chapter 141 - Get the Current Timestamp with CURRENT_TIMESTAMP](./141-get-current-timestamp-with-current-timestamp.md) |
+## References
+
+- [CURRENT_TIME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_current-time)

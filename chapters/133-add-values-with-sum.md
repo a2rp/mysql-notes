@@ -101,3 +101,6 @@ HAVING SUM(amount) > 1000;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 132 - Find Square Roots with SQRT](./132-find-square-roots-with-sqrt.md) | Next: [Chapter 134 - Calculate Tangent with TAN](./134-calculate-tangent-with-tan.md) |
+## References
+
+- [SUM() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_sum)

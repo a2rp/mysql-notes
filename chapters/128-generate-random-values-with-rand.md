@@ -99,3 +99,6 @@ FROM players;
 **Why it works:** It expresses the requested calculation directly and names the result so the output is easy to interpret.
 
 | Previous: [Chapter 127 - Convert Degrees to Radians](./127-convert-degrees-to-radians.md) | Next: [Chapter 129 - Round Values with ROUND](./129-round-values-with-round.md) |
+## References
+
+- [RAND() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_rand)

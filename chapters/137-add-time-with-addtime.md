@@ -93,3 +93,6 @@ FROM appointments;
 **Why it works:** The query names the result clearly and uses the correct date/time units, boundaries, and NULL behavior.
 
 | Previous: [Chapter 136 - Add Days and Intervals with ADDDATE](./136-add-days-to-a-date-with-adddate.md) | Next: [Chapter 138 - Get Today's Date with CURDATE](./138-get-current-date-with-curdate.md) |
+## References
+
+- [ADDTIME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_addtime)

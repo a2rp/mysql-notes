@@ -93,3 +93,6 @@ WHERE DAY(order_date) = 1;
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 147 - Subtract Date Intervals with DATE_SUB](./147-subtract-intervals-with-date-sub.md) | Next: [Chapter 149 - Get a Weekday Name with DAYNAME](./149-get-weekday-name-with-dayname.md) |
+## References
+
+- [DAY() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_day)

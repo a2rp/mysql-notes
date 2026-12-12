@@ -95,3 +95,6 @@ WHERE completed_at IS NULL
 **Why it works:** The query names the result clearly and uses the correct date/time units, boundaries, and NULL behavior.
 
 | Previous: [Chapter 137 - Add Durations with ADDTIME](./137-add-time-with-addtime.md) | Next: [Chapter 139 - Use CURRENT_DATE as a Date Alias](./139-use-current-date-alias.md) |
+## References
+
+- [CURDATE() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_curdate)

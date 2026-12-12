@@ -97,3 +97,6 @@ ORDER BY weekday_index;
 **Why it works:** The query applies the function to the correct value, communicates the output with a clear alias, and respects calendar or clock semantics.
 
 | Previous: [Chapter 148 - Get a Day Number with DAY](./148-get-day-number-with-day.md) | Next: [Chapter 150 - Get the Day of the Month](./150-get-day-of-month-with-dayofmonth.md) |
+## References
+
+- [DAYNAME() function](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-functions.html#function_dayname)

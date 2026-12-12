@@ -84,3 +84,6 @@ CREATE TABLE workshop_sessions (
 The constraints reject impossible durations and nonpositive capacities.
 
 | [Previous: Connect Tables with Foreign Keys](./056-connect-tables-with-foreign-keys.md) | [Next: Supply Values with DEFAULT](./058-supply-values-with-default.md) |
+## References
+
+- [CHECK constraints](https://dev.mysql.com/doc/refman/8.4/en/create-table-check-constraints.html)

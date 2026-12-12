@@ -47,3 +47,6 @@ ORDER BY customer_name;
 The separator appears only between supplied values.
 
 | [Previous: Join Text with CONCAT](./070-join-text-with-concat.md) | [Next: Find a Value Position with FIELD](./072-find-a-value-position-with-field.md) |
+## References
+
+- [CONCAT_WS() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_concat-ws)

@@ -50,3 +50,6 @@ ORDER BY contact_name;
 ~~~
 
 | [Previous: Find a Value Position with FIELD](./072-find-a-value-position-with-field.md) | [Next: Format Numbers for Display with FORMAT](./074-format-numbers-for-display.md) |
+## References
+
+- [FIND_IN_SET() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_find-in-set)

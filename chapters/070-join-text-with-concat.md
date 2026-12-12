@@ -53,3 +53,6 @@ ORDER BY product_name;
 ~~~
 
 | [Previous: Use CHARACTER_LENGTH as a Clear Alias](./069-use-character-length-alias.md) | [Next: Join Text with CONCAT_WS](./071-join-text-with-concat-ws.md) |
+## References
+
+- [CONCAT() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_concat)

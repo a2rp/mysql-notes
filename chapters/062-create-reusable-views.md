@@ -82,3 +82,6 @@ FROM products;
 A user with permission to this view can read these selected columns without needing direct access to every products column.
 
 | [Previous: Work with MySQL Dates](./061-work-with-mysql-dates.md) | [Next: Understand SQL Injection](./063-understand-sql-injection.md) |
+## References
+
+- [CREATE VIEW](https://dev.mysql.com/doc/refman/8.4/en/create-view.html)

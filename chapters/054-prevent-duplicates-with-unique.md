@@ -89,3 +89,6 @@ CREATE TABLE inventory_items (
 The UNIQUE rule prevents accidental duplicate SKU values.
 
 | [Previous: Require Values with NOT NULL](./053-require-values-with-not-null.md) | [Next: Identify Rows with Primary Keys](./055-identify-rows-with-primary-keys.md) |
+## References
+
+- [UNIQUE constraint](https://dev.mysql.com/doc/refman/8.4/en/create-table.html)

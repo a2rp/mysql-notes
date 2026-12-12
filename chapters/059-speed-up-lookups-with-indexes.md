@@ -85,3 +85,6 @@ ON events (venue_id, event_date);
 The column order reflects the common filter-first query pattern. Confirm performance with actual query plans and data sizes.
 
 | [Previous: Supply Values with DEFAULT](./058-supply-values-with-default.md) | [Next: Generate IDs with AUTO_INCREMENT](./060-generate-ids-with-auto-increment.md) |
+## References
+
+- [MySQL indexes](https://dev.mysql.com/doc/refman/8.4/en/optimization-indexes.html)

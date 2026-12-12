@@ -52,3 +52,6 @@ ORDER BY category;
 The condition uses character count, useful for visible text limits.
 
 | [Previous: Read a Character Code with ASCII](./067-read-a-character-code-with-ascii.md) | [Next: Use CHARACTER_LENGTH as a Clear Alias](./069-use-character-length-alias.md) |
+## References
+
+- [CHAR_LENGTH() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_char-length)

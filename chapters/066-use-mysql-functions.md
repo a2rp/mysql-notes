@@ -182,3 +182,6 @@ ORDER BY average_price DESC;
 This combines grouping, aggregate functions, rounding, conditional logic, and result aliases into one useful report.
 
 | [Previous: Choose MySQL Data Types](./065-choose-mysql-data-types.md) | [All chapters](./) |
+## References
+
+- [Functions and operators](https://dev.mysql.com/doc/refman/8.4/en/functions.html)

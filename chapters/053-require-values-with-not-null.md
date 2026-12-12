@@ -93,3 +93,6 @@ CREATE TABLE book_catalog (
 The omitted NOT NULL on published_on allows unknown dates.
 
 | [Previous: Understand Table Constraints](./052-understand-table-constraints.md) | [Next: Prevent Duplicates with UNIQUE](./054-prevent-duplicates-with-unique.md) |
+## References
+
+- [NOT NULL constraint](https://dev.mysql.com/doc/refman/8.4/en/create-table.html)

@@ -85,3 +85,6 @@ CREATE TABLE task_tracker (
 Insert only task_id and task_name to let both defaults apply.
 
 | [Previous: Validate Rows with CHECK](./057-validate-rows-with-check.md) | [Next: Speed Up Lookups with Indexes](./059-speed-up-lookups-with-indexes.md) |
+## References
+
+- [DEFAULT clause](https://dev.mysql.com/doc/refman/8.4/en/data-type-defaults.html)

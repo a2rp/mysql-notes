@@ -106,3 +106,6 @@ DEALLOCATE PREPARE products_under_limit;
 The price is bound as a value instead of being concatenated into the SQL command.
 
 | [Previous: Understand SQL Injection](./063-understand-sql-injection.md) | [All chapters](./) |
+## References
+
+- [SQL prepared statements](https://dev.mysql.com/doc/refman/8.4/en/sql-prepared-statements.html)

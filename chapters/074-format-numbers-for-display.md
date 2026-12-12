@@ -51,3 +51,6 @@ ORDER BY price * stock DESC;
 The output is formatted text while sorting still uses the numeric expression.
 
 | [Previous: Search a Comma-Separated List with FIND_IN_SET](./073-search-a-comma-list-with-find-in-set.md) | [Next: Replace Part of a String with INSERT](./075-replace-text-with-insert.md) |
+## References
+
+- [FORMAT() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_format)

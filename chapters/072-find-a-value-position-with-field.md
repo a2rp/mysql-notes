@@ -55,3 +55,6 @@ ORDER BY FIELD(category, 'Outdoor', 'Stationery') = 0,
 ~~~
 
 | [Previous: Join Text with CONCAT_WS](./071-join-text-with-concat-ws.md) | [Next: Search a Comma-Separated List with FIND_IN_SET](./073-search-a-comma-list-with-find-in-set.md) |
+## References
+
+- [FIELD() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_field)

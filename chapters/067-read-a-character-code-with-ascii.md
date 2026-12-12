@@ -47,3 +47,6 @@ ORDER BY product_name;
 The result pairs each name with its first-character code.
 
 | [Previous: Use MySQL Functions](./066-use-mysql-functions.md) | [Next: Count Characters with CHAR_LENGTH](./068-count-characters-with-char-length.md) |
+## References
+
+- [ASCII() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_ascii)

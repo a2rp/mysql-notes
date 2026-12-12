@@ -52,3 +52,6 @@ ORDER BY name_characters, product_name;
 ~~~
 
 | [Previous: Count Characters with CHAR_LENGTH](./068-count-characters-with-char-length.md) | [Next: Join Text with CONCAT](./070-join-text-with-concat.md) |
+## References
+
+- [LENGTH() and CHAR_LENGTH()](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html)

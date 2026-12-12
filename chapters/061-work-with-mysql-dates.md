@@ -94,3 +94,6 @@ ORDER BY starts_at;
 The inclusive lower bound and exclusive upper bound define the time window clearly.
 
 | [Previous: Generate IDs with AUTO_INCREMENT](./060-generate-ids-with-auto-increment.md) | [Next: Create Reusable Views](./062-create-reusable-views.md) |
+## References
+
+- [Date and time types](https://dev.mysql.com/doc/refman/8.4/en/date-and-time-types.html)

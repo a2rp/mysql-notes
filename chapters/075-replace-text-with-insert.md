@@ -45,3 +45,6 @@ SELECT INSERT('reader@example.test', 1, 5, '*****') AS masked_text;
 This changes query output only; sensitive information should still be protected at the application and access-control layers.
 
 | [Previous: Format Numbers for Display with FORMAT](./074-format-numbers-for-display.md) | [Next: Find Substrings with INSTR](./076-find-substrings-with-instr.md) |
+## References
+
+- [INSERT() string function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_insert)

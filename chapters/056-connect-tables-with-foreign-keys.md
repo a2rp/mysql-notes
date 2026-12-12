@@ -92,3 +92,6 @@ CREATE TABLE loans (
 The RESTRICT rule prevents deleting a member while loan records still refer to them.
 
 | [Previous: Identify Rows with Primary Keys](./055-identify-rows-with-primary-keys.md) | [Next: Validate Rows with CHECK](./057-validate-rows-with-check.md) |
+## References
+
+- [Foreign key constraints](https://dev.mysql.com/doc/refman/8.4/en/create-table-foreign-keys.html)

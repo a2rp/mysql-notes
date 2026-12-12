@@ -75,3 +75,6 @@ DEALLOCATE PREPARE account_lookup;
 The email is passed separately from SQL structure, preventing it from becoming executable syntax.
 
 | [Previous: Create Reusable Views](./062-create-reusable-views.md) | [Next: Use Prepared Statements](./064-use-prepared-statements.md) |
+## References
+
+- [OWASP SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)

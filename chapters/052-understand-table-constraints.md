@@ -88,3 +88,6 @@ CREATE TABLE course_results (
 The primary key, required fields, and CHECK rule guard separate aspects of valid data.
 
 | [Previous: Change a Table with ALTER](./051-change-a-table-with-alter.md) | [Next: Require Values with NOT NULL](./053-require-values-with-not-null.md) |
+## References
+
+- [CREATE TABLE constraints](https://dev.mysql.com/doc/refman/8.4/en/create-table.html)

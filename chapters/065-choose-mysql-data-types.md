@@ -185,3 +185,6 @@ CREATE TABLE event_registrations (
 The types express each field's meaning, and the constraints enforce the permitted ranges.
 
 | [Previous: Use Prepared Statements](./064-use-prepared-statements.md) | [Next: Use MySQL Functions](./066-use-mysql-functions.md) |
+## References
+
+- [Data types](https://dev.mysql.com/doc/refman/8.4/en/data-types.html)

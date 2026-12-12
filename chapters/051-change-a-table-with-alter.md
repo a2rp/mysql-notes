@@ -90,3 +90,6 @@ MODIFY COLUMN title VARCHAR(200);
 Use DESCRIBE books after each change to confirm the intended structure.
 
 | [Previous: Remove a Table](./050-remove-a-table.md) | [Next: Understand Table Constraints](./052-understand-table-constraints.md) |
+## References
+
+- [ALTER TABLE](https://dev.mysql.com/doc/refman/8.4/en/alter-table.html)

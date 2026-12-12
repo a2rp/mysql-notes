@@ -86,3 +86,6 @@ CREATE TABLE appointments (
 The ID identifies each appointment record; the other required columns describe it.
 
 | [Previous: Prevent Duplicates with UNIQUE](./054-prevent-duplicates-with-unique.md) | [Next: Connect Tables with Foreign Keys](./056-connect-tables-with-foreign-keys.md) |
+## References
+
+- [Primary keys](https://dev.mysql.com/doc/refman/8.4/en/create-table.html)

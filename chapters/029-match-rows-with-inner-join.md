@@ -87,3 +87,6 @@ INNER JOIN ensures every result has a related category.
 
 | [Previous: Combine Related Rows with JOIN](./028-combine-related-rows-with-join.md) | [Next: Keep Left-Side Rows with LEFT JOIN](./030-keep-left-side-rows-with-left-join.md) |
 | --- | ---: |
+## References
+
+- [INNER JOIN](https://dev.mysql.com/doc/refman/8.4/en/join.html)

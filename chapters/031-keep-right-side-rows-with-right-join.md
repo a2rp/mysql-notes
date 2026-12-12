@@ -85,3 +85,6 @@ The supplier side is preserved even if a supplier has not supplied any product.
 
 | [Previous: Keep Left-Side Rows with LEFT JOIN](./030-keep-left-side-rows-with-left-join.md) | [Next: Generate Combinations with CROSS JOIN](./032-generate-combinations-with-cross-join.md) |
 | --- | ---: |
+## References
+
+- [RIGHT JOIN](https://dev.mysql.com/doc/refman/8.4/en/join.html)

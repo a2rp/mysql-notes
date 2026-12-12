@@ -86,3 +86,6 @@ Rows with the same name but different labels are distinct complete result rows.
 
 | [Previous: Compare Rows with a Self Join](./033-compare-rows-with-a-self-join.md) | [Next: Keep Duplicate Results with UNION ALL](./035-keep-duplicate-results-with-union-all.md) |
 | --- | ---: |
+## References
+
+- [UNION clause](https://dev.mysql.com/doc/refman/8.4/en/union.html)

@@ -96,3 +96,6 @@ CREATE TABLE reading_list (
 DESCRIBE reading_list to review the structure you created.
 
 | [Previous: Remove a MySQL Database](./048-remove-a-mysql-database.md) | [Next: Remove a Table](./050-remove-a-table.md) |
+## References
+
+- [CREATE TABLE](https://dev.mysql.com/doc/refman/8.4/en/create-table.html)

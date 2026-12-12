@@ -77,3 +77,6 @@ The two availability filters limit which combinations are offered.
 
 | [Previous: Keep Right-Side Rows with RIGHT JOIN](./031-keep-right-side-rows-with-right-join.md) | [Next: Compare Rows with a Self Join](./033-compare-rows-with-a-self-join.md) |
 | --- | ---: |
+## References
+
+- [CROSS JOIN](https://dev.mysql.com/doc/refman/8.4/en/join.html)

@@ -75,3 +75,6 @@ DROP TABLE IF EXISTS practice_cleanup;
 Confirm the table name in the listing before executing the destructive command.
 
 | [Previous: Create a Table](./049-create-a-table.md) | [Next: Change a Table with ALTER](./051-change-a-table-with-alter.md) |
+## References
+
+- [DROP TABLE](https://dev.mysql.com/doc/refman/8.4/en/drop-table.html)

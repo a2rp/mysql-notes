@@ -100,3 +100,6 @@ This result is limited to items that have a matching category record.
 
 | [Previous: Rename Result Columns with Aliases](./027-rename-result-columns-with-aliases.md) | [Next: Match Rows with INNER JOIN](./029-match-rows-with-inner-join.md) |
 | --- | ---: |
+## References
+
+- [JOIN clause](https://dev.mysql.com/doc/refman/8.4/en/join.html)

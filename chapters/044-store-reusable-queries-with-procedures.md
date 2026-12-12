@@ -116,3 +116,6 @@ The procedure packages a reusable, parameterized query.
 
 | [Previous: Fill Missing Results with IFNULL](./043-fill-missing-results-with-ifnull.md) | [Next: Add Helpful SQL Comments](./045-add-helpful-sql-comments.md) |
 | --- | ---: |
+## References
+
+- [Stored procedures](https://dev.mysql.com/doc/refman/8.4/en/create-procedure.html)

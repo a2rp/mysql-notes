@@ -80,3 +80,6 @@ The source label ensures each row remains understandable even when names repeat.
 
 | [Previous: Combine Query Results with UNION](./034-combine-query-results-with-union.md) | [Next: Group Rows for Summary Results](./036-group-rows-for-summary-results.md) |
 | --- | ---: |
+## References
+
+- [UNION ALL](https://dev.mysql.com/doc/refman/8.4/en/union.html)

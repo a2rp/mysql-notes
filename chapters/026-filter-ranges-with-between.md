@@ -94,3 +94,6 @@ The range endpoints are inclusive, and the additional condition narrows the resu
 
 | [Previous: Choose Values with IN](./025-choose-values-with-in.md) | [Next: Rename Result Columns with Aliases](./027-rename-result-columns-with-aliases.md) |
 | --- | ---: |
+## References
+
+- [BETWEEN operator](https://dev.mysql.com/doc/refman/8.4/en/comparison-operators.html#operator_between)

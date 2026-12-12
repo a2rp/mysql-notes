@@ -80,3 +80,6 @@ This makes missing data understandable without changing the stored row.
 
 | [Previous: Classify Results with CASE](./042-classify-results-with-case.md) | [Next: Store Reusable Queries with Procedures](./044-store-reusable-queries-with-procedures.md) |
 | --- | ---: |
+## References
+
+- [IFNULL() function](https://dev.mysql.com/doc/refman/8.4/en/flow-control-functions.html#function_ifnull)

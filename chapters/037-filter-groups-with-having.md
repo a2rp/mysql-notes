@@ -85,3 +85,6 @@ WHERE chooses the contributing products; HAVING chooses which category summaries
 
 | [Previous: Group Rows for Summary Results](./036-group-rows-for-summary-results.md) | [Next: Test Related Rows with EXISTS](./038-test-related-rows-with-exists.md) |
 | --- | ---: |
+## References
+
+- [HAVING clause](https://dev.mysql.com/doc/refman/8.4/en/select.html)

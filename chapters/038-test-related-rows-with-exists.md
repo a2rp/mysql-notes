@@ -91,3 +91,6 @@ The correlated product_id condition connects each outer product to its possible 
 
 | [Previous: Filter Groups with HAVING](./037-filter-groups-with-having.md) | [Next: Compare Values with ANY](./039-compare-values-with-any.md) |
 | --- | ---: |
+## References
+
+- [EXISTS subquery](https://dev.mysql.com/doc/refman/8.4/en/exists-and-not-exists-subqueries.html)

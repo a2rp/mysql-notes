@@ -95,3 +95,6 @@ The comments describe the report's purpose and the threshold-based selection.
 
 | [Previous: Store Reusable Queries with Procedures](./044-store-reusable-queries-with-procedures.md) | [Next: Understand MySQL Operators](./046-understand-mysql-operators.md) |
 | --- | ---: |
+## References
+
+- [Comments](https://dev.mysql.com/doc/refman/8.4/en/comments.html)

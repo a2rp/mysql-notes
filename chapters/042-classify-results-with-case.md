@@ -96,3 +96,6 @@ The CASE expression turns numeric stock levels into readable guidance.
 
 | [Previous: Copy Query Results with INSERT INTO SELECT](./041-copy-query-results-with-insert-into-select.md) | [Next: Fill Missing Results with IFNULL](./043-fill-missing-results-with-ifnull.md) |
 | --- | ---: |
+## References
+
+- [CASE operator](https://dev.mysql.com/doc/refman/8.4/en/flow-control-functions.html#operator_case)

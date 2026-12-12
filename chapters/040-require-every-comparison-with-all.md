@@ -88,3 +88,6 @@ ALL makes the query compare against every price in the subquery.
 
 | [Previous: Compare Values with ANY](./039-compare-values-with-any.md) | [Next: Copy Query Results with INSERT INTO SELECT](./041-copy-query-results-with-insert-into-select.md) |
 | --- | ---: |
+## References
+
+- [ALL subqueries](https://dev.mysql.com/doc/refman/8.4/en/all-subqueries.html)

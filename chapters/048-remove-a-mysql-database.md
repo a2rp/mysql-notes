@@ -65,3 +65,6 @@ DROP DATABASE IF EXISTS reading_tracker_practice;
 Read the result of SHOW DATABASES and verify the target name before executing the DROP statement.
 
 | [Previous: Create a MySQL Database](./047-create-a-mysql-database.md) | [Next: Create a Table](./049-create-a-table.md) |
+## References
+
+- [DROP DATABASE](https://dev.mysql.com/doc/refman/8.4/en/drop-database.html)

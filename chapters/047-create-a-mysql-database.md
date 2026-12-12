@@ -71,3 +71,6 @@ SELECT DATABASE();
 The final query shows which database the session has selected.
 
 | [Previous: Understand MySQL Operators](./046-understand-mysql-operators.md) | [Next: Remove a MySQL Database](./048-remove-a-mysql-database.md) |
+## References
+
+- [CREATE DATABASE](https://dev.mysql.com/doc/refman/8.4/en/create-database.html)

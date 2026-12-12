@@ -94,3 +94,6 @@ COUNT(right_table_key) ignores NULL, so empty categories correctly receive zero.
 
 | [Previous: Match Rows with INNER JOIN](./029-match-rows-with-inner-join.md) | [Next: Keep Right-Side Rows with RIGHT JOIN](./031-keep-right-side-rows-with-right-join.md) |
 | --- | ---: |
+## References
+
+- [LEFT JOIN](https://dev.mysql.com/doc/refman/8.4/en/join.html)

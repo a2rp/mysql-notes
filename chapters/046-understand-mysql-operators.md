@@ -103,3 +103,6 @@ The arithmetic expression calculates value, comparison evaluates the threshold, 
 
 | [Previous: Add Helpful SQL Comments](./045-add-helpful-sql-comments.md) | [All chapters](./) |
 | --- | ---: |
+## References
+
+- [Operators](https://dev.mysql.com/doc/refman/8.4/en/built-in-function-reference.html)

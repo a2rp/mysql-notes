@@ -85,3 +85,6 @@ The comparison is existential: one lower Stationery price is enough.
 
 | [Previous: Test Related Rows with EXISTS](./038-test-related-rows-with-exists.md) | [Next: Require Every Comparison with ALL](./040-require-every-comparison-with-all.md) |
 | --- | ---: |
+## References
+
+- [ANY and SOME subqueries](https://dev.mysql.com/doc/refman/8.4/en/any-in-some-subqueries.html)

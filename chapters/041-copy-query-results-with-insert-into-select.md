@@ -102,3 +102,6 @@ The preview helps confirm the filter before data is changed.
 
 | [Previous: Require Every Comparison with ALL](./040-require-every-comparison-with-all.md) | [Next: Classify Results with CASE](./042-classify-results-with-case.md) |
 | --- | ---: |
+## References
+
+- [INSERT ... SELECT](https://dev.mysql.com/doc/refman/8.4/en/insert-select.html)

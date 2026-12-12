@@ -94,3 +94,6 @@ Each output row represents one category rather than one product.
 
 | [Previous: Keep Duplicate Results with UNION ALL](./035-keep-duplicate-results-with-union-all.md) | [Next: Filter Groups with HAVING](./037-filter-groups-with-having.md) |
 | --- | ---: |
+## References
+
+- [GROUP BY clause](https://dev.mysql.com/doc/refman/8.4/en/group-by-modifiers.html)

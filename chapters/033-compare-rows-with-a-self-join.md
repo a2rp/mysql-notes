@@ -83,3 +83,6 @@ The self join connects the manager_id to another row's employee_id.
 
 | [Previous: Generate Combinations with CROSS JOIN](./032-generate-combinations-with-cross-join.md) | [Next: Combine Query Results with UNION](./034-combine-query-results-with-union.md) |
 | --- | ---: |
+## References
+
+- [Self-joins](https://dev.mysql.com/doc/refman/8.4/en/join.html)

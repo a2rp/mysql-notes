@@ -95,3 +95,6 @@ The aliases make both the category and calculated result clear to report readers
 
 | [Previous: Filter Ranges with BETWEEN](./026-filter-ranges-with-between.md) | [Next: Combine Related Rows with JOIN](./028-combine-related-rows-with-join.md) |
 | --- | ---: |
+## References
+
+- [SELECT column aliases](https://dev.mysql.com/doc/refman/8.4/en/select.html)

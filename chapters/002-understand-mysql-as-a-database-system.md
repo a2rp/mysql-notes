@@ -157,3 +157,6 @@ The query returns one row. If the connection has not selected a database, `selec
 
 | [Previous: Choose Your Route into MySQL](001-choose-your-route-into-mysql.md) | [Next: Organize Information in Relational Tables](003-organize-information-in-relational-tables.md) |
 | --- | ---: |
+## References
+
+- [MySQL introduction](https://dev.mysql.com/doc/refman/8.4/en/what-is.html)

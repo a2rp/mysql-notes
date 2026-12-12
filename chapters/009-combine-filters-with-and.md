@@ -109,4 +109,6 @@ The parentheses ensure the price and stock rules apply to both categories.
 
 | [Previous: Sort Query Results](008-sort-query-results.md) | [Next: Match Alternative Filters with OR](010-match-alternative-filters-with-or.md) |
 | --- | ---: |
+## References
 
+- [Logical AND operator](https://dev.mysql.com/doc/refman/8.4/en/logical-operators.html)

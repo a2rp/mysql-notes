@@ -112,4 +112,6 @@ The SELECT and DELETE predicates are identical, so the operation targets exactly
 
 | [Previous: Change Rows with UPDATE](014-change-rows-with-update.md) | [Next: Limit Query Results](016-limit-query-results.md) |
 | --- | ---: |
+## References
 
+- [DELETE statement](https://dev.mysql.com/doc/refman/8.4/en/delete.html)

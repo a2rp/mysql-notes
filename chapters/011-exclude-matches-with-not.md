@@ -112,4 +112,6 @@ The NOT excludes the stationery category, and AND requires the price condition a
 
 | [Previous: Match Alternative Filters with OR](010-match-alternative-filters-with-or.md) | [Next: Add Rows with INSERT](012-add-rows-with-insert.md) |
 | --- | ---: |
+## References
 
+- [Logical NOT operator](https://dev.mysql.com/doc/refman/8.4/en/logical-operators.html)

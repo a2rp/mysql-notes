@@ -134,4 +134,6 @@ The inventory value is a calculated result. A product with no stock has value ze
 
 | [Previous: Write Clear MySQL Statements](write-clear-mysql-statements.md) | [Next: Show Unique Values with DISTINCT](show-unique-values-with-distinct.md) |
 | --- | ---: |
+## References
 
+- [SELECT statement](https://dev.mysql.com/doc/refman/8.4/en/select.html)

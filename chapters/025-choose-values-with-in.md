@@ -82,3 +82,6 @@ IN keeps the alternatives compact while the stock condition removes unavailable 
 
 | [Previous: Use Wildcards to Match Text](./024-use-wildcards-to-match-text.md) | [Next: Filter Ranges with BETWEEN](./026-filter-ranges-with-between.md) |
 | --- | ---: |
+## References
+
+- [IN() operator](https://dev.mysql.com/doc/refman/8.4/en/comparison-operators.html#function_in)

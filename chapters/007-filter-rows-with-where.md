@@ -122,4 +122,6 @@ This version uses two comparisons. The BETWEEN operator can express the same inc
 
 | [Previous: Show Unique Values with DISTINCT](show-unique-values-with-distinct.md) | [Next: Sort Query Results](008-sort-query-results.md) |
 | --- | ---: |
+## References
 
+- [SELECT WHERE clause](https://dev.mysql.com/doc/refman/8.4/en/select.html)

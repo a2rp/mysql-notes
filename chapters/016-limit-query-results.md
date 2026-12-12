@@ -102,4 +102,6 @@ The secondary sort makes the result predictable when multiple products have equa
 
 | [Previous: Remove Rows with DELETE](015-remove-rows-with-delete.md) | [Next: Summarize Data with Aggregate Functions](017-summarize-data-with-aggregate-functions.md) |
 | --- | ---: |
+## References
 
+- [LIMIT clause](https://dev.mysql.com/doc/refman/8.4/en/select.html#limit-optimization)

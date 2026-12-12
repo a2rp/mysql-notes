@@ -107,4 +107,6 @@ The SELECT statement checks exactly the rows created by the challenge.
 
 | [Previous: Exclude Matches with NOT](011-exclude-matches-with-not.md) | [Next: Understand NULL Values](013-understand-null-values.md) |
 | --- | ---: |
+## References
 
+- [INSERT statement](https://dev.mysql.com/doc/refman/8.4/en/insert.html)

@@ -95,4 +95,6 @@ Both sums use the same filtered set of rows.
 
 | [Previous: Count Rows and Values with COUNT](020-count-rows-and-values.md) | [Next: Calculate Average Values with AVG](022-calculate-average-values-with-avg.md) |
 | --- | ---: |
+## References
 
+- [SUM() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_sum)

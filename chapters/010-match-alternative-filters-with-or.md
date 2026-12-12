@@ -106,4 +106,6 @@ The inner AND creates one complete alternative. The OR adds the high-stock alter
 
 | [Previous: Combine Conditions with AND](009-combine-filters-with-and.md) | [Next: Exclude Matches with NOT](011-exclude-matches-with-not.md) |
 | --- | ---: |
+## References
 
+- [Logical OR operator](https://dev.mysql.com/doc/refman/8.4/en/logical-operators.html)

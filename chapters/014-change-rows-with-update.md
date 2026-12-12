@@ -119,4 +119,6 @@ The repeated identifier condition keeps the change targeted and makes the before
 
 | [Previous: Understand NULL Values](013-understand-null-values.md) | [Next: Remove Rows with DELETE](015-remove-rows-with-delete.md) |
 | --- | ---: |
+## References
 
+- [UPDATE statement](https://dev.mysql.com/doc/refman/8.4/en/update.html)

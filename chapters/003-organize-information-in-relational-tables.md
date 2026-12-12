@@ -254,3 +254,6 @@ The `borrowings` table links a reader to a book and records the date. `returned_
 
 | [Previous: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) | [All chapters](./) |
 | --- | ---: |
+## References
+
+- [MySQL data types](https://dev.mysql.com/doc/refman/8.4/en/data-types.html)

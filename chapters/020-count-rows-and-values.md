@@ -92,4 +92,6 @@ The first count measures rows, the second counts non-NULL prices, and the third 
 
 | [Previous: Find the Largest Value with MAX](019-find-the-largest-value-with-max.md) | [Next: Add Values with SUM](021-add-values-with-sum.md) |
 | --- | ---: |
+## References
 
+- [COUNT() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_count)

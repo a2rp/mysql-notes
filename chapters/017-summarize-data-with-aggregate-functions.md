@@ -111,4 +111,6 @@ The WHERE filter is applied first. SUM then adds the calculated price-times-stoc
 
 | [Previous: Limit Query Results](016-limit-query-results.md) | [Next: Find Minimum and Maximum Values](018-find-minimum-and-maximum-values.md) |
 | --- | ---: |
+## References
 
+- [Aggregate functions](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html)

@@ -119,4 +119,6 @@ In the current table stock is required, so the fallback has no effect. It is inc
 
 | [Previous: Add Rows with INSERT](012-012-add-rows-with-insert.md) | [Next: Change Rows with UPDATE](014-change-rows-with-update.md) |
 | --- | ---: |
+## References
 
+- [Working with NULL values](https://dev.mysql.com/doc/refman/8.4/en/working-with-null.html)

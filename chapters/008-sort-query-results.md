@@ -106,4 +106,6 @@ The result is deterministic for this dataset because the product name breaks pri
 
 | [Previous: Filter Rows with WHERE](007-007-filter-rows-with-where.md) | [Next: Combine Conditions with AND](009-combine-filters-with-and.md) |
 | --- | ---: |
+## References
 
+- [ORDER BY optimization](https://dev.mysql.com/doc/refman/8.4/en/order-by-optimization.html)

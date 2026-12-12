@@ -115,4 +115,6 @@ Two rows are considered duplicates only when both category and price match.
 
 | [Previous: Choose the Data You Need with SELECT](choose-columns-with-select.md) | [Next: Filter Rows with WHERE](filter-rows-with-where.md) |
 | --- | ---: |
+## References
 
+- [SELECT DISTINCT](https://dev.mysql.com/doc/refman/8.4/en/select.html#select-distinct)

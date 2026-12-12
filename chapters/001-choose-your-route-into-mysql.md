@@ -134,3 +134,6 @@ The query returns one row with three clearly labeled columns. `CURRENT_DATE()` a
 
 | [All chapters](./) | [Next: Understand MySQL as a Database System](002-understand-mysql-as-a-database-system.md) |
 | --- | ---: |
+## References
+
+- [MySQL Reference Manual](https://dev.mysql.com/doc/refman/8.4/en/)

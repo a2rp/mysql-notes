@@ -120,4 +120,6 @@ The result has three labeled columns. If no database is selected, current_databa
 
 | [Previous: Organize Information in Relational Tables](003-organize-information-in-relational-tables.md) | [Next: Choose the Data You Need with SELECT](choose-columns-with-select.md) |
 | --- | ---: |
+## References
 
+- [MySQL SQL statements](https://dev.mysql.com/doc/refman/8.4/en/sql-statements.html)

@@ -98,3 +98,6 @@ The pattern requires a space somewhere in the name; the surrounding percent sign
 
 | [Previous: Search Text with LIKE](./023-search-text-with-like.md) | [Next: Choose Values with IN](./025-choose-values-with-in.md) |
 | --- | ---: |
+## References
+
+- [LIKE pattern matching](https://dev.mysql.com/doc/refman/8.4/en/pattern-matching.html)

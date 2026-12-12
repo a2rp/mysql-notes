@@ -99,3 +99,6 @@ The query groups products by category, computes a rounded mean for each group, a
 
 | [Previous: Add Values with SUM](./021-add-values-with-sum.md) | [Next: Search Text with LIKE](./023-search-text-with-like.md) |
 | --- | ---: |
+## References
+
+- [AVG() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_avg)

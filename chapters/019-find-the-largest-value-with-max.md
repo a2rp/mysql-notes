@@ -104,4 +104,6 @@ The inner query is correlated to the current outer category. Ties are kept.
 
 | [Previous: Find Minimum and Maximum Values](018-018-find-minimum-and-maximum-values.md) | [Next: Count Rows and Values with COUNT](020-count-rows-and-values.md) |
 | --- | ---: |
+## References
 
+- [MAX() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_max)

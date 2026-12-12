@@ -110,3 +110,6 @@ The filter checks category, text pattern, and price, then orders the matches fro
 
 | [Previous: Calculate Average Values with AVG](./022-calculate-average-values-with-avg.md) | [Next: Use Wildcards to Match Text](./024-use-wildcards-to-match-text.md) |
 | --- | ---: |
+## References
+
+- [Pattern matching with LIKE](https://dev.mysql.com/doc/refman/8.4/en/string-comparison-functions.html#operator_like)

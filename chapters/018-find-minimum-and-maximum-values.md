@@ -110,4 +110,6 @@ The inner query finds the minimum for Accessories. The outer query returns each 
 
 | [Previous: Summarize Data with Aggregate Functions](017-summarize-data-with-aggregate-functions.md) | [Next: Find the Largest Value with MAX](019-find-the-largest-value-with-max.md) |
 | --- | ---: |
+## References
 
+- [MIN() and MAX()](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html)

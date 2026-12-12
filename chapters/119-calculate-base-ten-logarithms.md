@@ -99,3 +99,6 @@ FROM sensor_readings;
 **Why it works:** The query uses the function at the right scope, labels the result clearly, and observes its input and NULL behavior.
 
 | Previous: [Chapter 118 - Calculate Logarithms with LOG](./118-calculate-logarithms-with-log.md) | Next: [Chapter 120 - Calculate Base-Two Logarithms](./120-calculate-base-two-logarithms.md) |
+## References
+
+- [LOG10() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_log10)

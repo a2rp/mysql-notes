@@ -100,3 +100,6 @@ FROM circles;
 **Why it works:** The query uses the function at the right scope, labels the result clearly, and observes its input and NULL behavior.
 
 | Previous: [Chapter 123 - Find Remainders with MOD](./123-find-remainders-with-mod.md) | Next: [Chapter 125 - Raise Values to a Power with POW](./125-raise-values-to-a-power-with-pow.md) |
+## References
+
+- [PI() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_pi)

@@ -100,3 +100,6 @@ FROM shipments;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 106 - Round Up with CEIL](./106-round-up-with-ceil.md) | Next: [Chapter 108 - Calculate Cosine with COS](./108-calculate-cosine-with-cos.md) |
+## References
+
+- [CEILING() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_ceiling)

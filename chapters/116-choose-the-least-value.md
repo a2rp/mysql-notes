@@ -100,3 +100,6 @@ FROM discount_requests;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 115 - Choose the Greatest Value with GREATEST](./115-choose-the-greatest-value.md) | Next: [Chapter 117 - Calculate Natural Logarithms with LN](./117-calculate-natural-logarithms-with-ln.md) |
+## References
+
+- [LEAST() function](https://dev.mysql.com/doc/refman/8.4/en/comparison-operators.html#function_least)

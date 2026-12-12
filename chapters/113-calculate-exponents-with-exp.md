@@ -100,3 +100,6 @@ FROM growth_scenarios;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 112 - Divide into Integer Quotients with DIV](./112-divide-into-integer-quotients-with-div.md) | Next: [Chapter 114 - Round Down with FLOOR](./114-round-down-with-floor.md) |
+## References
+
+- [EXP() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_exp)

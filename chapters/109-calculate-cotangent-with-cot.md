@@ -100,3 +100,6 @@ WHERE field_of_view_degrees IS NOT NULL;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 108 - Calculate Cosine with COS](./108-calculate-cosine-with-cos.md) | Next: [Chapter 110 - Count Rows and Values with COUNT](./110-count-rows-and-values-with-count.md) |
+## References
+
+- [COT() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_cot)

@@ -102,3 +102,6 @@ FROM vector_pairs;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 100 - Find Distance from Zero with ABS](./100-find-distance-from-zero-with-abs.md) | Next: [Chapter 102 - Calculate Inverse Sine with ASIN](./102-calculate-inverse-sine-with-asin.md) |
+## References
+
+- [ACOS() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_acos)

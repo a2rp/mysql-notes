@@ -100,3 +100,6 @@ FROM orders;
 **Why it works:** The query uses the function at the right scope, labels the result clearly, and observes its input and NULL behavior.
 
 | Previous: [Chapter 122 - Find the Minimum with MIN](./122-find-the-minimum-with-min.md) | Next: [Chapter 124 - Use the Constant PI](./124-use-the-constant-pi.md) |
+## References
+
+- [MOD() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_mod)

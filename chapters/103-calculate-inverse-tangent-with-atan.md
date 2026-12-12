@@ -100,3 +100,6 @@ FROM ramps;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 102 - Calculate Inverse Sine with ASIN](./102-calculate-inverse-sine-with-asin.md) | Next: [Chapter 104 - Find an Angle from Coordinates with ATAN2](./104-find-an-angle-from-coordinates-with-atan2.md) |
+## References
+
+- [ATAN() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_atan)

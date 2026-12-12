@@ -100,3 +100,6 @@ FROM delivery_quotes;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 114 - Round Down with FLOOR](./114-round-down-with-floor.md) | Next: [Chapter 116 - Choose the Least Value with LEAST](./116-choose-the-least-value.md) |
+## References
+
+- [GREATEST() function](https://dev.mysql.com/doc/refman/8.4/en/comparison-operators.html#function_greatest)

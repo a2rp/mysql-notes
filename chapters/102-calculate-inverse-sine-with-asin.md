@@ -102,3 +102,6 @@ FROM vectors;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 101 - Calculate Inverse Cosine with ACOS](./101-calculate-inverse-cosine-with-acos.md) | Next: [Chapter 103 - Calculate Inverse Tangent with ATAN](./103-calculate-inverse-tangent-with-atan.md) |
+## References
+
+- [ASIN() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_asin)

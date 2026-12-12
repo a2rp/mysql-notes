@@ -100,3 +100,6 @@ FROM shipments;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 113 - Calculate Exponents with EXP](./113-calculate-exponents-with-exp.md) | Next: [Chapter 115 - Choose the Greatest Value with GREATEST](./115-choose-the-greatest-value.md) |
+## References
+
+- [FLOOR() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_floor)

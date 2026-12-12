@@ -101,3 +101,6 @@ HAVING COUNT(*) >= 3;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 109 - Calculate Cotangent with COT](./109-calculate-cotangent-with-cot.md) | Next: [Chapter 111 - Convert Radians to Degrees](./111-convert-radians-to-degrees.md) |
+## References
+
+- [COUNT() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_count)

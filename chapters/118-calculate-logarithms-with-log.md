@@ -100,3 +100,6 @@ FROM measurements;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 117 - Calculate Natural Logarithms with LN](./117-calculate-natural-logarithms-with-ln.md) | Next: [Chapter 119 - Calculate Base-Ten Logarithms](./119-calculate-base-ten-logarithms.md) |
+## References
+
+- [LOG() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_log)

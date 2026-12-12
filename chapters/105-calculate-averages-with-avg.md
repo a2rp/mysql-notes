@@ -101,3 +101,6 @@ HAVING COUNT(score) >= 5;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 104 - Find an Angle from Coordinates with ATAN2](./104-find-an-angle-from-coordinates-with-atan2.md) | Next: [Chapter 106 - Round Up with CEIL](./106-round-up-with-ceil.md) |
+## References
+
+- [AVG() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_avg)

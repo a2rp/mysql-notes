@@ -99,3 +99,6 @@ FROM files;
 **Why it works:** The query uses the function at the right scope, labels the result clearly, and observes its input and NULL behavior.
 
 | Previous: [Chapter 119 - Calculate Base-Ten Logarithms](./119-calculate-base-ten-logarithms.md) | Next: [Chapter 121 - Find the Maximum with MAX](./121-find-the-maximum-with-max.md) |
+## References
+
+- [LOG2() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_log2)

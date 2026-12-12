@@ -100,3 +100,6 @@ FROM angle_events;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 110 - Count Rows and Values with COUNT](./110-count-rows-and-values-with-count.md) | Next: [Chapter 112 - Divide into Integer Quotients with DIV](./112-divide-into-integer-quotients-with-div.md) |
+## References
+
+- [DEGREES() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_degrees)

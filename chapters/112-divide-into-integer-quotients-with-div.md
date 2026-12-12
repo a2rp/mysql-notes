@@ -101,3 +101,6 @@ FROM durations;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 111 - Convert Radians to Degrees](./111-convert-radians-to-degrees.md) | Next: [Chapter 113 - Calculate Exponents with EXP](./113-calculate-exponents-with-exp.md) |
+## References
+
+- [DIV operator](https://dev.mysql.com/doc/refman/8.4/en/arithmetic-functions.html#operator_div)

@@ -100,3 +100,6 @@ FROM measurements;
 **Why it works:** The expression calculates the requested value while following the function's unit, domain, grouping, or NULL rules.
 
 | Previous: [Chapter 116 - Choose the Least Value with LEAST](./116-choose-the-least-value.md) | Next: [Chapter 118 - Calculate Logarithms with LOG](./118-calculate-logarithms-with-log.md) |
+## References
+
+- [LN() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_ln)

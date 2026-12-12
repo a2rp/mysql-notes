@@ -100,3 +100,6 @@ FROM bearings;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 107 - Use CEILING as an Alias for CEIL](./107-use-ceiling-as-an-alias-for-ceil.md) | Next: [Chapter 109 - Calculate Cotangent with COT](./109-calculate-cotangent-with-cot.md) |
+## References
+
+- [COS() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_cos)

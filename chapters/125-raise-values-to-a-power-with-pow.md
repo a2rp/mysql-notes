@@ -99,3 +99,6 @@ FROM rectangles;
 **Why it works:** The query uses the function at the right scope, labels the result clearly, and observes its input and NULL behavior.
 
 | Previous: [Chapter 124 - Use the Constant PI](./124-use-the-constant-pi.md) | Next: [Chapter 126 - Use POWER as an Alias for POW](./126-use-power-as-an-alias-for-pow.md) |
+## References
+
+- [POW() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_pow)

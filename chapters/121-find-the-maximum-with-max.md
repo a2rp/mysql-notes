@@ -100,3 +100,6 @@ HAVING MAX(amount) >= 500;
 **Why it works:** The query uses the function at the right scope, labels the result clearly, and observes its input and NULL behavior.
 
 | Previous: [Chapter 120 - Calculate Base-Two Logarithms](./120-calculate-base-two-logarithms.md) | Next: [Chapter 122 - Find the Minimum with MIN](./122-find-the-minimum-with-min.md) |
+## References
+
+- [MAX() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_max)

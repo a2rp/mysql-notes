@@ -101,3 +101,6 @@ HAVING MIN(price) < 20;
 **Why it works:** The query uses the function at the right scope, labels the result clearly, and observes its input and NULL behavior.
 
 | Previous: [Chapter 121 - Find the Maximum with MAX](./121-find-the-maximum-with-max.md) | Next: [Chapter 123 - Find Remainders with MOD](./123-find-remainders-with-mod.md) |
+## References
+
+- [MIN() aggregate function](https://dev.mysql.com/doc/refman/8.4/en/aggregate-functions.html#function_min)

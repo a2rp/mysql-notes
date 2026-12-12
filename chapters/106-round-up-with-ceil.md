@@ -100,3 +100,6 @@ FROM orders;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 105 - Calculate Averages with AVG](./105-calculate-averages-with-avg.md) | Next: [Chapter 107 - Use CEILING as an Alias for CEIL](./107-use-ceiling-as-an-alias-for-ceil.md) |
+## References
+
+- [CEIL() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_ceil)

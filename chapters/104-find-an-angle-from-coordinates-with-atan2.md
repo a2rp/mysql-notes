@@ -101,3 +101,6 @@ FROM points;
 **Why it works:** The query calculates the requested value for each relevant row, gives the result a useful name, and follows the function's input rules.
 
 | Previous: [Chapter 103 - Calculate Inverse Tangent with ATAN](./103-calculate-inverse-tangent-with-atan.md) | Next: [Chapter 105 - Calculate Averages with AVG](./105-calculate-averages-with-avg.md) |
+## References
+
+- [ATAN2() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_atan2)

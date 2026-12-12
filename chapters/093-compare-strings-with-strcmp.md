@@ -53,3 +53,6 @@ FROM products;
 ~~~
 
 | [Previous: Create Spacing with SPACE](./092-create-spacing-with-space.md) | [Next: Extract Text with SUBSTR](./094-extract-text-with-substr.md) |
+## References
+
+- [STRCMP() function](https://dev.mysql.com/doc/refman/8.4/en/string-comparison-functions.html#function_strcmp)

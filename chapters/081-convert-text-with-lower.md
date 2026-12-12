@@ -48,3 +48,6 @@ ORDER BY category_label;
 The underlying category field remains unchanged.
 
 | [Previous: Find a Substring with LOCATE](./080-find-a-substring-with-locate.md) | [Next: Pad Text on the Left with LPAD](./082-pad-text-on-the-left-with-lpad.md) |
+## References
+
+- [LOWER() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_lower)

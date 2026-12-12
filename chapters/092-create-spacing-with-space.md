@@ -44,3 +44,6 @@ FROM products;
 The added spacing exists only in the query output.
 
 | [Previous: Trim Trailing Spaces with RTRIM](./091-trim-trailing-spaces-with-rtrim.md) | [Next: Compare Strings with STRCMP](./093-compare-strings-with-strcmp.md) |
+## References
+
+- [SPACE() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_space)

@@ -48,3 +48,6 @@ WHERE INSTR(code, '-') > 0;
 The filter keeps only records with a dash.
 
 | [Previous: Replace Part of a String with INSERT](./075-replace-text-with-insert.md) | [Next: Convert Text to Lowercase with LCASE](./077-convert-text-to-lowercase-with-lcase.md) |
+## References
+
+- [INSTR() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_instr)

@@ -46,3 +46,6 @@ FROM products;
 The expression extracts two leading characters from each category.
 
 | [Previous: Convert Text to Lowercase with LCASE](./077-convert-text-to-lowercase-with-lcase.md) | [Next: Count Bytes with LENGTH](./079-count-bytes-with-length.md) |
+## References
+
+- [LEFT() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_left)

@@ -47,3 +47,6 @@ ORDER BY category, product_name;
 ~~~
 
 | [Previous: Take Text from the Right with RIGHT](./089-take-text-from-the-right-with-right.md) | [Next: Trim Trailing Spaces with RTRIM](./091-trim-trailing-spaces-with-rtrim.md) |
+## References
+
+- [RPAD() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_rpad)

@@ -49,3 +49,6 @@ WHERE customer_name <> RTRIM(customer_name);
 It detects rows without changing stored text.
 
 | [Previous: Pad Text on the Right with RPAD](./090-pad-text-on-the-right-with-rpad.md) | [Next: Create Spacing with SPACE](./092-create-spacing-with-space.md) |
+## References
+
+- [RTRIM() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_rtrim)

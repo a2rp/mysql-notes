@@ -57,3 +57,6 @@ FROM inventory_items;
 The result is a display expression; stored codes are untouched.
 
 | [Previous: Repeat Text with REPEAT](./086-repeat-text-with-repeat.md) | [Next: Reverse Text with REVERSE](./088-reverse-text-with-reverse.md) |
+## References
+
+- [REPLACE() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_replace)

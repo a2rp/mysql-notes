@@ -48,3 +48,6 @@ ORDER BY category_label;
 This changes display values only.
 
 | [Previous: Find Substrings with INSTR](./076-find-substrings-with-instr.md) | [Next: Take Text from the Left with LEFT](./078-take-text-from-the-left-with-left.md) |
+## References
+
+- [LCASE() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_lcase)

@@ -48,3 +48,6 @@ WHERE email IS NOT NULL AND LOCATE('@', email) > 0;
 ~~~
 
 | [Previous: Extract Text with SUBSTRING](./095-extract-text-with-substring.md) | [Next: Trim Text with TRIM](./097-trim-text-with-trim.md) |
+## References
+
+- [SUBSTRING_INDEX() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_substring_index)

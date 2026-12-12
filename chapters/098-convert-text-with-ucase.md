@@ -44,3 +44,6 @@ ORDER BY category_label;
 The output is uppercase while the table's stored category values remain as they were.
 
 | [Previous: Trim Text with TRIM](./097-trim-text-with-trim.md) | [Next: Convert Text to Uppercase with UPPER](./099-convert-text-to-uppercase-with-upper.md) |
+## References
+
+- [UCASE() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_ucase)

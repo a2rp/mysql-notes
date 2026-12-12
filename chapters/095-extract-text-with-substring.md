@@ -43,3 +43,6 @@ SELECT SUBSTRING('ORD-2026-0912', 5, 4) AS order_year;
 This assumes the code uses the same fixed positions every time.
 
 | [Previous: Extract Text with SUBSTR](./094-extract-text-with-substr.md) | [Next: Split Text with SUBSTRING_INDEX](./096-split-text-with-substring-index.md) |
+## References
+
+- [SUBSTRING() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_substring)

@@ -53,3 +53,6 @@ WHERE LENGTH(product_name) > 20;
 The filter is explicitly based on bytes.
 
 | [Previous: Take Text from the Left with LEFT](./078-take-text-from-the-left-with-left.md) | [Next: Find a Substring with LOCATE](./080-find-a-substring-with-locate.md) |
+## References
+
+- [LENGTH() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_length)

@@ -48,3 +48,6 @@ ORDER BY stock DESC;
 ~~~
 
 | [Previous: Search with POSITION](./085-search-with-position.md) | [Next: Replace Text with REPLACE](./087-replace-text-with-replace.md) |
+## References
+
+- [REPEAT() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_repeat)

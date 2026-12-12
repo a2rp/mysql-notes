@@ -65,3 +65,6 @@ ORDER BY category, product_name;
 The original columns determine sorting; uppercase values are used for display.
 
 | [Previous: Convert Text to Uppercase with UCASE](./098-convert-text-with-ucase.md) | [All chapters](./) |
+## References
+
+- [UPPER() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_upper)

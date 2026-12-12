@@ -47,3 +47,6 @@ FROM word_list;
 The final expression compares each word with its reverse.
 
 | [Previous: Replace Text with REPLACE](./087-replace-text-with-replace.md) | [Next: Take Text from the Right with RIGHT](./089-take-text-from-the-right-with-right.md) |
+## References
+
+- [REVERSE() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_reverse)

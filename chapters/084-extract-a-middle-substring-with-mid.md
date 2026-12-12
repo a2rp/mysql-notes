@@ -43,3 +43,6 @@ SELECT MID('SKU-2048', 5, 4) AS numeric_part;
 This position is correct for codes with a consistent format.
 
 | [Previous: Trim Leading Spaces with LTRIM](./083-trim-left-spaces-with-ltrim.md) | [Next: Search with POSITION](./085-search-with-position.md) |
+## References
+
+- [MID() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_mid)

@@ -45,3 +45,6 @@ FROM inventory_codes;
 The example assumes the code begins with a three-character category prefix.
 
 | [Previous: Compare Strings with STRCMP](./093-compare-strings-with-strcmp.md) | [Next: Extract Text with SUBSTRING](./095-extract-text-with-substring.md) |
+## References
+
+- [SUBSTR() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_substr)

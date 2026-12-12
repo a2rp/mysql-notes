@@ -48,3 +48,6 @@ WHERE customer_name <> LTRIM(customer_name);
 This identifies rows for review without updating them.
 
 | [Previous: Pad Text on the Left with LPAD](./082-pad-text-on-the-left-with-lpad.md) | [Next: Extract a Middle Substring with MID](./084-extract-a-middle-substring-with-mid.md) |
+## References
+
+- [LTRIM() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_ltrim)

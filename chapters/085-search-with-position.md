@@ -47,3 +47,6 @@ ORDER BY email;
 ~~~
 
 | [Previous: Extract a Middle Substring with MID](./084-extract-a-middle-substring-with-mid.md) | [Next: Repeat Text with REPEAT](./086-repeat-text-with-repeat.md) |
+## References
+
+- [POSITION() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_position)

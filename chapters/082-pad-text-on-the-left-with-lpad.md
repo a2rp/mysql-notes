@@ -48,3 +48,6 @@ FROM products;
 CAST turns the numeric ID into text before padding.
 
 | [Previous: Convert Text to Lowercase with LOWER](./081-convert-text-with-lower.md) | [Next: Trim Leading Spaces with LTRIM](./083-trim-left-spaces-with-ltrim.md) |
+## References
+
+- [LPAD() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_lpad)

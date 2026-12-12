@@ -116,3 +116,6 @@ FROM sensor_readings;
 **Why this works:** ABS() measures distance while CASE retains the direction that ABS() alone would lose.
 
 | Previous: [Chapter 099 - Convert Text to Uppercase with UPPER](./099-convert-text-to-uppercase-with-upper.md) | Next: [Chapter 101 - Calculate Inverse Cosine with ACOS](./101-calculate-inverse-cosine-with-acos.md) |
+## References
+
+- [ABS() function](https://dev.mysql.com/doc/refman/8.4/en/mathematical-functions.html#function_abs)

@@ -46,3 +46,6 @@ ORDER BY sku;
 ~~~
 
 | [Previous: Reverse Text with REVERSE](./088-reverse-text-with-reverse.md) | [Next: Pad Text on the Right with RPAD](./090-pad-text-on-the-right-with-rpad.md) |
+## References
+
+- [RIGHT() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_right)

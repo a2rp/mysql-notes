@@ -51,3 +51,6 @@ WHERE customer_name <> TRIM(customer_name);
 This creates a review list without editing table data.
 
 | [Previous: Split Text with SUBSTRING_INDEX](./096-split-text-with-substring-index.md) | [Next: Convert Text to Uppercase with UCASE](./098-convert-text-with-ucase.md) |
+## References
+
+- [TRIM() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_trim)

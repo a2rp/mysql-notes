@@ -46,3 +46,6 @@ WHERE LOCATE(':', code, 2) > 0;
 Search begins at character 2, and rows without a colon are excluded.
 
 | [Previous: Count Bytes with LENGTH](./079-count-bytes-with-length.md) | [Next: Convert Text to Lowercase with LOWER](./081-convert-text-with-lower.md) |
+## References
+
+- [LOCATE() function](https://dev.mysql.com/doc/refman/8.4/en/string-functions.html#function_locate)

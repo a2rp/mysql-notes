@@ -395,3 +395,6 @@ The row count remains an estimate on InnoDB. To verify an exact count for a spec
 - Treat diagnostic output and logs as sensitive operational data.
 
 | [Previous: Chapter 232 - Build Stored Programs with Parameters and Handlers](./232-build-stored-programs-with-parameters-and-handlers.md) | [All chapters](./) | [Next: Chapter 234 - Recover Data to a Chosen Point in Time](./234-recover-data-to-a-chosen-point-in-time.md) |
+## References
+
+- [INFORMATION_SCHEMA and Performance Schema](https://dev.mysql.com/doc/refman/8.4/en/information-schema.html)

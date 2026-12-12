@@ -276,3 +276,6 @@ Review unique-key requirements, foreign-key limitations, and operational cost fo
 - Test partition maintenance and destructive archival steps with realistic data and backups.
 
 | [Previous: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) | [All chapters](./) | [Next: Chapter 237 - Harden MySQL Accounts and Connections](./237-harden-mysql-accounts-and-connections.md) |
+## References
+
+- [Partitioning](https://dev.mysql.com/doc/refman/8.4/en/partitioning.html)

@@ -245,3 +245,6 @@ LIMIT 1;
 - Choose exact predicates and distance functions that match the coordinate system and accuracy needs.
 
 | [Previous: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) | [Next: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) |
+## References
+
+- [Spatial data types](https://dev.mysql.com/doc/refman/8.4/en/spatial-types.html)

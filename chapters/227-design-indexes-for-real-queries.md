@@ -261,3 +261,6 @@ The index begins with the equality filter, then the date range and ordering colu
 - Every index has storage and write costs, so measure before retaining it.
 
 | [Previous: Chapter 226 - Choose and Inspect MySQL Storage Engines](./226-choose-and-inspect-mysql-storage-engines.md) | [Next: Chapter 228 - Search Articles with Full-Text Indexes](./228-search-articles-with-full-text-indexes.md) |
+## References
+
+- [Optimization and indexes](https://dev.mysql.com/doc/refman/8.4/en/optimization-indexes.html)

@@ -253,3 +253,6 @@ These results are point-in-time diagnostics. They do not prove data equality; co
 - Maintain independent backups and point-in-time recovery alongside replication.
 
 | [Previous: Chapter 234 - Recover Data to a Chosen Point in Time](./234-recover-data-to-a-chosen-point-in-time.md) | [All chapters](./) | [Next: Chapter 236 - Organize Large Tables with Partitions](./236-organize-large-tables-with-partitions.md) |
+## References
+
+- [Replication](https://dev.mysql.com/doc/refman/8.4/en/replication.html)

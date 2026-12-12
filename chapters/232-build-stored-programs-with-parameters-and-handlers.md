@@ -300,3 +300,6 @@ SELECT @fee AS shipping_fee;
 - Keep transaction ownership clear and do not silently hide errors.
 
 | [Previous: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) | [All chapters](./) | [Next: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) |
+## References
+
+- [Stored programs](https://dev.mysql.com/doc/refman/8.4/en/stored-programs.html)

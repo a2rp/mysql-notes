@@ -263,3 +263,6 @@ Use a generated secret managed outside source code, narrow the host to the actua
 - Stage global security changes and maintain a rollback plan so legitimate clients are not unexpectedly locked out.
 
 | [Previous: Chapter 236 - Organize Large Tables with Partitions](./236-organize-large-tables-with-partitions.md) | [All chapters](./) |
+## References
+
+- [Security guidelines](https://dev.mysql.com/doc/refman/8.4/en/security-guidelines.html)

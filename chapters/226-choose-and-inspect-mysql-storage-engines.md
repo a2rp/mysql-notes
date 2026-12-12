@@ -201,3 +201,6 @@ Because both tables use InnoDB, these practice changes can be rolled back as a u
 - Back up and test before converting an important table to another engine.
 
 | [Previous: Chapter 225 - Store and Compare Text with Character Sets and Collations](./225-store-and-compare-text-with-character-sets-and-collations.md) | [Next: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) |
+## References
+
+- [Storage engines](https://dev.mysql.com/doc/refman/8.4/en/storage-engines.html)

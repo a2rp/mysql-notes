@@ -228,3 +228,6 @@ The times, file names, timezone, and starting coordinate are examples. Confirm r
 - Treat recovery logs, credentials, and runbooks as sensitive operational assets.
 
 | [Previous: Chapter 233 - Inspect Database Metadata and Performance](./233-inspect-database-metadata-and-performance.md) | [All chapters](./) | [Next: Chapter 235 - Build a Replication and Failover Plan](./235-build-a-replication-and-failover-plan.md) |
+## References
+
+- [Point-in-time recovery](https://dev.mysql.com/doc/refman/8.4/en/point-in-time-recovery.html)

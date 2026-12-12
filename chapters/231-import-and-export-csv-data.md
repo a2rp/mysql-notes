@@ -271,3 +271,6 @@ For a real import, also handle duplicate emails and malformed rows explicitly be
 - Validate encoding, delimiters, escaping, line endings, and data quality using a staging table.
 
 | [Previous: Chapter 230 - Schedule Recurring Tasks with Events](./230-schedule-recurring-tasks-with-events.md) | [Next: Chapter 232 - Build Stored Programs with Parameters and Handlers](./232-build-stored-programs-with-parameters-and-handlers.md) |
+## References
+
+- [LOAD DATA statement](https://dev.mysql.com/doc/refman/8.4/en/load-data.html)

@@ -245,3 +245,6 @@ LIMIT 10;
 - Stopwords, token sizes, parser behavior, and relevance affect results, so test with realistic content.
 
 | [Previous: Chapter 227 - Design Indexes for Real Queries](./227-design-indexes-for-real-queries.md) | [Next: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) |
+## References
+
+- [Full-text search](https://dev.mysql.com/doc/refman/8.4/en/fulltext-search.html)

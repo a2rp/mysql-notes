@@ -229,3 +229,6 @@ DO
 - Make scheduled work safe to repeat, observable, and limited to appropriate privileges.
 
 | [Previous: Chapter 229 - Model Places with Spatial Data](./229-model-places-with-spatial-data.md) | [Next: Chapter 231 - Import and Export CSV Data](./231-import-and-export-csv-data.md) |
+## References
+
+- [Event Scheduler](https://dev.mysql.com/doc/refman/8.4/en/event-scheduler.html)
